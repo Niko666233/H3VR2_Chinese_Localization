@@ -24,6 +24,12 @@ First public build. Works on the Venture emulator; **not yet tested on a Quest h
 - `install` compares files against existing backups by checksum, skips redundant ~2.6 GB copies and
   never stores a patched build as an "original".
 
+### Fixes after first upload (same v0.1.0 archive, re-uploaded)
+
+- The root `启动.bat` / `start.bat` exited immediately: the file contained Chinese comments, and `cmd`
+  parses batch files in the OEM code page, so those lines turned into garbage commands and the `call`
+  never ran. The launchers are now pure ASCII and call `h3vr2zh\start.bat` (ASCII path).
+
 ### Known issues
 
 - WienRpedia side notes show the term path (`WienRpedia/Definitions/shotshell`) because the game ships
