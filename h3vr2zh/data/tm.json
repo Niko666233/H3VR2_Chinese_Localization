@@ -1,0 +1,6203 @@
+{
+"glossary": {},
+"i2": {
+"Activities/CompletedWorkOrderDescription": {
+"desc": "",
+"en": "{NAME}",
+"title": ""
+},
+"Activities/CompletedWorkOrderTitle": {
+"desc": "",
+"en": "已完成工单",
+"title": ""
+},
+"Activities/FailedWorkOrderDescription": {
+"desc": "",
+"en": "{NAME}",
+"title": ""
+},
+"Activities/FailedWorkOrderTitle": {
+"desc": "",
+"en": "工单失败",
+"title": ""
+},
+"Activities/LessonCompletedDescription": {
+"desc": "",
+"en": "{NAME}",
+"title": ""
+},
+"Activities/LessonCompletedTitle": {
+"desc": "",
+"en": "资格认证已完成！",
+"title": ""
+},
+"Activities/NewWorkOrderDescription": {
+"desc": "",
+"en": "{NAME}",
+"title": ""
+},
+"Activities/NewWorkOrderTitle": {
+"desc": "",
+"en": "新工单",
+"title": ""
+},
+"Activities/UnlockableUnlockedDescription": {
+"desc": "",
+"en": "{NAME}",
+"title": ""
+},
+"Activities/UnlockableUnlockedTitle": {
+"desc": "",
+"en": "已解锁",
+"title": ""
+},
+"BaseUpgradeCategoryTitle/Allies": {
+"desc": "",
+"en": "盟友",
+"title": ""
+},
+"BaseUpgradeCategoryTitle/Economy": {
+"desc": "",
+"en": "经济",
+"title": ""
+},
+"BaseUpgradeCategoryTitle/Home": {
+"desc": "",
+"en": "住所",
+"title": ""
+},
+"BaseUpgradeCategoryTitle/Misc": {
+"desc": "",
+"en": "杂项",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity1": {
+"desc": "",
+"en": "撤离容量 1",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity10": {
+"desc": "",
+"en": "撤离容量 10",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity2": {
+"desc": "",
+"en": "撤离容量 2",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity3": {
+"desc": "",
+"en": "撤离容量 3",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity4": {
+"desc": "",
+"en": "撤离容量 4",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity5": {
+"desc": "",
+"en": "撤离容量 5",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity6": {
+"desc": "",
+"en": "撤离容量 6",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity7": {
+"desc": "",
+"en": "撤离容量 7",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity8": {
+"desc": "",
+"en": "撤离容量 8",
+"title": ""
+},
+"BaseUpgradeSteps/ExtractCapacity9": {
+"desc": "",
+"en": "撤离容量 9",
+"title": ""
+},
+"BaseUpgradeSteps/HomeApartment": {
+"desc": "",
+"en": "公寓",
+"title": ""
+},
+"BaseUpgradeSteps/HomeCloset": {
+"desc": "",
+"en": "壁橱",
+"title": ""
+},
+"BaseUpgradeSteps/HomeEndlessMiasma": {
+"desc": "",
+"en": "无尽瘴气",
+"title": ""
+},
+"BaseUpgradeSteps/HomePitRoom": {
+"desc": "",
+"en": "无底深坑",
+"title": ""
+},
+"BaseUpgradeSteps/HomeScreamingCube": {
+"desc": "",
+"en": "尖啸方块",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity1": {
+"desc": "",
+"en": "库存容量 1",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity10": {
+"desc": "",
+"en": "库存容量 10",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity11": {
+"desc": "",
+"en": "库存容量 11",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity12": {
+"desc": "",
+"en": "库存容量 12",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity13": {
+"desc": "",
+"en": "库存容量 13",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity14": {
+"desc": "",
+"en": "库存容量 14",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity15": {
+"desc": "",
+"en": "库存容量 15",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity2": {
+"desc": "",
+"en": "库存容量 2",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity3": {
+"desc": "",
+"en": "库存容量 3",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity4": {
+"desc": "",
+"en": "库存容量 4",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity5": {
+"desc": "",
+"en": "库存容量 5",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity6": {
+"desc": "",
+"en": "库存容量 6",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity7": {
+"desc": "",
+"en": "库存容量 7",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity8": {
+"desc": "",
+"en": "库存容量 8",
+"title": ""
+},
+"BaseUpgradeSteps/InventoryCapacity9": {
+"desc": "",
+"en": "库存容量 9",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity1": {
+"desc": "",
+"en": "肉料容量 1",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity10": {
+"desc": "",
+"en": "肉料容量 10",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity2": {
+"desc": "",
+"en": "肉料容量 2",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity3": {
+"desc": "",
+"en": "肉料容量 3",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity4": {
+"desc": "",
+"en": "肉料容量 4",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity5": {
+"desc": "",
+"en": "肉料容量 5",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity6": {
+"desc": "",
+"en": "肉料容量 6",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity7": {
+"desc": "",
+"en": "肉料容量 7",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity8": {
+"desc": "",
+"en": "肉料容量 8",
+"title": ""
+},
+"BaseUpgradeSteps/MeatCapacity9": {
+"desc": "",
+"en": "肉料容量 9",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity1": {
+"desc": "",
+"en": "金属容量 1",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity10": {
+"desc": "",
+"en": "金属容量 10",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity2": {
+"desc": "",
+"en": "金属容量 2",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity3": {
+"desc": "",
+"en": "金属容量 3",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity4": {
+"desc": "",
+"en": "金属容量 4",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity5": {
+"desc": "",
+"en": "金属容量 5",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity6": {
+"desc": "",
+"en": "金属容量 6",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity7": {
+"desc": "",
+"en": "金属容量 7",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity8": {
+"desc": "",
+"en": "金属容量 8",
+"title": ""
+},
+"BaseUpgradeSteps/MetalCapacity9": {
+"desc": "",
+"en": "金属容量 9",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity1": {
+"desc": "",
+"en": "芥末酱容量 1",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity10": {
+"desc": "",
+"en": "芥末酱容量 10",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity2": {
+"desc": "",
+"en": "芥末酱容量 2",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity3": {
+"desc": "",
+"en": "芥末酱容量 3",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity4": {
+"desc": "",
+"en": "芥末酱容量 4",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity5": {
+"desc": "",
+"en": "芥末酱容量 5",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity6": {
+"desc": "",
+"en": "芥末酱容量 6",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity7": {
+"desc": "",
+"en": "芥末酱容量 7",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity8": {
+"desc": "",
+"en": "芥末酱容量 8",
+"title": ""
+},
+"BaseUpgradeSteps/MustardCapacity9": {
+"desc": "",
+"en": "芥末酱容量 9",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency1": {
+"desc": "",
+"en": "RecyclR 回收效率 1",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency10": {
+"desc": "",
+"en": "RecyclR 回收效率 10",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency2": {
+"desc": "",
+"en": "RecyclR 回收效率 2",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency3": {
+"desc": "",
+"en": "RecyclR 回收效率 3",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency4": {
+"desc": "",
+"en": "RecyclR 回收效率 4",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency5": {
+"desc": "",
+"en": "RecyclR 回收效率 5",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency6": {
+"desc": "",
+"en": "RecyclR 回收效率 6",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency7": {
+"desc": "",
+"en": "RecyclR 回收效率 7",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency8": {
+"desc": "",
+"en": "RecyclR 回收效率 8",
+"title": ""
+},
+"BaseUpgradeSteps/RecyclerEfficiency9": {
+"desc": "",
+"en": "RecyclR 回收效率 9",
+"title": ""
+},
+"BaseUpgradeSteps/StoreDiscount1": {
+"desc": "",
+"en": "商店折扣 1",
+"title": ""
+},
+"BaseUpgradeSteps/StoreDiscount2": {
+"desc": "",
+"en": "商店折扣 2",
+"title": ""
+},
+"BaseUpgradeSteps/StoreDiscount3": {
+"desc": "",
+"en": "商店折扣 3",
+"title": ""
+},
+"BaseUpgradeSteps/StoreDiscount4": {
+"desc": "",
+"en": "商店折扣 4",
+"title": ""
+},
+"BaseUpgradeSteps/StoreDiscount5": {
+"desc": "",
+"en": "商店折扣 5",
+"title": ""
+},
+"BaseUpgradeTitle/CapacityInventory": {
+"desc": "",
+"en": "库存容量",
+"title": ""
+},
+"BaseUpgradeTitle/CapacityMeat": {
+"desc": "",
+"en": "肉料容量",
+"title": ""
+},
+"BaseUpgradeTitle/CapacityMetal": {
+"desc": "",
+"en": "金属容量",
+"title": ""
+},
+"BaseUpgradeTitle/CapacityMustard": {
+"desc": "",
+"en": "芥末酱容量",
+"title": ""
+},
+"BaseUpgradeTitle/ExtractCapacity": {
+"desc": "",
+"en": "撤离容量",
+"title": ""
+},
+"BaseUpgradeTitle/HomeCloset": {
+"desc": "",
+"en": "住所 1：壁橱",
+"title": ""
+},
+"BaseUpgradeTitle/RecyclerEfficiency": {
+"desc": "",
+"en": "回收机效率",
+"title": ""
+},
+"BaseUpgradeTitle/StoreDiscount": {
+"desc": "",
+"en": "商店折扣",
+"title": ""
+},
+"BaseUpgradeTitle/placeholder1": {
+"desc": "",
+"en": "占位符 1",
+"title": ""
+},
+"BaseUpgradeTitle/placeholder2": {
+"desc": "",
+"en": "占位符 2",
+"title": ""
+},
+"BaseUpgradeTitle/placeholder3": {
+"desc": "",
+"en": "占位符 3",
+"title": ""
+},
+"BaseUpgrades/RecyclerEfficiency": {
+"desc": "提升使用 RecyclR 时返还的资源数量",
+"en": "",
+"title": "回收机效率"
+},
+"BaseUpgrades/ResourceCapacity": {
+"desc": "提升你可携带的资源（肉料、芥末酱、金属）上限",
+"en": "",
+"title": "资源容量"
+},
+"Bolt Action Firearm/01": {
+"desc": "你好！欢迎来到“栓动式枪械”资格认证。作为狙击手最具代表性的看家利器，栓动式步枪讲究的是精准、专注与耐心。首先，用射击手上的握持键握住主握把，把这把步枪拿起来。",
+"en": "",
+"title": "拿起枪械"
+},
+"Bolt Action Firearm/02": {
+"desc": "要为这把步枪装弹，我们需要先装上弹匣。射击手继续握住步枪，用另一只手的扳机键或握持键抓起面前桌上的弹匣，从步枪底部插入弹匣井，确保插到底锁紧。",
+"en": "",
+"title": "插入弹匣"
+},
+"Bolt Action Firearm/03": {
+"desc": "漂亮。现在用任意一只手抓住高亮显示的拉机柄，先向上旋转抬起到顶，再一直向后拉到底。注意：必须先把拉机柄向上旋转到极限位置，才能向后拉动枪机。",
+"en": "",
+"title": "拉开枪机"
+},
+"Bolt Action Firearm/04": {
+"desc": "现在将拉机柄一直向前推到底，再向下旋转压平，即可从弹匣中推一发子弹入膛。同样，必须先把拉机柄向前推到底，才能向下旋转闭锁。",
+"en": "",
+"title": "推回枪机闭锁"
+},
+"Bolt Action Firearm/05": {
+"desc": "很好。开火之前需要先关闭保险。现在按下射击手上的高亮按键，解除步枪的保险。",
+"en": "",
+"title": "解除保险"
+},
+"Bolt Action Firearm/06": {
+"desc": "现在可以射击了，扣动扳机开一枪吧。",
+"en": "",
+"title": "开火射击"
+},
+"Bolt Action Firearm/07": {
+"desc": "完美。要想准备下一发射击，你需要手动拉栓循环枪机。和刚才一样：将拉机柄向上抬到底、向后拉到底，再向前推到底、向下压平锁紧。",
+"en": "",
+"title": "拉栓抛壳"
+},
+"Bolt Action Firearm/08": {
+"desc": "新弹已经推入弹膛，扣动扳机再次射击标靶吧。",
+"en": "",
+"title": "掌握度考核"
+},
+"Bolt Action Firearm/09": {
+"desc": "资格认证完成！如果你想进一步了解栓动式枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Bolt Action Firearm/10": {
+"desc": "栓动式枪机兴起于 19 世纪末，旨在取代滚转闭锁式和活门式步枪等装填较慢的后装武器。最早期的栓动式步枪发射黑火药弹药且只能单发装填，但可容纳 5 发乃至 10 发弹药的内置弹仓很快就得到了普及。旋转闭锁枪机不仅闭锁强度极高，还能实现严密的火药燃气闭气，从而让无烟火药得以投入实用——这项诞生于 19 世纪 80 年代的发明彻底革新了轻武器的性能上限。尽管后来自动装填步枪蓬勃发展，但栓动式步枪问世近一百五十年后的今天依旧经久不衰，这正是得益于其卓越的机械精度与可靠性。",
+"en": "",
+"title": "尾声花絮"
+},
+"BreakAction/01": {
+"desc": "你好！欢迎来到“中折式枪械”资格认证。这可是老派霰弹枪的鼻祖！请用射击手上的握持键握住主握把，拿起这把中折式霰弹枪。",
+"en": "",
+"title": "拿起枪械"
+},
+"BreakAction/02": {
+"desc": "先将霰弹枪折开以便装弹。按住射击手上的高亮按键解开闭锁卡笋，枪管便会在重力作用下向下折开，露出敞开的枪膛。",
+"en": "",
+"title": "折开枪管"
+},
+"BreakAction/03": {
+"desc": "漂亮！枪膛已经打开，现在可以往枪里装填弹药了。从桌上抓起一发霰弹，塞进敞开的弹膛中。",
+"en": "",
+"title": "装填弹药"
+},
+"BreakAction/04": {
+"desc": "弹药入膛后，该把枪合上了。用另一只手的扳机键或握持键抓住前护木，然后向上拉起即可闭合枪身。",
+"en": "",
+"title": "合上枪身"
+},
+"BreakAction/05": {
+"desc": "干得好！下一步是将击锤向后拉起进入“待击”状态。按下射击手上的高亮按键扳起击锤。请注意，部分中折式枪械在折开枪膛时会自动完成击锤待击。",
+"en": "",
+"title": "向后扳起击锤"
+},
+"BreakAction/06": {
+"desc": "现在可以射击了，扣动扳机开一枪吧。",
+"en": "",
+"title": "开火射击"
+},
+"BreakAction/07": {
+"desc": "干得漂亮！在打下一发之前需要先重新装填，再次折开枪身露出枪膛吧。",
+"en": "",
+"title": "再次折开枪管"
+},
+"BreakAction/08": {
+"desc": "现在枪膛已经露出，用另一只手的扳机键把刚才击发过的空弹壳抽出来，随手扔掉即可。注意，有些中折式枪械在折开时会自动弹出空弹壳。",
+"en": "",
+"title": "取出空弹壳"
+},
+"BreakAction/09": {
+"desc": "很好，空弹壳已经取出来了。让我们看看你是否已经熟练掌握这把霰弹枪：装入新弹药、合上枪身、扳起击锤，然后再击中一次标靶。",
+"en": "",
+"title": "掌握度考核"
+},
+"BreakAction/10": {
+"desc": "资格认证完成！如果你想进一步了解中折式枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"BreakAction/11": {
+"desc": "中折式枪械有着丰富多样的枪管布局。单管和双管最为常见，但世上也不乏三管乃至四管的奇特设计。得益于中折式结构的工作原理，每一根枪管都可以采用不同口径的弹药。苏联甚至曾让宇航员随身携带一把特制的中折式救生枪上太空，足足服役了二十年之久。那把名叫 TP-82 的救生手枪配有两根霰弹枪管和一根步枪管，其火力专为抵御欧亚棕熊和狼群而设计，以防宇航员从太空返回着陆在西伯利亚荒野时遭遇猛兽。皮实耐用、结构简单外加口径灵活，使中折式枪械成为了无可挑剔的求生利器。",
+"en": "",
+"title": "尾声花絮"
+},
+"CertificationRange/01": {
+"desc": "你好！欢迎来到认证靶场。本项资格认证将向你介绍认证靶场本身的使用方法。",
+"en": "",
+"title": "简介"
+},
+"CertificationRange/02": {
+"desc": "请看漂浮在你右前方的步骤菜单。在今后的每一项资格认证中，步骤菜单都会显示在该位置。",
+"en": "",
+"title": "查看步骤菜单"
+},
+"CertificationRange/03": {
+"desc": "你可以用手柄指向任意已完成的步骤，扣下扳机即可重新回到该步骤。如果你想重复练习某项操作，这会非常实用。",
+"en": "",
+"title": "指向步骤"
+},
+"CertificationRange/04": {
+"desc": "指向暂停按钮并扣下扳机，即可中止当前步骤。",
+"en": "",
+"title": "暂停按钮"
+},
+"CertificationRange/05": {
+"desc": "指向播放按钮并扣下扳机即可恢复步骤。这会使该步骤从头重新开始。",
+"en": "",
+"title": "播放按钮"
+},
+"CertificationRange/06": {
+"desc": "若要返回主菜单，请先按下左手柄上高亮显示的按钮打开游戏菜单。随后，你可以指向漂浮的“退出至主菜单”按钮并扣下扳机。",
+"en": "",
+"title": "退出至主菜单"
+},
+"CertificationRange/07": {
+"desc": "完成资格认证后，面前会出现两个按钮，供你前往下一项资格认证或返回枢纽基地。本项资格认证已完成！现在请随意按下其中一个按钮。",
+"en": "",
+"title": "结束资格认证"
+},
+"ChallengeDefs/": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": ""
+},
+"ChallengeDefs/IPSCAdvance": {
+"desc": "汉迪总是寡不敌众，但火力绝不输人——绝不后退！向前推进！",
+"en": "",
+"title": "向前推进！"
+},
+"ChallengeDefs/IPSCBeginner": {
+"desc": "如果你的扣扳机手指正痒得难受，这条短程赛道或许正合你意。",
+"en": "",
+"title": "速射"
+},
+"ChallengeDefs/IPSCClaustrophobia": {
+"desc": "你误闯了不该进的怪奇游乐屋。在刁钻的角度与逼仄的空间里，坏家伙们正等着跳出来偷袭你。希望你没有幽闭恐惧症……",
+"en": "",
+"title": "怪奇游乐屋"
+},
+"ChallengeDefs/IPSCClubHouse": {
+"desc": "你留下来看家的那帮香肠人趁你不在时干了不少没底线的勾当。夺回你的房子！",
+"en": "",
+"title": "家庭派对"
+},
+"ChallengeDefs/IPSCDiamond": {
+"desc": "既然走哪条路终点都一样，那你就得在过程上发挥点创意了。",
+"en": "",
+"title": "对称美学"
+},
+"ChallengeDefs/IPSCDinnerParty": {
+"desc": "想安安静静吃顿晚饭真是奢望。拔出你的随身副武器，保卫你的大餐！",
+"en": "",
+"title": "一人晚餐"
+},
+"ChallengeDefs/IPSCJungleGym": {
+"desc": "这大概是全世界最不符合职业安全卫生署（OSHA）规范的游乐场了……话说游乐场归职业安全卫生署管吗？",
+"en": "",
+"title": "攀爬架乐园"
+},
+"ChallengeDefs/IPSCOnboarding1": {
+"desc": "实用/动态射击运动的入门课程！……那么就让我们先从虽然实用、但一点也不动态的射击开始吧。",
+"en": "",
+"title": "教程 1 - 并不动态"
+},
+"ChallengeDefs/IPSCOnboarding2": {
+"desc": "干得漂亮！你成功站在原地不动打中了几个固定靶。现在让我们真正迈开步子动起来。边打边跑！",
+"en": "",
+"title": "教程 2 - 迈开步子"
+},
+"ChallengeDefs/IPSCOnboarding3": {
+"desc": "前方道路分岔了……先走哪一边？",
+"en": "",
+"title": "教程 3 - 走哪边？"
+},
+"ChallengeDefs/IPSCOnboarding4": {
+"desc": "我们把你造出两只手是有原因的……那现在就来看看每次只能用一只手时你表现如何吧。",
+"en": "",
+"title": "教程 4 - 单手操枪"
+},
+"ChallengeDefs/IPSCOnboarding5": {
+"desc": "哎呀，看来这一关你把枪和战术腰带都落在家里了。靶子数量和子弹一样多，你最好一发都别脱靶！",
+"en": "",
+"title": "教程 5 - 手无寸铁"
+},
+"ChallengeDefs/IPSCRoom": {
+"desc": "这条赛道的步法要求刚好够让你时刻绷紧脚尖……前提是你有脚趾头的话。",
+"en": "",
+"title": "拐角处"
+},
+"ChallengeDefs/IPSCTheWall": {
+"desc": "几何学通常不是汉迪的强项，所以我们先从基础学起：角度。探身切角吧！",
+"en": "",
+"title": "切角练习"
+},
+"ChallengeDefs/IPSCThreeGun": {
+"desc": "一名汉迪，两只手，三把枪……这账怎么算都对不上，但我们相信你能自己想出办法。",
+"en": "",
+"title": "三枪赛"
+},
+"ChallengeDefs/alphapistol": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "Alpha 手枪"
+},
+"ChallengeDefs/alpharifle": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "Alpha 步枪"
+},
+"ChallengeDefs/alphashotgun": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "Alpha 霰弹枪"
+},
+"ChallengeDefs/boltactioninduction": {
+"desc": "使用栓动式枪械的入门环靶射击挑战",
+"en": "",
+"title": "栓动式入门"
+},
+"ChallengeDefs/breakactioninduction": {
+"desc": "使用中折式枪械的入门环靶射击挑战",
+"en": "",
+"title": "中折式入门"
+},
+"ChallengeDefs/closedboltinduction": {
+"desc": "使用闭膛待击枪械的入门环靶射击挑战",
+"en": "",
+"title": "闭膛待击入门"
+},
+"ChallengeDefs/derringerinduction": {
+"desc": "使用德林格袖珍手枪的入门环靶射击挑战",
+"en": "",
+"title": "德林格袖珍手枪入门"
+},
+"ChallengeDefs/dinnerinterrupted": {
+"desc": "想在外面安安静静吃顿晚饭真是奢望。拔出你的随身副武器，保卫你的晚餐！",
+"en": "",
+"title": "被打断的晚餐"
+},
+"ChallengeDefs/fallingblockinduction": {
+"desc": "使用升降闭锁式枪械的入门环靶射击挑战",
+"en": "",
+"title": "升降闭锁式入门"
+},
+"ChallengeDefs/onboarding1undynamic": {
+"desc": "动态射击运动的入门课程……那么，不如我们先从一点都不“动态”的射击开始？",
+"en": "",
+"title": "入门训练 1 - 并不动态"
+},
+"ChallengeDefs/onboarding2onyourfeet": {
+"desc": "干得漂亮，你成功在自己站桩不动的情况下打中了几个固定靶。现在让我们真正迈开步子动起来。边打边跑！",
+"en": "",
+"title": "入门训练 2 - 迈开步子"
+},
+"ChallengeDefs/onboarding3whichway": {
+"desc": "前方道路分岔了……先走哪一边？当心移动靶！",
+"en": "",
+"title": "入门训练 3 - 走哪边？"
+},
+"ChallengeDefs/onboarding4singlehandedly": {
+"desc": "给你配两只手是有原因的……所以现在让我们拿走一只。",
+"en": "",
+"title": "入门训练 4 - 单手应战"
+},
+"ChallengeDefs/onboarding5emptyhanded": {
+"desc": "既然能开局手忙脚乱地找枪，干嘛还要全副武装地开始呢？",
+"en": "",
+"title": "入门训练 5 - 手无寸铁"
+},
+"ChallengeDefs/openboltinduction": {
+"desc": "使用开膛待击枪械的入门环靶射击挑战",
+"en": "",
+"title": "开膛待击入门"
+},
+"ChallengeDefs/placeholder1": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "占位挑战 1"
+},
+"ChallengeDefs/placeholder2": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "占位挑战 2"
+},
+"ChallengeDefs/placeholder3": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "占位挑战 3"
+},
+"ChallengeDefs/pumpactioninduction": {
+"desc": "使用泵动式枪械的入门环靶射击挑战",
+"en": "",
+"title": "泵动式入门"
+},
+"ChallengeDefs/rollingblockaccuracy": {
+"desc": "[占位符] 这是一个占位挑战，用于在开发实现阶段测试系统。",
+"en": "",
+"title": "滚转闭锁式 - 精度"
+},
+"ChallengeDefs/rollingblockinduction": {
+"desc": "使用滚转闭锁式枪械的入门环靶射击挑战",
+"en": "",
+"title": "滚转闭锁式入门"
+},
+"ChallengeDefs/semipistolinduction": {
+"desc": "使用半自动手枪的入门环靶射击挑战",
+"en": "",
+"title": "半自动手枪入门"
+},
+"ChallengeDefs/trapdoorinduction": {
+"desc": "使用活门式枪械的入门环靶射击挑战",
+"en": "",
+"title": "活门式入门"
+},
+"ChallengePacks/Carnivore": {
+"desc": "",
+"en": "肉食者",
+"title": ""
+},
+"ChallengePacks/Commandog": {
+"desc": "",
+"en": "突击热狗",
+"title": ""
+},
+"ChallengePacks/Coney": {
+"desc": "",
+"en": "康尼热狗",
+"title": ""
+},
+"ChallengePacks/Masticator": {
+"desc": "",
+"en": "咀嚼者\n",
+"title": ""
+},
+"ChallengePacks/bullseyeshooting": {
+"desc": "",
+"en": "环靶射击",
+"title": "环靶射击"
+},
+"ChallengePacks/carnivore": {
+"desc": "",
+"en": "肉食者",
+"title": "肉食者"
+},
+"ChallengePacks/commandog": {
+"desc": "",
+"en": "突击热狗",
+"title": "突击热狗"
+},
+"ChallengePacks/coney": {
+"desc": "",
+"en": "康尼热狗",
+"title": "康尼热狗"
+},
+"ChallengePacks/dynamicshooting": {
+"desc": "",
+"en": "动态射击",
+"title": "动态射击"
+},
+"ChallengePacks/dynamicshootingtutorial": {
+"desc": "",
+"en": "动态射击 - 教程",
+"title": "动态射击 - 教程"
+},
+"ChallengePacks/masticator": {
+"desc": "",
+"en": "咀嚼者",
+"title": "咀嚼者"
+},
+"ChallengeUI/ChallengeLocked": {
+"desc": "",
+"en": "挑战未解锁",
+"title": ""
+},
+"ChallengeUI/ChallengePosterChallengeCount": {
+"desc": "{[Count]} 项挑战[i2p_One]{[Count]} 项挑战",
+"en": "{[Count]} 项挑战[i2p_One]{[Count]} 项挑战",
+"title": "{[Count]} 项挑战[i2p_One]{[Count]} 项挑战"
+},
+"ChallengeUI/Friends": {
+"desc": "",
+"en": "好友",
+"title": ""
+},
+"ChallengeUI/Global": {
+"desc": "",
+"en": "全球",
+"title": ""
+},
+"ChallengeUI/HighScores": {
+"desc": "",
+"en": "最高分",
+"title": ""
+},
+"ChallengeUI/StartChallenge": {
+"desc": "",
+"en": "开始挑战",
+"title": ""
+},
+"Closed-Bolt Firearm/01": {
+"desc": "你好！欢迎来到“闭膛待击枪械”资格认证。接下来你将学到当今几乎所有现代自动枪械的核心运作方式。首先，用射击手上的握持键握住主握把，把那把枪拿起来。",
+"en": "",
+"title": "拿起枪械"
+},
+"Closed-Bolt Firearm/02": {
+"desc": "要为这把枪装弹，我们需要先装入弹匣。用另一只手的扳机键或握持键抓起面前桌上的弹匣，插入枪身底部的长方形“弹匣井”中，确保插到底直至听见“咔哒”锁定声。",
+"en": "",
+"title": "插入弹匣"
+},
+"Closed-Bolt Firearm/03": {
+"desc": "很好，现在需要推弹上膛。抓住枪身后上方的拉机柄，一直向后拉到底直至无法移动，然后松手。拉机柄会将枪机向后拉开，随后复进簧便会推动枪机猛然前冲，将弹匣中的一发弹药推入弹膛。",
+"en": "",
+"title": "拉动拉机柄"
+},
+"Closed-Bolt Firearm/04": {
+"desc": "开火之前，你需要先将快慢机从保险档拨至半自动档。现在按下射击手上的高亮按键来完成切换。",
+"en": "",
+"title": "拨动快慢机"
+},
+"Closed-Bolt Firearm/05": {
+"desc": "干得漂亮！现在可以射击了，扣动扳机开一枪吧。",
+"en": "",
+"title": "开火射击"
+},
+"Closed-Bolt Firearm/06": {
+"desc": "这把枪同样支持全自动射击模式。再次按下高亮按键，将快慢机拨至全自动档，然后对着那些标靶尽情倾泻火力、打空弹匣吧。",
+"en": "",
+"title": "全自动射击"
+},
+"Closed-Bolt Firearm/07": {
+"desc": "啊————这就是火力压制的快感！既然弹匣已经打空，我们得把它退出来。按住射击手上的高亮按键，空弹匣应该就会自由脱落。需要特别注意的是，并非所有闭膛待击枪械都配有射击手能够直接够到的弹匣释放钮。",
+"en": "",
+"title": "退出空弹匣"
+},
+"Closed-Bolt Firearm/08": {
+"desc": "现在再来完整演示一遍装填与射击流程：用另一只手抓起新弹匣插入枪内，拉动拉机柄上膛，然后向标靶开火。",
+"en": "",
+"title": "掌握度考核"
+},
+"Closed-Bolt Firearm/09": {
+"desc": "资格认证完成！如果你想进一步了解闭膛待击枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Closed-Bolt Firearm/10": {
+"desc": "闭膛待击自动原理驱动着当今绝大多数自动装填枪械：枪机先从供弹具中推出一发弹药并将其闭锁在弹膛内，待射手扣动扳机时，再由击锤或击针撞击底火完成击发。与开膛待击枪械相比，闭膛待击枪械通常具备更高的射击精度潜力，更不容易因泥沙异物侵入枪膛而发生故障，并且能够安全发射需要机械延迟开锁的高膛压弹药。闭膛待击原理涵盖了最广泛的轻武器门类，在手枪、步枪与霰弹枪上都极为常见。",
+"en": "",
+"title": "尾声花絮"
+},
+"ControllersHands/01": {
+"desc": "你好呀！欢迎来到“手柄与双手”资格认证。让我们先熟悉一下你身上这对叫作“手”的奇妙肢体。第一步：低头看看你的双手！如果没看到它们，请确认两只手柄都已开机。",
+"en": "",
+"title": "简介"
+},
+"ControllersHands/02": {
+"desc": "将手放到面前的扫描仪上，保持按住 3 秒钟。游戏中的许多交互界面都需要像这样进行手部扫描。",
+"en": "",
+"title": "扫描手部"
+},
+"ControllersHands/03": {
+"desc": "很好！现在同时按下扳机键和握持键来握拳。你的手部姿态会根据手柄上按下的按键而变化。",
+"en": "",
+"title": "握紧拳头"
+},
+"ControllersHands/04": {
+"desc": "接下来，按住握持键来伸出食指——注意不要按扳机键，只按住握持键即可。用手指指向热狗、马蹄铁或手榴弹，喜欢哪个就指哪个！",
+"en": "",
+"title": "伸出食指"
+},
+"ControllersHands/05": {
+"desc": "巧了，我最喜欢的也是那个！现在松开所有按键张开手掌，挥挥手道别吧。再见啦，小教程！拜拜————",
+"en": "",
+"title": "挥手告别"
+},
+"ControllersHands/06": {
+"desc": "“手柄与双手”资格认证已完成！",
+"en": "",
+"title": "认证完成"
+},
+"Core/placeholder1": {
+"desc": "",
+"en": "占位符 1",
+"title": ""
+},
+"Core/placeholder2": {
+"desc": "",
+"en": "占位符 2",
+"title": ""
+},
+"Core/placeholder3": {
+"desc": "",
+"en": "占位符 3",
+"title": ""
+},
+"Definitions/foodstuff": {
+"desc": "与食物相似，但在法律上与食物截然不同。",
+"en": "食用物料",
+"title": "食用物料"
+},
+"Definitions/hdilf": {
+"desc": "热狗摄入负荷系数（Hot Dog Intake Load Factor）",
+"en": "HDILF",
+"title": "HDILF"
+},
+"Definitions/hgdapamt": {
+"desc": "专为审计、测试并核验军用手榴弹是否完美契合德式标准配发手掌人体工学尺寸而设立的机构。",
+"en": "HGDApAmt",
+"title": "HGDApAmt"
+},
+"Definitions/kineticlobbying": {
+"desc": "通过高速军械互射对政府决策施加的合法影响力。",
+"en": "动能游说",
+"title": "动能游说"
+},
+"Definitions/sosig": {
+"desc": "今日即享的未来顶尖知觉型士兵！",
+"en": "香肠人",
+"title": "香肠人"
+},
+"Definitions/urwurst": {
+"desc": "封存于透明树脂中永久保存的唯一基准热狗标本。它是所有香肠测量中质量、体积与热量测定的不可变物理原器。",
+"en": "原初香肠",
+"title": "原初香肠"
+},
+"Derringer/01": {
+"desc": "你好！欢迎来到“德林格袖珍手枪”资格认证。德林格是隐蔽携行枪械中的经典代表。首先，用射击手上的握持键握住主握把，将这把德林格袖珍手枪拿起来。",
+"en": "",
+"title": "拿起枪械"
+},
+"Derringer/02": {
+"desc": "接下来，按住射击手上的高亮按键，同时将枪身向前倾斜打开枪膛，枪管组便会自然折开。",
+"en": "",
+"title": "打开枪膛"
+},
+"Derringer/03": {
+"desc": "很好。枪膛打开后，就可以往枪里装弹了。用另一只手的握持键从桌上抓起两发子弹，分别塞入两个敞开的弹膛中。",
+"en": "",
+"title": "装填弹药"
+},
+"Derringer/04": {
+"desc": "开火前必须先合上德林格的枪膛。用另一只手抓住枪身前部向上拉起，将枪膛扣合到位。",
+"en": "",
+"title": "闭合枪膛"
+},
+"Derringer/05": {
+"desc": "干得漂亮！现在这把枪已经准备好射击了。扣动扳机开火吧，你一共有两发子弹。",
+"en": "",
+"title": "开火射击"
+},
+"Derringer/06": {
+"desc": "在再次射击前，你需要先打开枪膛。按下射击手上的高亮按键，手腕轻轻向下一抖。这把德林格在枪膛打开时会自动弹出空弹壳。",
+"en": "",
+"title": "打开枪膛"
+},
+"Derringer/07": {
+"desc": "太棒了！既然弹膛已经清空，现在重新装满新弹药、合上枪膛，向新出现的标靶开火吧。",
+"en": "",
+"title": "掌握度考核"
+},
+"Derringer/08": {
+"desc": "资格认证完成！如果你想多了解一点关于德林格袖珍手枪的知识，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Derringer/09": {
+"desc": "虽然德林格袖珍手枪放到今天早已过时，但在 19 世纪它可是随处可见。那个年代的其他手枪——比如转轮手枪——往往体积笨重、难以藏匿；而德林格采用的中折式结构使其体型得以大幅缩小，轻松塞进手提包、靴筒或是后裤兜里。你可能会好奇：一把主要发射小威力弹药的袖珍小枪，实战威力究竟从何而来？这就得考虑到抗生素问世之前枪伤有多致命了——在那个年代，哪怕再微小的枪伤也极易引发致命感染。正因如此，小巧玲珑的德林格才成为了令人闻风丧胆的一代名枪。",
+"en": "",
+"title": "尾声花絮"
+},
+"FallingBlock Rifle/01": {
+"desc": "你好！欢迎来到“升降闭锁式枪械”资格认证。升降闭锁式枪械有着好几种不同的结构流派，本课程选用的是经典的马提尼-亨利（Martini-Henry）式设计。首先，用射击手上的握持键握住主握把，拿起这把马提尼-亨利步枪。",
+"en": "",
+"title": "拿起枪械"
+},
+"FallingBlock Rifle/02": {
+"desc": "为这把枪装弹需要双手配合。射击手继续握住主握把不要松开，用另一只手的扳机键或握持键抓住枪身前部的护木。现在你应该正双手持枪：一只手握在主握把上，另一只手托在前护木上。",
+"en": "",
+"title": "握住前护木"
+},
+"FallingBlock Rifle/03": {
+"desc": "很好，保持双手持枪。接下来你要向前推开枪身底部的杠杆以打开枪膛。按下射击手上的高亮按键，然后将那只手向前推，直到杠杆推到底为止，随后松开那只手的握持键。",
+"en": "",
+"title": "打开枪膛"
+},
+"FallingBlock Rifle/04": {
+"desc": "枪膛已经打开，现在可以往枪里装弹了。前手继续托住前护木，松开主握把，用射击手从桌上抓起一发弹药，塞进敞开的弹膛中。",
+"en": "",
+"title": "装填弹药"
+},
+"FallingBlock Rifle/05": {
+"desc": "漂亮！弹药入膛后，该把枪膛合上了。用射击手的握持键抓住枪身底部的杠杆向后拉回；当杠杆拉回到底时，你的手会自动回到主握把上。",
+"en": "",
+"title": "闭合枪膛"
+},
+"FallingBlock Rifle/06": {
+"desc": "现在一切就绪，扣动扳机开火吧。",
+"en": "",
+"title": "开火射击"
+},
+"FallingBlock Rifle/07": {
+"desc": "太棒了！在打下一枪之前需要重新装填。和刚才一样双手持枪，用射击手按下高亮按键，然后干脆利落地向前一推打开枪膛，空弹壳便会随之抛出。",
+"en": "",
+"title": "打开枪膛"
+},
+"FallingBlock Rifle/08": {
+"desc": "再来一次：看看你能不能独立装入一发新弹药并击中那个标靶。",
+"en": "",
+"title": "掌握度考核"
+},
+"FallingBlock Rifle/09": {
+"desc": "资格认证完成！如果你想进一步了解升降闭锁式枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"FallingBlock Rifle/10": {
+"desc": "升降闭锁机构是最早问世的后装枪机结构之一，诞生年代甚至早于金属定装弹。早期的升降闭锁枪械使用纸壳弹与外置火帽，与当时的前装枪颇为相似。后来的型号则改进为发射现代定装弹药；凭借极高的闭锁强度，升降闭锁机构顺理成章地成为了 .45-70 等大口径弹药，以及各类高速猎装弹（Express）与马格南（Magnum）强装弹的首选平台。最具代表性的升降闭锁名枪当属夏普斯（Sharps）步枪，它以极其坚固可靠、精度出众而享誉狩猎界与射击赛场——不过想站姿在 800 码外一枪打中一只水桶，恐怕还是有点异想天开了。",
+"en": "",
+"title": "尾声花絮"
+},
+"GrabbingHolding/01": {
+"desc": "欢迎来到“抓取与握持”资格认证。你在游戏里需要抓握各式各样的物品，所以我们得确保你牢牢“抓”住这些核心要领。",
+"en": "",
+"title": "简介"
+},
+"GrabbingHolding/02": {
+"desc": "按下手柄上的扳机键或握持键，把那个倒置发声玩具拿起来。",
+"en": "",
+"title": "拿起倒置发声玩具"
+},
+"GrabbingHolding/03": {
+"desc": "试着把这个倒置发声玩具倒过来，再把它正过来。每次你将它颠倒翻转时，它都会发出叫声。",
+"en": "",
+"title": "翻转玩具"
+},
+"GrabbingHolding/04": {
+"desc": "松开扳机键或握持键，即可放下手中的倒置发声玩具。",
+"en": "",
+"title": "放下倒置发声玩具"
+},
+"GrabbingHolding/05": {
+"desc": "太棒了！接下来我们要练习“隔空抓取”，也就是从远处选中物体并将其直接吸到手心里。让我们先在那个底座上生成一件名叫 Heehn-Horrrnp 的乐器吧。",
+"en": "",
+"title": "隔空抓取简介"
+},
+"GrabbingHolding/06": {
+"desc": "首先，按住空着的那只手上的高亮按键，掌心就会射出一道激光。现在把激光对准 Heehn-Horrrnp。别松开按键，否则激光会消失。",
+"en": "",
+"title": "射出指示激光"
+},
+"GrabbingHolding/07": {
+"desc": "继续用激光指着 Heehn-Horrrnp，同时按下同一只手的扳机键或握持键，Heehn-Horrrnp 就会瞬间传送到你手里。",
+"en": "",
+"title": "隔空抓取 Heehn-Horrrnp"
+},
+"GrabbingHolding/08": {
+"desc": "干得好！一只手继续握住 Heehn-Horrrnp，用另一只手的扳机键或握持键抓住上面的 T 形拉柄。试着来回推拉手柄，奏响美妙的 Heehn-Horrrnp 之声吧！",
+"en": "",
+"title": "抓握手中物品的部件"
+},
+"GrabbingHolding/09": {
+"desc": "恭喜！“抓取与握持”资格认证已完成。想尽情品味多久 Heehn-Horrrnp 的高雅乐韵都随你便。玩够之后，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Grenades/01": {
+"desc": "你好！欢迎来到“手榴弹”资格认证。咱们接下来要度过一段“燃爆全场”的欢乐时光啦——咚咚锵！来吧，用你的投掷手把桌上那颗手榴弹抓起来。",
+"en": "",
+"title": "拿起手榴弹"
+},
+"Grenades/02": {
+"desc": "要激活这颗手榴弹，请用另一只手的扳机键捏住垂挂的保险拉环，用力将保险销从手榴弹上拔出来。别担心，只要你的投掷手一直紧握住榴弹不松手（压住保险握片），它就不会爆炸。",
+"en": "",
+"title": "拔除保险销"
+},
+"Grenades/03": {
+"desc": "很好。现在试着把手榴弹朝那边的标靶扔过去。脱手后引信开始倒计时，时间一到便会起爆。今天不用担心爆炸杀伤半径——为了这堂课，我们已经把你设成了无敌状态。",
+"en": "",
+"title": "投掷手榴弹"
+},
+"Grenades/04": {
+"desc": "我们来换一种不同类型的手榴弹试试。这是一颗碰炸手榴弹，只要撞击力度足够大，它就会在命中瞬间立即起爆。用你的投掷手把这颗碰炸手榴弹拿起来吧。",
+"en": "",
+"title": "拿起碰炸手榴弹"
+},
+"Grenades/05": {
+"desc": "干得漂亮。现在为碰炸手榴弹解除保险：和刚才一样，用另一只手的扳机键捏住垂挂的拉环，将保险销从榴弹上拔掉。",
+"en": "",
+"title": "再次拔除保险销"
+},
+"Grenades/06": {
+"desc": "现在试着把手榴弹砸向那边的标靶。只要你投掷的力道够大，它就会在撞击瞬间立即爆炸；如果力道不够，它也会在几秒钟后自毁起爆。",
+"en": "",
+"title": "投掷碰炸手榴弹"
+},
+"Grenades/07": {
+"desc": "太棒了。让我们再体验最后一种手榴弹——这是 69 式手榴弹。妙啊。用你的投掷手把它拿起来吧。",
+"en": "",
+"title": "拿起旋盖式手榴弹"
+},
+"Grenades/08": {
+"desc": "要解除这颗手榴弹的保险，请用另一只手抓住顶部的保护盖将它拧下来——顺时针拧紧，逆时针拧松。得转上好几圈才能把盖子彻底拧掉。老实说，这种设计用起来还真有点烦人。",
+"en": "",
+"title": "拧下保险盖"
+},
+"Grenades/09": {
+"desc": "漂亮！现在试着把手榴弹扔向那边的标靶吧。69 式同样属于碰炸手榴弹，撞击后应该会立即起爆。",
+"en": "",
+"title": "投掷旋盖式手榴弹"
+},
+"Grenades/10": {
+"desc": "资格认证完成！如果你想多了解一些手榴弹的冷知识，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Grenades/11": {
+"desc": "你心里或许正在犯嘀咕：“我能不能像电影里演的那样，用牙齿咬掉手榴弹的保险销？”答案是：绝对不行。首先，你是一根热狗，根本没长牙；其次，就算是真的长了牙的生物，现实中也几乎不可能用牙把保险销拽出来——因为保险销卡在里面的摩擦力和阻力实在太大了，硬咬只会崩掉门牙。你或许还会问：“Grenade（手榴弹）”这个词究竟是怎么来的？虽然我也不知道你干嘛突然琢磨这个，但我还是顺便解答一下吧：关于这个词的词源至今众说纷纭，有人说它源自法语里的“石榴”，也有人声称它来自拉丁语里的“谷物袋”，甚至还有人坚信它的起源隐藏在某种远古功能饮料的未解之谜当中。但有一件事是板上钉钉的：手榴弹绝对不好吃——真要是让你长了牙还去啃它一口，保准满口牙都得磕碎。",
+"en": "",
+"title": "尾声花絮"
+},
+"ItemSpawner/Blade/ItemSpawner": {
+"desc": "",
+"en": "物品生成器",
+"title": ""
+},
+"ItemSpawner/Blade/Settings": {
+"desc": "",
+"en": "设置",
+"title": ""
+},
+"ItemSpawner/Blade/Vault": {
+"desc": "",
+"en": "保险库",
+"title": ""
+},
+"Menu/Blade/Activity": {
+"desc": "",
+"en": "活动",
+"title": ""
+},
+"Menu/Blade/Audio": {
+"desc": "",
+"en": "音频",
+"title": ""
+},
+"Menu/Blade/Lab": {
+"desc": "",
+"en": "实验室",
+"title": ""
+},
+"Menu/Blade/Locomotion": {
+"desc": "",
+"en": "移动方式",
+"title": ""
+},
+"Menu/Blade/Menu": {
+"desc": "",
+"en": "菜单",
+"title": ""
+},
+"Menu/Blade/Options": {
+"desc": "",
+"en": "选项",
+"title": ""
+},
+"Menu/Blade/Scenes": {
+"desc": "",
+"en": "场景",
+"title": ""
+},
+"Objectives/001_confirmdigitcount/lookatyourhands": {
+"desc": "",
+"en": "",
+"title": "看看你的双手"
+},
+"Objectives/002_confirmhandmeatcoordination/highfivethescreen": {
+"desc": "",
+"en": "",
+"title": "与屏幕击掌"
+},
+"Objectives/003_configurelocomotionoptions/confirmlocomotionoptions": {
+"desc": "",
+"en": "",
+"title": "确认移动选项"
+},
+"Objectives/004_shootyourwayout/leavetheroom": {
+"desc": "",
+"en": "",
+"title": "离开房间"
+},
+"Objectives/004_shootyourwayout/pickupagun": {
+"desc": "",
+"en": "",
+"title": "拿起枪"
+},
+"Objectives/004_shootyourwayout/shootthedoor": {
+"desc": "",
+"en": "",
+"title": "射击房门"
+},
+"Objectives/004_shootyourwayout/spawnagun": {
+"desc": "",
+"en": "",
+"title": "生成一把枪"
+},
+"Objectives/005_reporttoyoursupervisor/talktoyoursupervisor": {
+"desc": "",
+"en": "",
+"title": "与你的主管交谈"
+},
+"Objectives/006_2factorauthenticate/placehandonhandterminal": {
+"desc": "",
+"en": "",
+"title": "将手放在手掌终端上"
+},
+"Objectives/007_getoutofhere/findarelay": {
+"desc": "",
+"en": "",
+"title": "寻找继电器"
+},
+"Objectives/007_getoutofhere/openthecontrolbox": {
+"desc": "",
+"en": "",
+"title": "打开控制箱"
+},
+"Objectives/007_getoutofhere/plugrelayintocontrolbox": {
+"desc": "",
+"en": "",
+"title": "将继电器插入控制箱"
+},
+"Objectives/008_shootypassword/gotothepasswordrange": {
+"desc": "",
+"en": "",
+"title": "前往密码靶场"
+},
+"Objectives/008_shootypassword/rangepassword42069": {
+"desc": "",
+"en": "",
+"title": "靶场密码：4 2 0 6 9"
+},
+"Objectives/008_shootypassword/shootthepasswordsequence42069": {
+"desc": "",
+"en": "",
+"title": "射击密码序列：4 2 0 6 9"
+},
+"Objectives/009_bringsystemsonline/learnthemainmenu": {
+"desc": "",
+"en": "",
+"title": "熟悉主菜单"
+},
+"Objectives/009_bringsystemsonline/reporttoforemeat": {
+"desc": "",
+"en": "",
+"title": "向领班肉报到"
+},
+"Objectives/010_completecertification/completeanycertification": {
+"desc": "",
+"en": "",
+"title": "完成任意一项资格认证"
+},
+"Objectives/010_completecertification/gotothecertificationrange": {
+"desc": "",
+"en": "",
+"title": "前往认证靶场"
+},
+"Objectives/011_dickingaround/gotothehorseshoepit": {
+"desc": "",
+"en": "",
+"title": "前往马蹄铁投掷场"
+},
+"Objectives/011_dickingaround/hitthehorseshoepostwithsomething": {
+"desc": "",
+"en": "",
+"title": "随便拿什么东西砸中马蹄铁立柱"
+},
+"Objectives/012_completeachallenge/completeanychallenge": {
+"desc": "",
+"en": "",
+"title": "完成任意一项挑战"
+},
+"Objectives/012_completeachallenge/gotothechallengerange": {
+"desc": "",
+"en": "",
+"title": "前往挑战靶场"
+},
+"Objectives/013_sitrep/reporttotheforemeat": {
+"desc": "",
+"en": "",
+"title": "向领班肉汇报"
+},
+"Objectives/014_enterthefacility/enterthefacility": {
+"desc": "",
+"en": "",
+"title": "进入设施"
+},
+"Objectives/015_fixcontrolbox/findrelays": {
+"desc": "",
+"en": "",
+"title": "寻找继电器"
+},
+"Objectives/015_fixcontrolbox/placerelaysincontrolbox": {
+"desc": "",
+"en": "",
+"title": "将继电器装入控制箱"
+},
+"Objectives/016_collectlootextract/collectloot": {
+"desc": "",
+"en": "",
+"title": "搜集战利品"
+},
+"Objectives/016_collectlootextract/depositlootinextractiontubesandpushleverupwards": {
+"desc": "",
+"en": "",
+"title": "将战利品放入撤离传输管并向上推拉杆"
+},
+"Objectives/016_collectlootextract/findtheextractionpointe": {
+"desc": "",
+"en": "",
+"title": "找到撤离点 E"
+},
+"Objectives/016_collectlootextract/standonthegrinderandpulllever": {
+"desc": "",
+"en": "",
+"title": "站到撤离粉碎台上并拉下拉杆"
+},
+"Objectives/017_fixmachinesextractloot/collectandextractloot": {
+"desc": "",
+"en": "",
+"title": "搜集并撤离战利品"
+},
+"Objectives/017_fixmachinesextractloot/locateandfixmachines": {
+"desc": "",
+"en": "",
+"title": "找到并修复机器"
+},
+"Onboard2/fm_06": {
+"desc": "",
+"en": "嘿，汉迪！我被困在里面了。能帮我朝那个控制面板开几枪吗？它染上“方块病”了。",
+"title": ""
+},
+"Onboard2/fm_06b": {
+"desc": "",
+"en": "只要你把控制面板上的那些方块打掉，我就能把你身后的那扇门打开。",
+"title": ""
+},
+"Onboard2/fm_06c": {
+"desc": "",
+"en": "要是你能把那个控制面板上的方块打掉，那就太好了。",
+"title": ""
+},
+"Onboard2/fm_06d": {
+"desc": "",
+"en": "要是你枪里没子弹了，直接把控制面板上的方块敲掉也行。",
+"title": ""
+},
+"Onboard2/fm_07": {
+"desc": "",
+"en": "谢啦。我在里面困了老半天了。等我一下，我把那扇门打开，顺便查查我的终端。",
+"title": ""
+},
+"Onboard2/fm_08": {
+"desc": "",
+"en": "这儿全乱套了。我完全搞不清到底发生了什么。去设施下面看看，瞧瞧那边是不是也乱成这样了。带上你的枪，你会用得上的。",
+"title": ""
+},
+"Onboard2/fm_08b": {
+"desc": "",
+"en": "我现在没空闲聊。如果你想帮忙，就替我去设施看看情况。出门就是，绝对不会找错。",
+"title": ""
+},
+"Onboard2/fm_08c": {
+"desc": "",
+"en": "我的大红肠啊，这儿真是乱成一锅粥了。",
+"title": ""
+},
+"Open-Bolt Firearm/01": {
+"desc": "你好！欢迎来到“开膛待击枪械”资格认证。在全自动武器家族里，这类枪械的结构算是最简单纯粹的了。首先，用射击手上的握持键握住主握把，把枪拿起来。",
+"en": "",
+"title": "拿起枪械"
+},
+"Open-Bolt Firearm/02": {
+"desc": "要为这把枪装弹，需要先装入弹匣。用另一只手的扳机键或握持键抓起面前桌上的弹匣，插入枪身左侧的长方形弹匣井中，确保插到底直至听见“咔哒”锁定声。",
+"en": "",
+"title": "装上弹匣"
+},
+"Open-Bolt Firearm/03": {
+"desc": "很好。在拉动枪机之前，你需要先把快慢机从保险档拨到半自动档。现在按下射击手上的高亮按键来切换快慢机。",
+"en": "",
+"title": "拨动快慢机"
+},
+"Open-Bolt Firearm/04": {
+"desc": "接下来我们要把枪机拉到后方待击。抓住枪身右侧那个小拉机柄，一直向后拉到底卡住。注意千万别中途松手太早，否则枪机会直接猛砸向前、自行把子弹打出去！",
+"en": "",
+"title": "拉动枪机待击"
+},
+"Open-Bolt Firearm/05": {
+"desc": "太棒了。现在一切就绪，扣动扳机开一枪吧。",
+"en": "",
+"title": "开火射击"
+},
+"Open-Bolt Firearm/06": {
+"desc": "这把枪还可以用全自动模式射击。再次按下高亮按键，将快慢机拨至全自动档，然后对着那些标靶尽情倾泻火力、打空整个弹匣吧。",
+"en": "",
+"title": "全自动扫射"
+},
+"Open-Bolt Firearm/07": {
+"desc": "哈哈，漂亮！谁能拒绝“快乐拨片”呢。既然弹匣已经打空，我们得把它取下来。用另一只手抓住弹匣，同时按住那只手上的高亮按键，把空弹匣拔出来，随便扔在地上就行。",
+"en": "",
+"title": "卸下弹匣"
+},
+"Open-Bolt Firearm/08": {
+"desc": "现在再来演示一遍装填与射击流程：用另一只手抓起新弹匣插入枪内，将枪机向后拉到底锁定待击，然后向标靶开火。",
+"en": "",
+"title": "掌握度考核"
+},
+"Open-Bolt Firearm/09": {
+"desc": "资格认证完成！如果你想进一步了解开膛待击枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Open-Bolt Firearm/10": {
+"desc": "开膛待击枪械是有史以来机械结构最简单的自动装填武器之一。待击时枪机被阻铁挂在后方；扣动扳机后，枪机直接猛冲向前，一气呵成地推弹入膛并瞬间击发，往往连独立的击针或击锤都不需要。许多大大小小的经典机枪与冲锋枪都采用了开膛待击原理。这种结构不仅能实现极高的射速，还自带一项天然的安全优势：有效防止弹药因枪膛热量积聚而发生“炙发”（即受热自燃击发）。不过，开膛待击也有一个明显短板——从扣下扳机到枪机前冲撞击底火之间存在肉眼可见的延迟，这种击发延迟加之枪机前冲的震动会降低首发实际散布精度……虽说我个人倒还挺迷恋这种机械节奏感的。",
+"en": "",
+"title": "尾声花絮"
+},
+"Pages/germany": {
+"desc": "<b>德国</b>是一个以作为<p:hotdog>热狗</p>及其他次等香肠的发源地而最为闻名的国家。\n\n除了由<d:hgdapamt>手榴弹尺寸适切性审查局（Handgranatendimensionierungsangemessenheitsprüfungsamt）</d>负责监管手榴弹规格比例外，该部门还维护着《香肠认证议定书》（Wurstzertifizierungsprotokoll），强制规定任何<p:hotdog>热狗</p>若未能严格符合官方<d:urwurst>原初香肠</d>的精确尺寸，都必须被熔炼成工业级润滑油。",
+"en": "德国",
+"title": "德国"
+},
+"Pages/hotdog": {
+"desc": "<b>热狗</b>是一种小型的、<d:sosig>香肠人</d>形状的香肠，通常夹在切开一半的面包中食用。常见佐料包括<a:mustard>芥末酱</a>、番茄酱、酸黄瓜酱、洋葱碎和芝士酱。\n\n源自<a:germany>德国</a>的<b>热狗</b>随后在<a:unitedstates>美国</a>风靡一时，并最终成为该国的国民<d:foodstuff>食用物料</d>。所有儿童（即未满 17 岁征兵年龄的个体）每天必须摄入至少 2,000 卡路里的纯<b>热狗</b>热量。年长者则需根据自身的 <d:hdilf>HDILF</d> 评分，摄入最高达该标准两倍的热量。",
+"en": "热狗",
+"title": "热狗"
+},
+"Pages/mustard": {
+"desc": "<b>芥末酱</b>是一种具有深远重要性的物质，它既是烹饪调味品，又是<d:sosig>香肠人</d>体内的主要生物体液，同时还是国家法定的液态货币标准单位。\n\n在 ████ 年颁布《均质化法案》期间，<b>芥末酱</b>的化学成分得到了严格统一以确保市场稳定，从而确立了兼具机械运转与财政估值所需的标准化“纯度与稠度”。",
+"en": "芥末酱",
+"title": "芥末酱"
+},
+"Pages/unitedstates": {
+"desc": "<b>美利坚合众国</b>（亦称<b>合众国</b>、<b>美利坚</b>、<b><nt>USA</nt></b> 或 <b><nt>US</nt></b>，<i>但绝不能单叫 <nt>S</nt></i>）是一个以极端崇尚战术自立以及庞大的武器弹药工业产能而著称的北美国家。\n\n该国的国家吉祥物——<b>柯尔特单动式陆军转轮手枪</b>——是一尊高耸入云、通体镀铬、能够飞行的机械巨兽，负责捍卫该国的“<d:kineticlobbying>动能游说</d>”国策。",
+"en": "美国",
+"title": "美国"
+},
+"Pump Action Firearm/01": {
+"desc": "你好！欢迎来到“泵动式枪械”资格认证。无论是野外狩猎还是家防自卫，很少有哪种武器比泵动式霰弹枪更具标志性了。首先，用射击手上的握持键握住主握把，将这把霰弹枪拿起来。",
+"en": "",
+"title": "拿起枪械"
+},
+"Pump Action Firearm/02": {
+"desc": "让我们给霰弹枪装弹吧。用另一只手的扳机键或握持键抓起面前桌上的一发霰弹，从枪身底部的弹仓装填口塞进去。",
+"en": "",
+"title": "装填弹药"
+},
+"Pump Action Firearm/03": {
+"desc": "很好。要想拉动泵动护木上膛，你需要双手并用。射击手继续握住主握把别松开，用另一只手的扳机键或握持键抓住枪身前部的滑动护木。",
+"en": "",
+"title": "握住前护木"
+},
+"Pump Action Firearm/04": {
+"desc": "现在让我们给霰弹枪泵动上膛。保持双手持枪，用干脆利落的动作将前手向后拉到底，再向前推到底。这一来一回的泵动动作会将你刚才塞进内置管式弹仓的霰弹送入弹膛。",
+"en": "",
+"title": "泵动上膛"
+},
+"Pump Action Firearm/05": {
+"desc": "干得好。开火之前，你得先把保险关掉。现在按下高亮按键，解除霰弹枪的保险。",
+"en": "",
+"title": "解除保险"
+},
+"Pump Action Firearm/06": {
+"desc": "现在一切就绪，扣动扳机开一枪吧。",
+"en": "",
+"title": "开火射击"
+},
+"Pump Action Firearm/07": {
+"desc": "太棒了。在再次拉动护木之前，先往枪里多补几发弹药吧。用另一只手抓起桌上的霰弹，从霰弹枪底部的装填口塞进去。",
+"en": "",
+"title": "补装弹药"
+},
+"Pump Action Firearm/08": {
+"desc": "和刚才一样，射击手握住主握把，另一只手抓住前护木保持双手持枪。现在将护木向后拉到底，再向前推到底——这样既能抛出空弹壳，又能将一发新弹推入弹膛。",
+"en": "",
+"title": "拉动护木退壳上膛"
+},
+"Pump Action Firearm/09": {
+"desc": "新弹已经上膛，扣动扳机再射击一次标靶吧。",
+"en": "",
+"title": "掌握度考核"
+},
+"Pump Action Firearm/10": {
+"desc": "资格认证完成！如果你想进一步了解泵动式枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Pump Action Firearm/11": {
+"desc": "泵动式枪械皮实耐造、可靠性极佳，而且非常适合快速补射。尽管绝大多数泵动式武器都是霰弹枪，但世上也有少数知名的泵动式步枪，甚至还有泵动式榴弹发射器。人们常把泵动霰弹枪奉为家防神器，光是拉动护木时那声标志性的“咔嚓”上膛声就足以震慑不速之客。由于采用手动循环供弹，泵动式枪械几乎不挑弹药，无需操心导气压力、后坐复进系统……甚至连常识都可以先放一边；自动装填枪械中常见的整整几大类供弹故障，在泵动式枪械上根本不可能发生。更有部分泵动式枪械——不少人觉得这才是最酷的一类——取消了所谓的“扳机断路器”，只需按住扳机不放并来回拉动护木即可实现高速连射。这种技巧被称为“撞火连射”（Slamfire），而你手里这把霰弹枪正好支持这一绝活。虽说这既不算最安全的用枪规范，也没什么准头可言，但打起来实在是太过瘾了！",
+"en": "",
+"title": "尾声花絮"
+},
+"RollingBlock/01": {
+"desc": "你好！欢迎来到“滚转闭锁式枪械”资格认证。这是一款鲜为人知的经典老枪，你一定会爱上它的！首先，用射击手上的扳机键或握持键握住主握把，拿起这把滚转闭锁式步枪。",
+"en": "",
+"title": "简介"
+},
+"RollingBlock/02": {
+"desc": "要为这把步枪装弹，第一步是向后拉动击锤使其进入“待击”状态。按下射击手上的高亮按键扳起击锤。",
+"en": "",
+"title": "向后扳起击锤"
+},
+"RollingBlock/03": {
+"desc": "很好！下一步是向后拉开“闭锁块”以打开枪膛。现在按下高亮按键打开枪膛吧。",
+"en": "",
+"title": "向后拉开闭锁块"
+},
+"RollingBlock/04": {
+"desc": "枪膛已经打开，现在可以往枪里装弹了。从桌上抓起一发弹药，塞进敞开的弹膛里。",
+"en": "",
+"title": "装填弹药"
+},
+"RollingBlock/05": {
+"desc": "搞定！子弹入膛后，该把枪膛合上了。现在按下高亮按键闭合枪膛。",
+"en": "",
+"title": "合上闭锁块"
+},
+"RollingBlock/06": {
+"desc": "现在一切就绪，扣动扳机开火吧。",
+"en": "",
+"title": "开火射击"
+},
+"RollingBlock/07": {
+"desc": "好枪法！在下一枪之前，你需要重新装填。再次向后扳起击锤并拉开闭锁块，打开枪膛的同时会自动退出空弹壳。现在就动手试试吧。",
+"en": "",
+"title": "打开枪膛"
+},
+"RollingBlock/08": {
+"desc": "空弹壳已经退出，现在装入一发新弹药，再射击一次标靶吧。",
+"en": "",
+"title": "掌握度考核"
+},
+"RollingBlock/09": {
+"desc": "资格认证完成！如果你想多了解一点背景知识，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"RollingBlock/10": {
+"desc": "跟你分享一点关于滚转闭锁式步枪的冷知识。我常说，滚转闭锁机构堪称“枪械史上最重要却最无人问津的自动/闭锁机构”。在 19 世纪 70 年代，无论是作为军队制式步枪还是民间工具枪，滚转闭锁式步枪都随处可见——它价格亲民、皮实耐造、结构简单。只可惜它的全盛期颇为短暂，很快便被杠杆式步枪等连发枪械抢去了风头。尽管如此，滚转闭锁式步枪依然是我的心头好之一，很高兴能将它分享给你。",
+"en": "",
+"title": "尾声花絮"
+},
+"SLCats/combatbasics": {
+"desc": "",
+"en": "",
+"title": "战斗基础"
+},
+"SLCats/concepts": {
+"desc": "",
+"en": "",
+"title": "基础概念"
+},
+"SLCats/facilitygamemode": {
+"desc": "",
+"en": "",
+"title": "设施模式"
+},
+"SLCats/firearmtypes": {
+"desc": "",
+"en": "",
+"title": "枪械类别"
+},
+"SLCats/gearandtactics": {
+"desc": "",
+"en": "",
+"title": "装备与战术"
+},
+"SLCats/gunbasics": {
+"desc": "",
+"en": "",
+"title": "枪械基础"
+},
+"SLCats/guntypes": {
+"desc": "",
+"en": "",
+"title": "枪械类型"
+},
+"SLCats/movementbasics": {
+"desc": "",
+"en": "",
+"title": "移动基础"
+},
+"SLCats/quickstart": {
+"desc": "",
+"en": "",
+"title": "快速入门"
+},
+"SLCats/sandboxbasics": {
+"desc": "",
+"en": "",
+"title": "沙盒基础"
+},
+"SLDefs/": {
+"desc": "",
+"en": "",
+"title": "VendO"
+},
+"SLDefs/boltaction": {
+"desc": "栓动式枪械入门",
+"en": "",
+"title": "栓动式枪械"
+},
+"SLDefs/breakaction": {
+"desc": "中折式枪械入门",
+"en": "",
+"title": "中折式枪械"
+},
+"SLDefs/certificationrange": {
+"desc": "学习如何使用认证靶场！",
+"en": "",
+"title": "认证靶场"
+},
+"SLDefs/closedbolt": {
+"desc": "闭膛待击枪械入门",
+"en": "",
+"title": "闭膛待击枪械"
+},
+"SLDefs/controllershands": {
+"desc": "你有双手啦！快来试试怎么用吧。",
+"en": "",
+"title": "手柄与双手"
+},
+"SLDefs/derringer": {
+"desc": "德林格袖珍手枪入门",
+"en": "",
+"title": "德林格袖珍手枪"
+},
+"SLDefs/fallingblock": {
+"desc": "升降闭锁式枪械入门",
+"en": "",
+"title": "升降闭锁式枪械"
+},
+"SLDefs/grabbingholding": {
+"desc": "有手最棒的地方是什么？当然是拿东西。",
+"en": "",
+"title": "抓取与握持"
+},
+"SLDefs/grenades": {
+"desc": "手榴弹使用入门",
+"en": "",
+"title": "手榴弹"
+},
+"SLDefs/openbolt": {
+"desc": "开膛待击枪械入门",
+"en": "",
+"title": "开膛待击枪械"
+},
+"SLDefs/pumpaction": {
+"desc": "泵动式枪械入门",
+"en": "",
+"title": "泵动式枪械"
+},
+"SLDefs/rollingblock": {
+"desc": "滚转闭锁式枪械入门",
+"en": "",
+"title": "滚转闭锁式枪械"
+},
+"SLDefs/semiautomaticpistol": {
+"desc": "半自动手枪入门",
+"en": "",
+"title": "半自动手枪"
+},
+"SLDefs/shooting": {
+"desc": "学习枪械射击的基本要领。",
+"en": "",
+"title": "射击基础"
+},
+"SLDefs/smoothmovement": {
+"desc": "平滑模式下的移动基础",
+"en": "",
+"title": "平滑移动"
+},
+"SLDefs/teleportmovement": {
+"desc": "瞬移模式下的移动基础",
+"en": "",
+"title": "瞬移移动"
+},
+"SLDefs/throwingobjects": {
+"desc": "有手第二棒的地方是什么？当然是扔东西。",
+"en": "",
+"title": "投掷物品"
+},
+"SLDefs/trapdoor": {
+"desc": "活门式枪械入门",
+"en": "",
+"title": "活门式枪械"
+},
+"SLSteps/breakaction/clearingashell": {
+"desc": "砰，嘿嘿！在重新装填之前，我们得先打开枪膛，把刚才击发留下的空弹壳退出来。",
+"en": "",
+"title": "退除弹壳！"
+},
+"SLSteps/breakaction/close": {
+"desc": "现在直接把枪膛合上吧！",
+"en": "",
+"title": "合上枪膛"
+},
+"SLSteps/breakaction/closingabreach": {
+"desc": "既然弹药已经装好，闭合枪膛有两种办法：你可以用另一只手抓住枪身前部向上抬起，或者干脆手腕向上一甩把枪合上。",
+"en": "",
+"title": "闭合枪膛"
+},
+"SLSteps/breakaction/cockhammer": {
+"desc": "现在按下握持主握把那只手柄上的高亮按键，将击锤扳起待击！",
+"en": "",
+"title": "扳起击锤"
+},
+"SLSteps/breakaction/firingthegun": {
+"desc": "现在弹已上膛、击锤待击，随时可以开火了。记得用另一只手握住前护木。准备好后，扣动握持主握把那只手上的扳机即可射击。",
+"en": "",
+"title": "开火射击"
+},
+"SLSteps/breakaction/internalhammer": {
+"desc": "顺带一提，有些中折式枪械采用内置击锤设计，在打开枪膛时会自动完成待击，因此不需要像刚才那样按键扳击锤。",
+"en": "",
+"title": "内置击锤"
+},
+"SLSteps/breakaction/intro": {
+"desc": "中折式枪械是一类通过铰链折开枪身、直接露出枪膛进行装填的后装枪。下面让我们直接上手学习它的操作流程吧。",
+"en": "",
+"title": "简介"
+},
+"SLSteps/breakaction/load": {
+"desc": "抓起你面前的一发弹药，直接塞进敞开的枪膛里。用力点，别客气！",
+"en": "",
+"title": "装填弹药"
+},
+"SLSteps/breakaction/loadingagun": {
+"desc": "太棒了！现在枪膛已经打开，可以装弹了！这儿给你准备了几发弹药！",
+"en": "",
+"title": "为枪械装填"
+},
+"SLSteps/breakaction/open": {
+"desc": "按住握持主握把那只手柄上的高亮按键。枪管应该会在重力作用下自然向下折开。",
+"en": "",
+"title": "打开枪膛"
+},
+"SLSteps/breakaction/openbreachagain": {
+"desc": "按下高亮按键打开枪膛，然后用任意一只手伸进去把空弹壳抓出来，随便往哪儿扔都行。",
+"en": "",
+"title": "再次打开枪膛"
+},
+"SLSteps/breakaction/openingabreach": {
+"desc": "所有中折式枪械都必须先打开枪膛才能装弹，具体操作是解开锁定枪膛闭合的卡笋。",
+"en": "",
+"title": "打开枪膛的原理"
+},
+"SLSteps/breakaction/outro": {
+"desc": "枪法不赖！中折式枪械资格认证已完成。",
+"en": "",
+"title": "结语"
+},
+"SLSteps/breakaction/pickup": {
+"desc": "首先，握住主握把拿起面前的这把枪，我们来聊聊它的操控方式。",
+"en": "",
+"title": "拿起枪械"
+},
+"SLSteps/breakaction/practice": {
+"desc": "按顺序击中这组标靶，证明你已经彻底掌握要领，即可完成本次资格认证！",
+"en": "",
+"title": "实弹练习"
+},
+"SLSteps/breakaction/review": {
+"desc": "我们来回顾一下：操作中折式枪械时，先打开枪膛，取出里面的空弹壳（如果有的话），装入新弹药，合上枪膛，然后瞄准开火。",
+"en": "",
+"title": "操作回顾"
+},
+"SLSteps/breakaction/shoottarget": {
+"desc": "给你立了个靶子，开枪打它！",
+"en": "",
+"title": "射击标靶"
+},
+"SLSteps/breakaction/somebreaches": {
+"desc": "有些中折式枪械配有劲道十足的自动抛壳挺，折开枪管时会自动把空弹壳弹飞；不过眼前这把就比较温和内敛了。",
+"en": "",
+"title": "各式枪膛抛壳设计"
+},
+"SLSteps/breakaction/usingthehammer": {
+"desc": "像眼前这把一样，部分中折式枪械配有需要手动操作的击锤。开枪之前，你必须先把击锤扳起待击。",
+"en": "",
+"title": "使用击锤"
+},
+"SLSubCats/breechloader": {
+"desc": "后装枪说明文本",
+"en": "",
+"title": "后装枪"
+},
+"SLSubCats/exoticguns": {
+"desc": "奇异枪械说明文本",
+"en": "",
+"title": "奇异枪械"
+},
+"SLSubCats/muzzleloadingguns": {
+"desc": "前装枪说明文本",
+"en": "",
+"title": "前装枪"
+},
+"SLSubCats/revolvers": {
+"desc": "转轮手枪说明文本",
+"en": "",
+"title": "转轮手枪"
+},
+"SLUI/CategoryPanelRoot": {
+"desc": "",
+"en": "分类",
+"title": ""
+},
+"SLUI/SelectLessonDescription": {
+"desc": "",
+"en": "请从左侧分类中选择一门课程。",
+"title": ""
+},
+"SLUI/SelectLessonTitle": {
+"desc": "",
+"en": "选择课程",
+"title": ""
+},
+"SLUI/StartLesson": {
+"desc": "",
+"en": "开始课程",
+"title": ""
+},
+"SLUI/UnlockHeader": {
+"desc": "",
+"en": "要解锁此项，请先完成以下课程：",
+"title": ""
+},
+"SLUI/certifications": {
+"desc": "",
+"en": "资格认证",
+"title": ""
+},
+"SLUI/challenges": {
+"desc": "",
+"en": "挑战",
+"title": ""
+},
+"SLUI/exitlesson": {
+"desc": "",
+"en": "退出课程",
+"title": ""
+},
+"SLUI/prerequisites": {
+"desc": "",
+"en": "前置要求",
+"title": ""
+},
+"SLUI/startlesson": {
+"desc": "",
+"en": "开始课程",
+"title": ""
+},
+"SLUI/steps": {
+"desc": "",
+"en": "步骤",
+"title": ""
+},
+"Sandboxes/duneyrange": {
+"desc": "现在沙子更多啦！",
+"en": "沙丘靶场",
+"title": "沙丘靶场"
+},
+"Sandboxes/hangar": {
+"desc": "场地超大，尽情折腾。",
+"en": "机库",
+"title": "机库"
+},
+"Sandboxes/sniperrange": {
+"desc": "超远距离整活专用。",
+"en": "狙击靶场",
+"title": "狙击靶场"
+},
+"Semi-Automatic Pistol/01": {
+"desc": "你好！欢迎来到“半自动手枪”资格认证。是时候熟悉一下我们忠实可靠的随身副武器了。首先，用射击手上的握持键握住主握把，将这把手枪拿起来。",
+"en": "",
+"title": "拿起枪械"
+},
+"Semi-Automatic Pistol/02": {
+"desc": "要为这把手枪装弹，我们需要先装入弹匣。用另一只手的扳机键或握持键抓起面前桌上的弹匣，插入手枪握把底部中空的弹匣井中，确保插到底直至听见“咔哒”锁定声。",
+"en": "",
+"title": "插入弹匣"
+},
+"Semi-Automatic Pistol/03": {
+"desc": "很好。接下来需要推弹上膛。用另一只手的扳机键或握持键抓住手枪顶部的套筒，一直向后拉到底，然后松手让它自行弹回前方。这个动作就叫“拉动套筒”。",
+"en": "",
+"title": "拉动套筒上膛"
+},
+"Semi-Automatic Pistol/04": {
+"desc": "在开火之前，需要先关掉保险。现在按下射击手上的高亮按键，解除手枪的保险。",
+"en": "",
+"title": "解除保险"
+},
+"Semi-Automatic Pistol/05": {
+"desc": "太棒了。现在一切就绪，扣动扳机开一枪吧。",
+"en": "",
+"title": "开火射击"
+},
+"Semi-Automatic Pistol/06": {
+"desc": "让我们看看打光弹匣里所有子弹后会发生什么。尽管朝那些标靶开火，直到把手枪打空为止。这款手枪在打空时套筒会锁定在最后方进入“空仓挂机”状态，一看便知子弹打光了。",
+"en": "",
+"title": "连续射击至打空"
+},
+"Semi-Automatic Pistol/07": {
+"desc": "打得痛快，嘿嘿！既然手枪弹匣已经打空，我们需要把空弹匣退出来。按住射击手上的高亮按键，空弹匣便会从握把中自动滑落。",
+"en": "",
+"title": "退出空弹匣"
+},
+"Semi-Automatic Pistol/08": {
+"desc": "现在再来完整演示一遍装填与射击流程吧：用另一只手抓起新弹匣插入手枪，拉动套筒上膛，然后向标靶开火。",
+"en": "",
+"title": "掌握度考核"
+},
+"Semi-Automatic Pistol/09": {
+"desc": "资格认证完成！如果你想进一步了解半自动手枪，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Semi-Automatic Pistol/10": {
+"desc": "19 世纪 90 年代半自动手枪的问世，标志着轻武器发展史上的一次重大技术飞跃。与转轮手枪、德林格袖珍手枪以及手动连发手枪相比，自动装填手枪在射速、弹容量和人机工效上都具备压倒性优势。其中的代表作包括首款取得商业成功的自动装填手枪——博查特 C-93（C-93 Borchardt），以及开创了“枪管偏移式后坐原理”的 M1900（当今几乎所有现代手枪均源于这一结构）。尽管此后的一个多世纪里弹药、枪身材料与人机工效不断演进，但半自动手枪的核心设计与工作原理同当年这些先驱之作相比依然一脉相承。",
+"en": "",
+"title": "尾声花絮"
+},
+"Shooting/01": {
+"desc": "你好！欢迎来到“射击”资格认证。射击有时候挺复杂的，所以你需要一把足够简单的枪。这就是极简枪 Simplegün——说不定你以前见过。请用射击手上的握持键将它拿起来。切记千万不要用扳机键去捡枪！",
+"en": "",
+"title": "简介"
+},
+"Shooting/02": {
+"desc": "将 Simplegün 的前端对准那个标靶，扣动射击手上的扳机开火。",
+"en": "",
+"title": "瞄准并射击"
+},
+"Shooting/03": {
+"desc": "太棒了！每把 Simplegün 里只装有一发子弹。按下你面前桌上的蓝色按钮，再生成一把崭新的 Simplegün。",
+"en": "",
+"title": "再生成一把 Simplegün"
+},
+"Shooting/04": {
+"desc": "马上就大功告成了——多生成几把 Simplegün，把新出现的三个标靶全部打掉。",
+"en": "",
+"title": "掌握度考核"
+},
+"Shooting/05": {
+"desc": "资格认证完成！如果你想多了解一点背景知识，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"Shooting/06": {
+"desc": "很高兴你留了下来！要知道，绝大多数枪械都比 Simplegün 复杂得多，枪一复杂，操作自然也跟着繁琐。但 Simplegün™ 是个例外——它是斯堪的纳维亚极简主义的完美结晶。一枪，一弹。拿起、开火、随手一丢、周而复始。就是如此……*纯粹简单*。我简直爱死它了。",
+"en": "",
+"title": "尾声花絮"
+},
+"SmoothMovement/01": {
+"desc": "你好！欢迎来到“平滑移动”资格认证。如果你容易产生 VR 眩晕，我们建议优先尝试“瞬移移动”；如果你不易晕 VR，那么“平滑移动”会是非常棒的选择。让我们开始吧。",
+"en": "",
+"title": "简介"
+},
+"SmoothMovement/02": {
+"desc": "将高亮显示的摇杆向任意方向推住，即可朝对应方向平滑移动——前后左右皆可。现在就试试看吧。",
+"en": "",
+"title": "使用左摇杆移动"
+},
+"SmoothMovement/03": {
+"desc": "太棒了！这一次，试着步行走到你正前方的下一个训练点。",
+"en": "",
+"title": "平滑移动至下一区域"
+},
+"SmoothMovement/04": {
+"desc": "你的左侧有一条走廊。你可以直接向左侧转动真实身体，也可以将高亮摇杆向左推来进行摇杆转向。坐在沙发上游玩时，摇杆转向非常方便。现在试试看吧。",
+"en": "",
+"title": "使用右摇杆转向"
+},
+"SmoothMovement/05": {
+"desc": "不错。看到正前方那个大障碍物了吗？朝障碍物移动的同时，将高亮摇杆向上推即可跃过障碍。现在试试看吧。",
+"en": "",
+"title": "跳跃越障"
+},
+"SmoothMovement/06": {
+"desc": "接下来我们试试向下跳落。小心点！使用平滑移动在平台间跳跃时很容易受到坠落伤害——不过眼下不必担心，在本教程里你是无敌的。尽管放心跳到下方最近的那块平台上吧。",
+"en": "",
+"title": "向下跳落"
+},
+"SmoothMovement/07": {
+"desc": "干得漂亮。一路前往那条走廊的尽头，顺便练习跳跃、跳落与摇杆转向吧。",
+"en": "",
+"title": "穿过走廊"
+},
+"SmoothMovement/08": {
+"desc": "有时你需要从低矮的障碍物下方钻过去。你可以直接蹲下真实身体，也可以将高亮摇杆向下推来实现下蹲。利用下蹲穿过那根管道到达另一侧吧。",
+"en": "",
+"title": "下蹲通行"
+},
+"SmoothMovement/09": {
+"desc": "棒极了！最后一项移动技巧是攀爬。要爬上面前的梯子，请用握持键抓住任意一侧的扶手，然后将手向下拉动，就能把自己的身体拉向空中。",
+"en": "",
+"title": "攀爬梯子"
+},
+"SmoothMovement/10": {
+"desc": "用另一只手抓住对侧扶手继续向下拉，就能一步步向上攀爬。现在一路爬到梯子顶端吧！",
+"en": "",
+"title": "爬到顶端"
+},
+"SmoothMovement/11": {
+"desc": "太出色了！你已经准备好迎接挑战了。综合运用刚才学到的所有技巧，抵达前方障碍训练场的终点吧。祝你好运！",
+"en": "",
+"title": "掌握度考核"
+},
+"SmoothMovement/12": {
+"desc": "恭喜！“平滑移动”资格认证已完成。如果你想再跑一趟障碍训练场，尽管留下来体验——里面有好几条不同的路线可供探索！否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"SosigQuest/placeholder1": {
+"desc": "",
+"en": "占位符 1",
+"title": ""
+},
+"SosigQuest/placeholder2": {
+"desc": "",
+"en": "占位符 2",
+"title": ""
+},
+"SosigQuest/placeholder3": {
+"desc": "",
+"en": "占位符 3",
+"title": ""
+},
+"TeleportMovement/01": {
+"desc": "你好！欢迎来到“瞬移移动”资格认证。H3VR2 提供两种移动模式——“瞬移移动”与“平滑移动”，并且游戏完整支持这两种操作风格。本项认证将教你如何使用瞬移移动，让我们开始吧。",
+"en": "",
+"title": "简介"
+},
+"TeleportMovement/02": {
+"desc": "将高亮显示的摇杆向前推住不放；当你松开摇杆时，便会瞬间传送到指示器标出的目标位置。现在就试试看吧。",
+"en": "",
+"title": "瞬移落点指示器"
+},
+"TeleportMovement/03": {
+"desc": "太棒了！这一次，试着瞬移到你正前方的下一个训练点。",
+"en": "",
+"title": "瞬移至下一区域"
+},
+"TeleportMovement/04": {
+"desc": "你的左侧有一条走廊。你可以直接向左侧转动真实身体，也可以将高亮摇杆向左拨动一下，视角便会向左分段转向 90 度。坐在沙发上游玩时，分段转向格外实用。现在试试看吧。",
+"en": "",
+"title": "分段转向"
+},
+"TeleportMovement/05": {
+"desc": "瞬移同样可以带你登上高处。看到正前方那个高大的障碍物了吗？再次将瞬移摇杆向前推住，同时抬起那只手柄，让指示射线落到障碍物顶部。松开摇杆，你就会直接瞬移到障碍物上方。",
+"en": "",
+"title": "向上瞬移"
+},
+"TeleportMovement/06": {
+"desc": "干得漂亮。这一次我们来试试向下瞬移：将指示射线朝下对准深坑，瞬移到你下方最近的那块平台上。",
+"en": "",
+"title": "向下瞬移"
+},
+"TeleportMovement/07": {
+"desc": "干得好。一路前往那条走廊的尽头，顺便巩固练习一下高低移动与分段转向吧。",
+"en": "",
+"title": "穿过走廊"
+},
+"TeleportMovement/08": {
+"desc": "有时你需要从低矮的障碍物下方钻过去。你可以直接蹲下真实身体，也可以将高亮摇杆向下推来实现下蹲。利用下蹲穿过那根管道到达另一侧吧。",
+"en": "",
+"title": "下蹲通行"
+},
+"TeleportMovement/09": {
+"desc": "棒极了！最后一项移动技巧是攀爬。要爬上面前的梯子，请用握持键抓住任意一侧的扶手，然后将手向下拉动，就能把自己的身体拉向空中。",
+"en": "",
+"title": "攀爬梯子"
+},
+"TeleportMovement/10": {
+"desc": "用另一只手抓住对侧扶手继续向下拉，就能一步步向上攀爬。现在一路爬到梯子顶端吧！",
+"en": "",
+"title": "爬到顶端"
+},
+"TeleportMovement/11": {
+"desc": "太出色了！你已经准备好迎接挑战了。综合运用刚才学到的所有技巧，抵达前方障碍训练场的终点吧。祝你好运！",
+"en": "",
+"title": "掌握度考核"
+},
+"TeleportMovement/12": {
+"desc": "恭喜！“瞬移移动”资格认证已完成。如果你想再跑一趟障碍训练场，尽管留下来体验——里面有好几条不同的路线可供探索！否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"ThrowingObjects/01": {
+"desc": "欢迎来到“投掷”资格认证。首先，用你惯用投掷手上的扳机键或握持键，抓起面前那支超大号飞镖。",
+"en": "",
+"title": "简介"
+},
+"ThrowingObjects/02": {
+"desc": "将飞镖举到视线略微偏上的位置，镖尖朝前，让你的目光正好看着飞镖尾翼的末端。换句话说，摆出平时准备掷飞镖的姿势！",
+"en": "",
+"title": "举起飞镖"
+},
+"ThrowingObjects/03": {
+"desc": "现在把飞镖投出去吧！用干脆但受控的动作轻轻将手向前送出，同时松开按键。试试看吧。",
+"en": "",
+"title": "掷出飞镖"
+},
+"ThrowingObjects/04": {
+"desc": "在 VR 里投掷确实有点难度，我们多练几次。再往飞镖靶上多投几支试试。",
+"en": "",
+"title": "VR 投掷并不容易"
+},
+"ThrowingObjects/05": {
+"desc": "好，咱们来试试更有挑战性的东西。拿起那块马蹄铁——和刚才一样，用投掷手上的扳机键或握持键抓住它。",
+"en": "",
+"title": "握住马蹄铁"
+},
+"ThrowingObjects/06": {
+"desc": "这一次，我们试试下手低抛。把马蹄铁放在胯部旁边，轻柔地向前挥手并同时松开按键。想象你正在低手投垒球，或者在玩丢沙包游戏——又或者嘛，就是在投马蹄铁！",
+"en": "",
+"title": "投掷马蹄铁"
+},
+"ThrowingObjects/07": {
+"desc": "顺便提醒一下：VR 的手部追踪并非完美无缺。尤其是当你的双手垂在身体两侧或靠近胯部时，VR 头显很容易丢失手柄追踪。你可能需要多尝试几种不同的投掷姿势，找到最适合自己的手感。",
+"en": "",
+"title": "手部追踪的局限"
+},
+"ThrowingObjects/08": {
+"desc": "再来多投几块马蹄铁吧。这一次，试着砸中马蹄铁沙坑里的那根立柱。",
+"en": "",
+"title": "马蹄铁最终练习"
+},
+"ThrowingObjects/09": {
+"desc": "干得漂亮！“投掷”资格认证已完成！你想留在这儿再练多久投掷都可以。练完之后，可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"TrapDoor Rifle/01": {
+"desc": "你好！欢迎来到“活门式枪械”资格认证。这款经典的后装枪拥有一套精巧又充满机械手感的闭锁机构，非常值得一学。首先，用射击手上的扳机键或握持键握住主握把，拿起这把活门式步枪。",
+"en": "",
+"title": "拿起枪械"
+},
+"TrapDoor Rifle/02": {
+"desc": "要为这把步枪装弹，第一步是打开枪膛。用另一只手的扳机键或握持键抓住高亮显示的枪膛卡笋，向上再向前拉动，即可像掀开活板门一样打开枪膛。",
+"en": "",
+"title": "掀开活门闭锁块"
+},
+"TrapDoor Rifle/03": {
+"desc": "很好。枪膛打开后，就可以往枪里装弹了。从桌上抓起一发弹药，塞进敞开的弹膛中。",
+"en": "",
+"title": "装填弹药"
+},
+"TrapDoor Rifle/04": {
+"desc": "弹药入膛后，该闭合枪膛了。用另一只手抓住刚才那个卡笋，向后再向下按压，直到听见“咔哒”一声锁定到位。",
+"en": "",
+"title": "合上活门闭锁块"
+},
+"TrapDoor Rifle/05": {
+"desc": "干得漂亮。接下来，你需要将击锤向后拉到底使其进入“待击”状态。用另一只手抓住击锤，一直向后拉到无法继续移动为止。",
+"en": "",
+"title": "向后扳起击锤"
+},
+"TrapDoor Rifle/06": {
+"desc": "现在一切就绪，扣动扳机开火吧。",
+"en": "",
+"title": "开火射击"
+},
+"TrapDoor Rifle/07": {
+"desc": "好枪法！在下一枪之前需要先重新装填。抓住枪膛卡笋向上并向前掀开，打开枪膛的同时会自动弹出空弹壳。",
+"en": "",
+"title": "打开枪膛"
+},
+"TrapDoor Rifle/08": {
+"desc": "空弹壳已经抛出，现在装入一发新弹药，再打一次那个标靶吧。露一手给我看看！",
+"en": "",
+"title": "掌握度考核"
+},
+"TrapDoor Rifle/09": {
+"desc": "资格认证完成！如果你想进一步了解活门式枪械，尽管留下来，我会为你再生成一些标靶。否则，你可以继续前往下一项资格认证，或者返回枢纽基地。",
+"en": "",
+"title": "认证完成"
+},
+"TrapDoor Rifle/10": {
+"desc": "活门式步枪是承前启后的一类过渡枪械，架起了从前装滑膛枪迈向现代后装步枪的桥梁。许多最早期的活门式步枪原本都是前装滑膛枪，后来才被改装为活门式枪机以发射金属定装弹。随着设计不断改良，它所能承受的膛压也越来越高。活门式步枪一直广泛服役到 19 世纪 90 年代初，才最终被克拉格-约根森（Krag–Jørgensen）等弹容量更大的栓动式步枪所取代。",
+"en": "",
+"title": "尾声花絮"
+},
+"UIStrings/ammoduplication": {
+"desc": "",
+"en": "弹药复制",
+"title": "弹药复制"
+},
+"UIStrings/back": {
+"desc": "",
+"en": "返回",
+"title": "返回"
+},
+"UIStrings/campaign": {
+"desc": "剧情推进、永久解锁与丰厚奖励。尽可能走得更远吧。",
+"en": "战役",
+"title": "战役"
+},
+"UIStrings/casual": {
+"desc": "",
+"en": "休闲",
+"title": "休闲"
+},
+"UIStrings/certificationrange": {
+"desc": "",
+"en": "认证靶场",
+"title": "认证靶场"
+},
+"UIStrings/challengesrange": {
+"desc": "",
+"en": "挑战靶场",
+"title": "挑战靶场"
+},
+"UIStrings/comingsoon": {
+"desc": "",
+"en": "敬请期待",
+"title": "敬请期待"
+},
+"UIStrings/competitive": {
+"desc": "",
+"en": "竞技",
+"title": "竞技"
+},
+"UIStrings/cost": {
+"desc": "",
+"en": "花费",
+"title": "花费"
+},
+"UIStrings/couldnotconnecttoserver": {
+"desc": "请稍后再试！",
+"en": "无法连接至服务器",
+"title": "无法连接至服务器"
+},
+"UIStrings/dailyrun": {
+"desc": "每天在全新关卡中角逐高分。仅每日首次行动计入成绩。",
+"en": "每日行动",
+"title": "每日行动"
+},
+"UIStrings/dailyruncomplete": {
+"desc": "",
+"en": "每日行动完成",
+"title": "每日行动完成"
+},
+"UIStrings/damagedealt": {
+"desc": "",
+"en": "造成伤害",
+"title": "造成伤害"
+},
+"UIStrings/damagetaken": {
+"desc": "",
+"en": "承受伤害",
+"title": "承受伤害"
+},
+"UIStrings/date": {
+"desc": "",
+"en": "日期",
+"title": "日期"
+},
+"UIStrings/deathpenalty": {
+"desc": "",
+"en": "死亡惩罚",
+"title": "死亡惩罚"
+},
+"UIStrings/depth": {
+"desc": "",
+"en": "深度",
+"title": "深度"
+},
+"UIStrings/died": {
+"desc": "",
+"en": "已阵亡",
+"title": "已阵亡"
+},
+"UIStrings/equipmentmode": {
+"desc": "",
+"en": "装备模式",
+"title": "装备模式"
+},
+"UIStrings/extracted": {
+"desc": "",
+"en": "已撤离",
+"title": "已撤离"
+},
+"UIStrings/extractedloot": {
+"desc": "",
+"en": "撤离战利品",
+"title": "撤离战利品"
+},
+"UIStrings/extractedlootvalue": {
+"desc": "",
+"en": "撤离战利品价值",
+"title": "撤离战利品价值"
+},
+"UIStrings/finalscore": {
+"desc": "",
+"en": "最终得分",
+"title": "最终得分"
+},
+"UIStrings/freeplay": {
+"desc": "纯粹图个乐的可配置练习模式。 | 畅玩任意已解锁的关卡。",
+"en": "自由游玩",
+"title": "自由游玩"
+},
+"UIStrings/friends": {
+"desc": "",
+"en": "好友",
+"title": "好友"
+},
+"UIStrings/global": {
+"desc": "",
+"en": "全球",
+"title": "全球"
+},
+"UIStrings/hphealed": {
+"desc": "",
+"en": "恢复生命值",
+"title": "恢复生命值"
+},
+"UIStrings/kills": {
+"desc": "",
+"en": "击杀数",
+"title": "击杀数"
+},
+"UIStrings/leaderboards": {
+"desc": "",
+"en": "排行榜",
+"title": "排行榜"
+},
+"UIStrings/levelreached": {
+"desc": "",
+"en": "到达层级",
+"title": "到达层级"
+},
+"UIStrings/levelseed": {
+"desc": "",
+"en": "关卡种子",
+"title": "关卡种子"
+},
+"UIStrings/load": {
+"desc": "",
+"en": "读取",
+"title": "读取"
+},
+"UIStrings/loading": {
+"desc": "",
+"en": "加载中",
+"title": "加载中"
+},
+"UIStrings/loadoutused": {
+"desc": "",
+"en": "使用配装",
+"title": "使用配装"
+},
+"UIStrings/missedday": {
+"desc": "",
+"en": "错过的日期",
+"title": "错过的日期"
+},
+"UIStrings/missedrun": {
+"desc": "你未能完成此次行动，明天再来试试吧！",
+"en": "错过的行动",
+"title": "错过的行动"
+},
+"UIStrings/myplace": {
+"desc": "",
+"en": "我的排名",
+"title": "我的排名"
+},
+"UIStrings/myscores": {
+"desc": "",
+"en": "我的成绩",
+"title": "我的成绩"
+},
+"UIStrings/notyetplayed": {
+"desc": "你还有时间！",
+"en": "尚未游玩",
+"title": "尚未游玩"
+},
+"UIStrings/options": {
+"desc": "",
+"en": "选项",
+"title": "选项"
+},
+"UIStrings/pulllevertobegin": {
+"desc": "",
+"en": "拉下拉杆以开始",
+"title": "拉下拉杆以开始"
+},
+"UIStrings/random": {
+"desc": "",
+"en": "随机",
+"title": "随机"
+},
+"UIStrings/result": {
+"desc": "",
+"en": "结果",
+"title": "结果"
+},
+"UIStrings/runhistory": {
+"desc": "",
+"en": "行动记录",
+"title": "行动记录"
+},
+"UIStrings/runstats": {
+"desc": "",
+"en": "行动统计",
+"title": "行动统计"
+},
+"UIStrings/rununfinished": {
+"desc": "明天再来试试吧！",
+"en": "行动未完成",
+"title": "行动未完成"
+},
+"UIStrings/sandboxes": {
+"desc": "",
+"en": "沙盒",
+"title": "沙盒"
+},
+"UIStrings/sandboxvendo": {
+"desc": "",
+"en": "沙盒 VendO 售货机",
+"title": "沙盒 VendO 售货机"
+},
+"UIStrings/save": {
+"desc": "",
+"en": "保存",
+"title": "保存"
+},
+"UIStrings/score": {
+"desc": "",
+"en": "得分",
+"title": "得分"
+},
+"UIStrings/selectcampaign": {
+"desc": "",
+"en": "选择战役",
+"title": "选择战役"
+},
+"UIStrings/selectlevel": {
+"desc": "",
+"en": "选择关卡",
+"title": "选择关卡"
+},
+"UIStrings/selectloadout": {
+"desc": "",
+"en": "选择配装",
+"title": "选择配装"
+},
+"UIStrings/spawnlocking": {
+"desc": "",
+"en": "生成锁定",
+"title": "生成锁定"
+},
+"UIStrings/spawnvendo": {
+"desc": "",
+"en": "生成 VendO 售货机？",
+"title": "生成 VendO 售货机？"
+},
+"UIStrings/spawnvendoinstartingroom": {
+"desc": "",
+"en": "在起始房间生成 VendO 售货机？",
+"title": "在起始房间生成 VendO 售货机？"
+},
+"UIStrings/start": {
+"desc": "",
+"en": "开始",
+"title": "开始"
+},
+"UIStrings/stealthbonus": {
+"desc": "",
+"en": "潜行奖励",
+"title": "潜行奖励"
+},
+"UIStrings/successfullyextracted": {
+"desc": "",
+"en": "成功撤离？",
+"title": "成功撤离？"
+},
+"UIStrings/thefacility": {
+"desc": "",
+"en": "设施",
+"title": "设施"
+},
+"UIStrings/timetaken": {
+"desc": "",
+"en": "用时",
+"title": "用时"
+},
+"UIStrings/today": {
+"desc": "",
+"en": "今天",
+"title": "今天"
+},
+"UIStrings/untilnextdailyrun": {
+"desc": "",
+"en": "距离下次每日行动",
+"title": "距离下次每日行动"
+},
+"UIStrings/yourmoney": {
+"desc": "",
+"en": "你的资金：",
+"title": "你的资金："
+},
+"VendOS/ChipR/UploadComplete": {
+"desc": "",
+"en": "上传完成",
+"title": ""
+},
+"VendOS/ChipR/UploadingItem": {
+"desc": "",
+"en": "正在上传物品",
+"title": ""
+},
+"VendOS/SpawnR/FillableSpawnPrefix": {
+"desc": "",
+"en": "生成 ×",
+"title": ""
+},
+"VendOS/SpawnR/FillableUnknownName": {
+"desc": "",
+"en": "未知",
+"title": ""
+},
+"Vendos/SpawnR/EmptyablePrefix": {
+"en": "卸下 ×"
+},
+"WienRpedia/Definitions/caliber": {
+"desc": "口径是对弹头直径或枪膛内径的度量标准，通常以小数英寸（如 .45）或公制毫米（如 9mm）来表示。",
+"en": "口径",
+"title": "口径"
+},
+"WienRpedia/Definitions/chips": {
+"desc": "供 VendO 读取的计算机芯片，可用于解锁新物品、新关卡与新应用程序等各类功能。",
+"en": "芯片",
+"title": "芯片"
+},
+"WienRpedia/Definitions/experinece": {
+"desc": "完成工单、资格认证与挑战均可获得经验值；在设施行动中表现出色同样能赢得经验值。",
+"en": "经验值",
+"title": "经验值"
+},
+"WienRpedia/Definitions/foodstuff": {
+"desc": "外观与食品颇为相似，但在法律定义上与真正的食品截然不同。",
+"en": "类食品物料",
+"title": "类食品物料"
+},
+"WienRpedia/Definitions/hdilf": {
+"desc": "热狗摄入负荷系数（Hot Dog Intake Load Factor）",
+"en": "HDILF",
+"title": "HDILF"
+},
+"WienRpedia/Definitions/health": {
+"desc": "衡量一名香肠人在发生……“非自愿解体”之前能够承受多少伤害的指标。包括你在内的每一名香肠人都拥有生命值上限与当前生命值。",
+"en": "生命值",
+"title": "生命值"
+},
+"WienRpedia/Definitions/hgdapamt": {
+"desc": "专为审计、测试并核验军用手榴弹是否严丝合缝契合德国制式标准手掌人体工学尺寸而设立的权威机构。",
+"en": "HGDApAmt",
+"title": "HGDApAmt"
+},
+"WienRpedia/Definitions/hisec": {
+"desc": "Hi-Sec（即“高安保级”）是一项武器安保分级标准。凡口径大于 .32 ACP 且具备以下任意一项特征的枪械均被列为高安保级武器：采用可拆卸弹匣、具备快慢机连发选择功能，或装填有高爆弹药。此外，所有爆炸物军火也一律归为高安保级违禁品。",
+"en": "高安保级（Hi-Sec）",
+"title": "高安保级（Hi-Sec）"
+},
+"WienRpedia/Definitions/inventorygrid": {
+"desc": "可同时容纳一件或多件物品的网格化储物空间。物品栏网格所能装下的物品数量取决于每件物品所占的网格尺寸。",
+"en": "物品栏网格",
+"title": "物品栏网格"
+},
+"WienRpedia/Definitions/inventoryslots": {
+"desc": "物品槽位允许你存放或装备特定类型的物品。部分槽位仅限制物品尺寸，而另一些槽位则有更严格的类型限制（例如头部装备槽）。",
+"en": "物品槽位",
+"title": "物品槽位"
+},
+"WienRpedia/Definitions/itemgridsize": {
+"desc": "物品栏网格是一种网格化储物方式。每件物品都具有“宽 × 高”（X × Y）的格子尺寸，决定了它在物品栏网格中占用的空间大小。",
+"en": "物品网格尺寸",
+"title": "物品网格尺寸"
+},
+"WienRpedia/Definitions/itemslotsize": {
+"desc": "每件物品都具有槽位尺寸属性：小型、中型、大型或超大型。该属性决定了存放这件物品所需的最小口袋或物品槽位尺寸。",
+"en": "物品槽位尺寸",
+"title": "物品槽位尺寸"
+},
+"WienRpedia/Definitions/kineticlobbying": {
+"desc": "通过高速弹药互射对政府决策施加合法影响力的行为。",
+"en": "动能游说",
+"title": "动能游说"
+},
+"WienRpedia/Definitions/mass": {
+"desc": "每件物品、武器与装备都有各自的质量。你身上穿戴与手中握持的所有物品、武器和装备的总质量决定了你的负重程度，进而影响移动速度与强化道具的作用效果。",
+"en": "质量",
+"title": "质量"
+},
+"WienRpedia/Definitions/meat": {
+"desc": "游戏中的四大核心资源之一，用于制造物品与基地升级。",
+"en": "肉料",
+"title": "肉料"
+},
+"WienRpedia/Definitions/metal": {
+"desc": "游戏中的四大核心资源之一，用于制造物品与基地升级。",
+"en": "金属",
+"title": "金属"
+},
+"WienRpedia/Definitions/money": {
+"desc": "游戏中的四大核心资源之一，用于制造物品与基地升级。",
+"en": "资金",
+"title": "资金"
+},
+"WienRpedia/Definitions/mustard": {
+"desc": "游戏中的四大核心资源之一，用于制造物品与基地升级。",
+"en": "芥末酱",
+"title": "芥末酱"
+},
+"WienRpedia/Definitions/pockets": {
+"desc": "口袋是用于挂载或存放单件物品的位置。每个口袋都有固定尺寸（小型、中型、大型、超大型），只能装入尺寸小于或等于该口袋尺寸的物品。",
+"en": "口袋",
+"title": "口袋"
+},
+"WienRpedia/Definitions/powerup": {
+"desc": "用力捏碎即可触发对应状态增益效果的一次性消耗品。",
+"en": "强化道具",
+"title": "强化道具"
+},
+"WienRpedia/Definitions/sosig": {
+"desc": "今日即可拥抱未来的新一代顶尖有知觉超级士兵！",
+"en": "香肠人",
+"title": "香肠人"
+},
+"WienRpedia/Definitions/urwurst": {
+"desc": "一根永久封存在透明树脂中的唯一基准热狗标本，作为衡量一切香肠质量、体积与热量的不可动摇之物理度量衡原器。",
+"en": "原初香肠",
+"title": "原初香肠"
+},
+"WienRpedia/ExamplePageA": {
+"desc": "吐司焗豆是一道在切片<link=\"def:ExampleTagA\">烤吐司</link>上铺满<link=\"page:ExamplePageB\">茄汁焗豆</link>的简餐。这道菜在英国尤为流行，是公认的英式料理代表。\n\n归根结底，只要把<link=\"page:ExamplePageB\">茄汁焗豆</link>浇在<link=\"def:ExampleTagA\">烤吐司</link>上，就能算作这道菜。\n\n培根五花肉牛肩肉牛腩排，风干牛肉碎牛臀肉波兰熏肠博洛尼亚大红肠意式培根汉堡肉饼牛短肋排猪肋排。烘肉卷西冷牛排安杜伊熏肠肉丸牛腱里脊菲力牛排帕尔马生火腿。牛短肋排生火腿五花肉咸牛肉，风干牛肉片里脊猪肉丸水牛肉。鸡肉猪肋排安杜伊熏肠牛臀肉牛尾布丁血肠后臀尖肉德式烤肉糕。\n\n\n肥背膘博洛尼亚红肠肉眼牛排，臀尖牛排火鸡舌五花肉。红肠牛腱肉饼猪颊肉，牛肩肉牛肉干猪肉。汉堡肉安杜伊熏肠生火腿，法兰克福香肠意式脆皮烤猪肉串烤肉块牛肩三角肉烤肉糕球尖牛排猪排。臀尖肉猪肉培根牛腱风干牛肉肉饼水牛咸牛肉猪肩碎牛臀意式大香肠安杜伊猎人干肠肉干前腰脊肉。汉堡纽约客牛排牛肉，法兰克福香肠牛肩波兰熏肠火腿肘。牛肋排火腿牛短肋肩峰肉萨拉米烤肉块。\n\n\n布丁香肠前腰脊肉眼培根，牛肩牛腱猪里脊脆皮烤肉。T骨牛排汉堡球尖肉猪肋排烤肉糕安杜伊肉干牛腱旋转烤肉。火鸡火腿培根牛肩烘肉卷汉堡前腰脊牛胸肉鹿肉。牛肩猪肋排风干牛肉猪里脊，牛肉鸡肉肉饼肉干牛腱萨拉米肉眼咸牛肉猪肉培根。鸡肉碎牛臀后臀尖意式培根牛腱生火腿肉丸猪肩牛肋排大香肠三角肉火腿。\n\n\n牛腱球尖肉牛胸肉培根。纽约客牛排烤肉块牛臀猪尾。牛腱猪肋排肉饼，菲力牛排前腰脊猪颊肉肉丸火鸡鸭酿鸡肉干。牛肋排球尖旋转烤肉大香肠汉堡法兰克福香肠肉干。\n\n\n咸牛肉碎牛臀纽约客牛排，安杜伊烘肉卷西冷风干牛肉大香肠后臀尖培根肉饼烤肉糕猪排。牛腱牛腩碎牛臀猪排风干牛肉肉丸旋转烤肉球尖猪肉。培根猪排猪尾火腿牛臀旋转烤肉。生火腿猪颊肉，猪排牛肩臀尖烤肉糕烘肉卷牛肋排肩峰肉牛胸肉饼肥背膘香肠。咸牛肉猪肉汉堡，牛舌肉眼香肠烘肉卷生火腿猪肉球尖后臀尖大香肠。大香肠波兰熏肠脆皮烤肉法兰克福香肠，风干牛肉香肠牛舌肉眼猎人干肠火鸡腿里脊。鹿肉牛肩球尖牛短肋，三角肉牛胸旋转烤肉。",
+"en": "",
+"title": "吐司焗豆"
+},
+"WienRpedia/ExamplePageB": {
+"desc": "茄汁焗豆是一道传统菜肴，通常选用白芸豆先焯水半熟，再浸入酱汁中长时间低温慢烤而成。不过罐装茄汁焗豆并非真正烘烤出来的，而是通过<link=\"def:ExampleTagB\">蒸汽</link>工艺炖煮熟化的。\n\n\n茄汁焗豆最常见的吃法是铺在<link=\"def:ExampleTagA\">烤吐司</link>上（即<link=\"page:ExamplePageA\">“吐司焗豆”</link>），或是作为全套英式早餐的一部分。位于威尔士塔尔伯特港的“卓越焗豆博物馆”便曾专门为致敬茄汁焗豆而建。\n\n培根五花肉牛肩肉牛腩排，风干牛肉碎牛臀肉波兰熏肠博洛尼亚大红肠意式培根汉堡肉饼牛短肋排猪肋排。烘肉卷西冷牛排安杜伊熏肠肉丸牛腱里脊菲力牛排帕尔马生火腿。牛短肋排生火腿五花肉咸牛肉，风干牛肉片里脊猪肉丸水牛肉。鸡肉猪肋排安杜伊熏肠牛臀肉牛尾布丁血肠后臀尖肉德式烤肉糕。\n\n\n肥背膘博洛尼亚红肠肉眼牛排，臀尖牛排火鸡舌五花肉。红肠牛腱肉饼猪颊肉，牛肩肉牛肉干猪肉。汉堡肉安杜伊熏肠生火腿，法兰克福香肠意式脆皮烤猪肉串烤肉块牛肩三角肉烤肉糕球尖牛排猪排。臀尖肉猪肉培根牛腱风干牛肉肉饼水牛咸牛肉猪肩碎牛臀意式大香肠安杜伊猎人干肠肉干前腰脊肉。汉堡纽约客牛排牛肉，法兰克福香肠牛肩波兰熏肠火腿肘。牛肋排火腿牛短肋肩峰肉萨拉米烤肉块。\n\n\n布丁香肠前腰脊肉眼培根，牛肩牛腱猪里脊脆皮烤肉。T骨牛排汉堡球尖肉猪肋排烤肉糕安杜伊肉干牛腱旋转烤肉。火鸡火腿培根牛肩烘肉卷汉堡前腰脊牛胸肉鹿肉。牛肩猪肋排风干牛肉猪里脊，牛肉鸡肉肉饼肉干牛腱萨拉米肉眼咸牛肉猪肉培根。鸡肉碎牛臀后臀尖意式培根牛腱生火腿肉丸猪肩牛肋排大香肠三角肉火腿。\n\n\n牛腱球尖肉牛胸肉培根。纽约客牛排烤肉块牛臀猪尾。牛腱猪肋排肉饼，菲力牛排前腰脊猪颊肉肉丸火鸡鸭酿鸡肉干。牛肋排球尖旋转烤肉大香肠汉堡法兰克福香肠肉干。\n\n\n咸牛肉碎牛臀纽约客牛排，安杜伊烘肉卷西冷风干牛肉大香肠后臀尖培根肉饼烤肉糕猪排。牛腱牛腩碎牛臀猪排风干牛肉肉丸旋转烤肉球尖猪肉。培根猪排猪尾火腿牛臀旋转烤肉。生火腿猪颊肉，猪排牛肩臀尖烤肉糕烘肉卷牛肋排肩峰肉牛胸肉饼肥背膘香肠。咸牛肉猪肉汉堡，牛舌肉眼香肠烘肉卷生火腿猪肉球尖后臀尖大香肠。大香肠波兰熏肠脆皮烤肉法兰克福香肠，风干牛肉香肠牛舌肉眼猎人干肠火鸡腿里脊。鹿肉牛肩球尖牛短肋，三角肉牛胸旋转烤肉。",
+"en": "",
+"title": "茄汁焗豆"
+},
+"WienRpedia/ExampleTagA": {
+"desc": "经过烘烤（微焦上色）处理的切片面包。",
+"en": "",
+"title": "烤吐司"
+},
+"WienRpedia/ExampleTagB": {
+"desc": "水的气态高温形态，当水在达到或高于沸点温度、由液态转变为气态时形成。",
+"en": "",
+"title": "蒸汽"
+},
+"WienRpedia/Pages/alarmbuttons": {
+"desc": "香肠人可通过按下这些按钮来拉响警报，提升当前设施楼层的警戒等级。",
+"en": "警报按钮",
+"title": "警报按钮"
+},
+"WienRpedia/Pages/alarmlights": {
+"desc": "当设施楼层处于警戒升级状态时，该警示灯便会亮起。",
+"en": "警报灯",
+"title": "警报灯"
+},
+"WienRpedia/Pages/alertlaserfield": {
+"desc": "利用一束或多束聚焦光束侦测香肠人与物体；一旦发现未授权的玩家或物品便会提升警报等级。它们受房间内的<p:securitynodes>安保节点</p>控制，仅在至少有一个安保节点正常运作时才会生效。",
+"en": "警戒激光力场",
+"title": "警戒激光力场"
+},
+"WienRpedia/Pages/alertresponsesosigs": {
+"desc": "身披黑色防弹护甲、头戴酷炫墨镜便是它们的标志性装扮。它们全副武装地配备重火力<p:sosigguns>香肠枪</p>，专门在<p:securityalertresponse>安保警报响应</p>被触发时紧急出动围剿入侵者。",
+"en": "警报响应香肠人",
+"title": "警报响应香肠人"
+},
+"WienRpedia/Pages/ammoweenies": {
+"desc": "弹药小香肠机会为附近的<p:facilitysosig>设施香肠人</p>提供增益，使其手中的香肠枪持续不断地自动补满弹药。",
+"en": "弹药小香肠机",
+"title": "弹药小香肠机"
+},
+"WienRpedia/Pages/attachments": {
+"desc": "附件是用于改变或提升<d:firearms>枪械</d>功能性、操控手感或外观造型的战术配件，涵盖握把、战术灯、瞄准具与消音器等各类器材。",
+"en": "枪械附件",
+"title": "枪械附件"
+},
+"WienRpedia/Pages/backpacks": {
+"desc": "背包可用于携行装备与战利品。不同款式的背包会根据其尺寸与内部结构容纳不同数量的物品。",
+"en": "背包",
+"title": "背包"
+},
+"WienRpedia/Pages/ballammo": {
+"desc": "普通弹（Ball Ammo）泛指一系列密度较高的标准常规弹头（最常见的便是<p:fullmetaljacketammo>全金属被甲弹</p>），适用于既不需要针对硬目标强化<p:penetration>穿透</p>、也不追求在软目标体内增大<p:expansion>扩张</p>的常规射击场景。",
+"en": "普通弹",
+"title": "普通弹"
+},
+"WienRpedia/Pages/barrierlaserfield": {
+"desc": "阻挡未获授权的香肠人与物体穿过。",
+"en": "屏障激光力场",
+"title": "屏障激光力场"
+},
+"WienRpedia/Pages/belts": {
+"desc": "腰带可在你的腰部周围提供多个挂载口袋，口袋可根据对应尺寸存放不同物品。",
+"en": "腰带",
+"title": "腰带"
+},
+"WienRpedia/Pages/blanksammo": {
+"desc": "空包弹是一种装有有效底火（通常也装有发射药）、但不含弹头的特殊弹药，主要用于战术训练或发射枪榴弹。若未加装空包弹助推器，发射空包弹将无法产生足够膛压驱动自动装填枪械完成自动循环。",
+"en": "空包弹",
+"title": "空包弹"
+},
+"WienRpedia/Pages/blowback": {
+"desc": "自由枪机式自动原理（常称直接自由枪机式）是一种直接利用<p:recoil>发射弹药产生的向后冲量</p>来推动枪机完成自动循环的枪械工作原理。\n自由枪机式枪械不设刚性闭锁机构，枪机仅靠复进簧顶在弹膛后方。当弹头受火药燃气推动沿枪管向前加速时，等大反向的膛压会通过弹壳底部向后推压枪机面，推动枪机克服复进簧阻力向后运动。枪机后坐过程中一并完成抽壳、抛壳，并使击锤或击针重新进入待击状态；随后复进簧将枪机推回前方，从<p:feeddevice>供弹具</p>中推新一发弹药入膛，准备下一次射击。\n在实际应用中，自由枪机式仅适用于膛压较低的小威力弹药。由于枪机后坐速度与弹药后坐冲量成正比，若膛压尚未下降时枪机便过早、过快后退开膛，失去弹膛壁支撑的高压弹壳便可能发生炸壳破裂。直接自由枪机式不设任何<p:delayedblowback>延迟开锁</p>或刚性闭锁机构，若想减缓枪机后坐速度就只能单纯增加枪机配重，而这在大威力弹药上很快就会变得笨重得不切实际。\n自由枪机式常见于发射低<p:recoil>后坐力</p>手枪弹的自卫手枪，以及早期或低成本冲锋枪。",
+"en": "自由枪机式",
+"title": "自由枪机式"
+},
+"WienRpedia/Pages/boltaction": {
+"desc": "栓动式<p:firearmaction>枪机机构</p>是一类依靠枪机旋转闭锁、并由射手手动前后往复推拉枪机完成供弹循环的枪械。\n栓动式枪械利用枪机头上的闭锁突笋在射击瞬间锁紧枪膛。装填时，先手动开锁并将枪机向后拉出以抽出、抛飞弹膛内的弹壳，再将枪机向前推回以推新一发弹药入膛，最后手动闭锁使武器重新进入待击状态。\n传统旋转后拉栓动式枪械通过旋转拉机柄，使枪机闭锁突笋转入或转出机匣内对应的闭锁支撑面来实现闭锁与开锁。\n直拉式栓动枪机的原理基本一致，但射手只需前后直线推拉拉机柄，拉机柄上的凸起会沿枪机曲面滑槽自动驱动枪机头完成旋转开闭锁，省去了手动旋转拉机柄的步骤。",
+"en": "栓动式",
+"title": "栓动式"
+},
+"WienRpedia/Pages/breakaction": {
+"desc": "中折式<p:firearmaction>枪机机构</p>是一类通过铰链轴将枪管相对于机匣向下折转打开以进行装填的枪械。弹药由射手直接手动塞入弹膛。中折式枪械既可采用折开枪管时自动使内置击锤复位待击的“自动待击”设计，也可采用需手动扳起的外露式击锤。",
+"en": "中折式",
+"title": "中折式"
+},
+"WienRpedia/Pages/breechloading": {
+"desc": "后装填是指直接从枪管尾端（枪膛后部）将弹药装入弹膛的装填方式。",
+"en": "后装填",
+"title": "后装填"
+},
+"WienRpedia/Pages/bullets": {
+"desc": "弹头是枪械发射出去的固体投射物，也是整发<p:rounds>枪弹（定装弹）</p>的核心组成部分。弹头通常依据其<d:caliber>口径</d>与<p:projectiletype>结构类型</p>来进行描述和分类。",
+"en": "弹头",
+"title": "弹头"
+},
+"WienRpedia/Pages/burstfire": {
+"desc": "点射（固定连发）是指扣住扳机不放时，枪械会自动连续射出预设发数的弹药（如三连发），随后自动停止射击，直至射手松开扳机并重新扣下才能再次开火的射击模式。\n根据点射限制器机械结构的不同，点射机构可分为“无记忆”与“带记忆”两类：无记忆点射机构每次扣满扳机都会固定打出完整发数；而带计数记忆的点射机构则会通过棘轮“记住”上一轮已打出的发数，一旦累计达到预设发数即停止射击。举例来说，在带记忆的三连发模式下，如果你中途松手只打了 2 发，那么下一次扣动扳机时枪械只会补打剩下的 1 发便停火，必须再次松开并重扣扳机才会开启新一轮三连发。",
+"en": "点射",
+"title": "点射"
+},
+"WienRpedia/Pages/certificationcategories": {
+"desc": "为了方便查阅学习，各项资格认证均按主题归入不同分类中。你可以随时查看自己在每个分类下的完成百分比进度。",
+"en": "资格认证分类",
+"title": "资格认证分类"
+},
+"WienRpedia/Pages/certificationrange": {
+"desc": "在这里你可以系统学习在实战中取得成功所需的全部操作技巧与枪械知识。",
+"en": "认证靶场",
+"title": "认证靶场"
+},
+"WienRpedia/Pages/certifications": {
+"desc": "每项资格认证都由一系列循序渐进的实操步骤组成，旨在手把手教你掌握游戏中的方方面面。",
+"en": "资格认证",
+"title": "资格认证"
+},
+"WienRpedia/Pages/challengerange": {
+"desc": "挑战靶场为玩家提供了全方位检验自身实力的舞台，涵盖射击、近战格斗、身法移动与物品操控等多个领域。",
+"en": "挑战靶场",
+"title": "挑战靶场"
+},
+"WienRpedia/Pages/characters": {
+"desc": "",
+"en": "角色",
+"title": "角色"
+},
+"WienRpedia/Pages/chipr": {
+"desc": "这款应用可用于扫描你在场景中搜寻到或完成工单获得的<d:chips>芯片</d>。扫描芯片不仅能在 <p:spawnr>SpawnR</p> 中解锁新物品，有时甚至能为 VendOS 安装全新的应用程序。",
+"en": "ChipR",
+"title": "ChipR"
+},
+"WienRpedia/Pages/cleanseeffect": {
+"desc": "清除当前所有生效中的<p:statuseffects>状态效果</p>，并在持续期间免疫新的状态效果。",
+"en": "净化效果",
+"title": "净化效果"
+},
+"WienRpedia/Pages/clothes": {
+"desc": "服装可以改变你的外观装扮。",
+"en": "服装",
+"title": "服装"
+},
+"WienRpedia/Pages/compressedair": {
+"desc": "压缩空气是气步枪与气手枪中用于驱动弹丸出膛的推进气体。高压空气储存在气瓶或气室中并通过气泵加压；击发时阀门瞬间释放高压气流，无需火药爆燃即可将<p:bullets>弹头</p>高速射出枪管。",
+"en": "压缩空气式",
+"title": "压缩空气式"
+},
+"WienRpedia/Pages/configur": {
+"desc": "用于调整各项游戏设置的应用程序。",
+"en": "Configur",
+"title": "Configur"
+},
+"WienRpedia/Pages/copperplatedroundnoseammo": {
+"desc": "镀铜圆头弹（CPRN）是一类在铅芯表面电镀一层薄铜皮构成的弹头。镀铜圆头弹与<p:fullmetaljacketammo>全金属被甲弹（FMJ）</p>颇为相似，但由于电镀铜层比冲压金属被甲脆弱得多，它大多用于膛压与初速较低的弹药。",
+"en": "镀铜圆头弹",
+"title": "镀铜圆头弹"
+},
+"WienRpedia/Pages/damageresistanceeffect": {
+"desc": "你受到的所有伤害降低 90%。",
+"en": "伤害抗性效果",
+"title": "伤害抗性效果"
+},
+"WienRpedia/Pages/delayedblowback": {
+"desc": "延迟自由枪机式（半自由枪机式）泛指在<p:blowback>自由枪机式</p>基础上增设开锁延迟机构、以防射击瞬间枪机过快后退开膛的自动原理。\n延迟自由枪机式通常利用某种机械杠杆比或几何斜面传递劣势，使顶住弹底的枪机头在后坐初期的加速远慢于枪机框主体，从而为膛压下降争取宝贵时间。采用这一原理既是为了兼容更大威力的弹药，也能大幅减轻枪机质量，为射手带来更柔和顺滑的后坐手感。\n常见的延迟自由枪机设计包括滚柱延迟、径向延迟、杠杆延迟与气体延迟等。\n延迟自由枪机式广泛运用于现代冲锋枪，有时也见于部分步枪与机枪。",
+"en": "延迟自由枪机式",
+"title": "延迟自由枪机式"
+},
+"WienRpedia/Pages/detonatorweenies": {
+"desc": "自爆小香肠机会锁定威胁目标并全速猛撞过去，产生类似破片手榴弹的剧烈爆炸。",
+"en": "自爆小香肠机",
+"title": "自爆小香肠机"
+},
+"WienRpedia/Pages/directgasimpingement": {
+"desc": "气吹式（直接导气式）是一种从枪管导气孔引出火药燃气，经导气管直接吹向枪机框受气凹面以推动枪机后坐的导气式自动原理。\n气吹式常与 AR-10 及其衍生枪族所采用的<p:internalgaspiston>内嵌式导气活塞</p>相混淆——后者的燃气进入枪机框内部密闭膨胀室做功，而真正的气吹式则是燃气直接吹推枪机框外部受气面。\n气吹式同样必须配合旋转闭锁或偏移闭锁等刚性闭锁机构使用，仅见于 20 世纪中叶的少数步枪（例如法国 MAS-49 半自动步枪）。",
+"en": "气吹式",
+"title": "气吹式"
+},
+"WienRpedia/Pages/doubleactionrevolver": {
+"desc": "双动式转轮手枪的显著特征在于只需扣动一次扳机即可先后完成两项动作：带动转轮旋转对准枪管并向后拉起击锤，紧接着释放击锤完成击发。许多双动式转轮手枪同样支持先手动扳起击锤，从而进入扳机力更轻、行程更短的<p:singleaction>单动式</p>击发模式。",
+"en": "双动式转轮手枪",
+"title": "双动式转轮手枪"
+},
+"WienRpedia/Pages/doubleactiontrigger": {
+"desc": "双动式扳机是指扣动扳机的过程中同时完成“向后拉起击锤（或击针）”与“释放击锤击发”两项动作的扳机结构。双动式扳机最常见于转轮手枪（扣扳机时还会同步拨动转轮旋转并锁定对准枪管）以及部分外露击锤式半自动手枪。\n将双动功能与<p:singleactiontrigger>单动式</p>功能结合在一起，便构成了俗称“双动/单动”（DA/SA）的混合式扳机：当击锤处于放下状态时，直接长行程扣动扳机即可双动拉起击锤并击发；而一旦击锤被手动扳起，或是在自动手枪射击后被后坐的套筒自动压倒待击，扳机便会切换为轻巧干脆的单动待击模式。",
+"en": "双动式扳机",
+"title": "双动式扳机"
+},
+"WienRpedia/Pages/earpro": {
+"desc": "可改变你的听觉效果与外观造型的耳部装备。",
+"en": "护耳装备",
+"title": "护耳装备"
+},
+"WienRpedia/Pages/enblocclip": {
+"desc": "漏夹（又称曼利夏式弹夹）是一种连同弹药一起整块塞入枪械<p:internalmagazine>内置弹仓</p>并留在枪内工作的<p:roundcontainers>装弹容器</p>。漏夹将整组弹药固定为一个整体，极大提升了装填与退弹的便捷度和速度；但与<p:stripperclip>桥夹</p>相比，漏夹最大的缺点在于没有漏夹时弹仓便无法正常供弹。",
+"en": "漏夹",
+"title": "漏夹"
+},
+"WienRpedia/Pages/expansion": {
+"desc": "扩张变形是指弹头命中目标后向外翻卷撑开或压扁墩粗的物理特性。扩张型弹头的设计初衷是在目标体内迅速倾泻全部动能，同时限制过度穿透以免误伤后方。弹头扩张会增大迎面截面积、降低截面密度，从而减小穿透深度并大幅强化能量传递效率。\n<p:jacketedhollowpointammo>空尖弹</p>利用弹尖凹腔在贯入软组织时产生的流体静压将腔壁向外撑开翻卷成蘑菇状；而<p:leadamm>全铅弹</p>则单纯依靠撞击压力发生塑性形变，往往直接被拍扁墩粗而非呈规则蘑菇状翻卷。",
+"en": "扩张变形",
+"title": "扩张变形"
+},
+"WienRpedia/Pages/extruders": {
+"desc": "像你这样的香肠人就是从这里被挤出并投放到关卡中的。",
+"en": "挤出生成台",
+"title": "挤出生成台"
+},
+"WienRpedia/Pages/eyepro": {
+"desc": "眼镜与面罩类装备，可改变你的视觉效果与外观造型。",
+"en": "护目装备",
+"title": "护目装备"
+},
+"WienRpedia/Pages/facilityrobots": {
+"desc": "",
+"en": "设施机器人",
+"title": "设施机器人"
+},
+"WienRpedia/Pages/facilitysosigs": {
+"desc": "",
+"en": "设施香肠人",
+"title": "设施香肠人"
+},
+"WienRpedia/Pages/fallingblock": {
+"desc": "升降闭锁式是一类利用沿垂直（或斜向）导槽上下滑动的闭锁块来封闭弹膛的后装枪械，通常通过扳动枪身下方的手指杠杆来控制闭锁块的升降开闭。",
+"en": "升降闭锁式",
+"title": "升降闭锁式"
+},
+"WienRpedia/Pages/feeddevice": {
+"desc": "供弹具是指在枪械操作与射击循环过程中，负责容纳弹药并将其逐发送入弹膛的机构与装置。",
+"en": "供弹具",
+"title": "供弹具"
+},
+"WienRpedia/Pages/firearmaction": {
+"desc": "枪机机构（动作方式）是指枪械完成待击准备、装填供弹与抽壳退弹的核心机械结构。\n<p:breakaction>中折式</p>\n<p:boltaction>栓动式</p>\n<p:pumpaction>泵动式</p>\n<p:leveraction>杠杆式</p>\n<p:rollingblock>滚转闭锁式</p>\n<p:rollingblock>滚转闭锁式</p>\n<p:fallingblock>升降闭锁式</p>\n<p:singleactionrevolver>单动式转轮手枪</p>\n<p:doubleactionrevolver>双动式转轮手枪</p>\n<p:preloaded>预装填式</p>\n<p:flintlock>燧发式</p>\n<p:wheellock>簧轮式</p>\n<p:compressedair>压缩空气式</p>\n<p:trapdoor>活门式</p>\n",
+"en": "枪机机构",
+"title": "枪机机构"
+},
+"WienRpedia/Pages/firingmode": {
+"desc": "射击模式描述了扣动一次扳机与枪械实际击发行为之间的对应关系。非自动枪械均为<p:manualfire>手动射击</p>；自动装填枪械常见的射击模式则包括<p:semiautomaticfire>半自动</p>、<p:fullyautomaticfire>全自动</p>与<p:burstfire>点射</p>。",
+"en": "射击模式",
+"title": "射击模式"
+},
+"WienRpedia/Pages/flintlock": {
+"desc": "燧发式是一种利用燧石撞击钢制火镰产生火花来引燃火药的古典<p:firearmaction>枪机机构</p>，常见于各类<p:muzzleloading>前装填</p>枪械。\n在燧发枪机中，击锤夹钳上固定着一块尖锐燧石，火镰下方的药池内则盛有少量引火黑火药；钢制火镰既是摩擦生火的撞击面，平时也兼作药池盖以保护引药。扣动扳机后，击锤携燧石猛刮过火镰表面并将其掀开，迸射出的火星落入下方药池点燃引药，进而通过火门引燃枪管内的主发射药。",
+"en": "燧发式",
+"title": "燧发式"
+},
+"WienRpedia/Pages/floatingmines": {
+"desc": "飘浮游荡在设施走廊中的感应水雷，一旦未获授权的香肠人靠得太近便会立即引爆。",
+"en": "悬浮雷",
+"title": "悬浮雷"
+},
+"WienRpedia/Pages/frangibleammo": {
+"desc": "易碎弹是一类由金属粉末烧结压制而成的特种弹头，撞击硬质表面时会瞬间粉碎成细末以防跳弹。易碎弹的密度低于<p:ballammo>铅芯普通弹</p>。设施内配发的易碎弹可通过弹头表面的蓝色聚合物涂层加以识别，且其装药膛压通常低于常规普通弹。",
+"en": "易碎弹",
+"title": "易碎弹"
+},
+"WienRpedia/Pages/fullmetaljacketammo": {
+"desc": "全金属被甲弹（FMJ）是一类由高密度铅芯外包一层较硬金属壳（通常为铜合金被甲）构成的弹头。铜被甲能减少枪管挂铅积垢、比裸铅弹供弹更顺畅可靠，并且能够承受足以令纯铅弹头变形甚至解体的高初速。人们常说的<p:ballammo>“普通弹”</p>通常指的就是全金属被甲弹。",
+"en": "全金属被甲弹",
+"title": "全金属被甲弹"
+},
+"WienRpedia/Pages/fullyautomaticfire": {
+"desc": "全自动射击是指只要扣住扳机不放，枪械便会连续不断地自动循环射击，直至射手松开扳机或供弹具内弹药耗尽为止的射击模式。",
+"en": "全自动射击",
+"title": "全自动射击"
+},
+"WienRpedia/Pages/gametab": {
+"desc": "???",
+"en": "游戏页",
+"title": "游戏页"
+},
+"WienRpedia/Pages/gauge": {
+"desc": "号径（Gauge，常译作“号”）是一种沿用至今的传统霰弹枪内径度量单位。号径的定义是：用整整 1 磅纯铅，能铸造出多少颗直径恰好等于该枪管内径的实心铅球。举例来说，1 磅纯铅若能铸出 12 颗与枪膛内径等大的铅球（每颗重 1/12 磅），该枪管即为“12 号”（12-gauge）口径。因此，号径数字越大，实际的枪管口径反而越细。",
+"en": "号径",
+"title": "号径"
+},
+"WienRpedia/Pages/germany": {
+"desc": "<b>德国</b>是一个以孕育了<p:hotdog>热狗</p>及其他次等香肠而闻名于世的国家。\n\n除由<d:hgdapamt>手榴弹尺寸适配性审查局（Handgranatendimensionierungsangemessenheitsprüfungsamt）</d>全面监管手榴弹规格比例外，该部门还负责维护《香肠认证规程》（Wurstzertifizierungsprotokoll）——规程严令：任何未能严丝合缝符合官方<d:urwurst>原初香肠</d>精确几何尺寸的<p:hotdog>热狗</p>，一律须回炉熔炼为工业级润滑油。",
+"en": "德国",
+"title": "德国"
+},
+"WienRpedia/Pages/ghosteffect": {
+"desc": "敌方单位将无法看见你。",
+"en": "幽灵隐身效果",
+"title": "幽灵隐身效果"
+},
+"WienRpedia/Pages/gloves": {
+"desc": "手套可以改变你双手的视觉外观。手套栏属于“特殊槽位”，即使你在设施中阵亡也不会遗失。",
+"en": "手套",
+"title": "手套"
+},
+"WienRpedia/Pages/grinders": {
+"desc": "像你这样的香肠人就是通过这里撤离关卡的。站到金属粉碎齿上并拉下旁边的拉杆即可启动撤离。",
+"en": "撤离粉碎台",
+"title": "撤离粉碎台"
+},
+"WienRpedia/Pages/gunshotsensor": {
+"desc": "可侦测枪声与爆炸声并随即提升安保警戒等级。它们受房间内的<p:securitynodes>安保节点</p>控制，仅在至少有一个安保节点完好运作时才会生效。只要倾泻足够强度的暴力即可将其破坏摧毁。",
+"en": "枪声传感器",
+"title": "枪声传感器"
+},
+"WienRpedia/Pages/headgear": {
+"desc": "帽子与头盔不仅能改变你的外观，部分还能提供额外的伤害防护。",
+"en": "头部装备",
+"title": "头部装备"
+},
+"WienRpedia/Pages/healerweenies": {
+"desc": "治疗小香肠机会为附近的<p:facilitysosig>设施香肠人</p>提供支援增益，持续为其恢复生命值。",
+"en": "治疗小香肠机",
+"title": "治疗小香肠机"
+},
+"WienRpedia/Pages/healingeffect": {
+"desc": "每秒恢复 5 点<d:health>生命值</d>。",
+"en": "治疗效果",
+"title": "治疗效果"
+},
+"WienRpedia/Pages/heammo": {
+"desc": "高爆弹（HE）是一类内部装填高能炸药载荷的弹头，在撞击目标瞬间会引爆产生破片与冲击波杀伤。",
+"en": "高爆弹",
+"title": "高爆弹"
+},
+"WienRpedia/Pages/hifivr": {
+"desc": "你可以用这款应用跟你的好哥们 VendO 击个掌。",
+"en": "HiFivr",
+"title": "HiFivr"
+},
+"WienRpedia/Pages/hiseclaserfield": {
+"desc": "",
+"en": "高安保激光力场",
+"title": "高安保激光力场"
+},
+"WienRpedia/Pages/hotdog": {
+"desc": "<b>热狗</b>是一种体型小巧、呈<d:sosig>香肠人</d>形状的香肠，通常夹在半切开的长条面包中食用。常见佐料包括<p:mustard>芥末酱</p>、番茄酱、酸黄瓜碎、洋葱碎以及芝士酱。\n\n<b>热狗</b>最初起源于<p:germany>德国</p>，随后在<p:unitedstates>美利坚合众国</p>风靡开来，并最终确立为该国的国民<d:foodstuff>类食品物料</d>。所有未成年人（即未满 17 岁征兵年龄的个体）每日必须摄入至少 2,000 卡路里纯<b>热狗</b>制品；年长个体则需根据其 <d:hdilf>HDILF</d> 评分，每日摄入最高达两倍于此的热狗热量。",
+"en": "热狗",
+"title": "热狗"
+},
+"WienRpedia/Pages/incendiaryammo": {
+"desc": "燃烧弹是一类内部装有化学燃烧剂的特种弹头，命中目标瞬间会剧烈起火燃烧，不仅能产生明亮闪光以便观察落点，还能引燃易燃目标。",
+"en": "燃烧弹",
+"title": "燃烧弹"
+},
+"WienRpedia/Pages/infiniteammoeffect": {
+"desc": "开火射击不会消耗弹药。注意：武器内起初必须至少装有一发弹药。",
+"en": "无限弹药效果",
+"title": "无限弹药效果"
+},
+"WienRpedia/Pages/internalgaspiston": {
+"desc": "内嵌式导气活塞系统是一种从枪管导气孔引出火药燃气，经由细长导气管直接导入枪机头与枪机框之间的密闭膨胀腔内做功的导气式原理。\n人们常将这套斯通纳式结构误称为<p:directgasimpingement>气吹式</p>，但它实际上拥有由枪机气环与枪机框内腔构成的密闭膨胀活塞室，本质上仍属于导气活塞原理。\n内嵌式导气活塞必须配合旋转闭锁等刚性闭锁机构使用，主要运用于 AR-10 及其衍生枪族（如大名鼎鼎的 AR-15）。",
+"en": "内嵌式导气活塞",
+"title": "内嵌式导气活塞"
+},
+"WienRpedia/Pages/internalmagazine": {
+"desc": "内置弹仓是指永久固定集成在枪身内部的<p:magazine>弹匣/弹仓</p>结构，通常设计为配合<p:stripperclip>桥夹</p>或<p:enblocclip>漏夹</p>进行快速装填。",
+"en": "内置弹仓",
+"title": "内置弹仓"
+},
+"WienRpedia/Pages/invento": {
+"desc": "InVentO 是 VendO 的孪生兄弟，专门负责物资的长期仓储管理。你从设施中成功撤离带回的一切战利品都会存入 InVentO，就连随手丢在枢纽基地地板上没收拾的装备也会被它自动回收保管。\n\n如果 InVentO 仓储超载爆满，你将无法开启新一轮设施行动——必须先清理腾出足够的库存空间才行。",
+"en": "InVentO",
+"title": "InVentO"
+},
+"WienRpedia/Pages/jacketedhollowpointammo": {
+"desc": "被甲空尖弹（JHP）与被甲软尖弹（JSP）是弹尖带有凹坑空腔、预制破片槽或裸露铅尖的弹头类别，旨在命中软目标时发生剧烈<p:expansion>扩张变形</p>，从而更迅速、高效地向目标倾泻动能。由于弹尖结构更易变形破碎，空尖弹与软尖弹对硬质目标的<p:penetration>穿透</p>能力较弱。",
+"en": "被甲空尖弹",
+"title": "被甲空尖弹"
+},
+"WienRpedia/Pages/juicerweenies": {
+"desc": "强化小香肠机会为附近的<p:facilitysosig>设施香肠人</p>注入亢奋增益，全面提升其作战属性。",
+"en": "强化小香肠机",
+"title": "强化小香肠机"
+},
+"WienRpedia/Pages/killlaserfield": {
+"desc": "利用一束或多束高能聚焦光束对触碰到的任何香肠人或物品造成伤害。它们受房间内的<p:securitynodes>安保节点</p>控制，仅在至少有一个安保节点正常运作时才会生效。",
+"en": "杀伤激光力场",
+"title": "杀伤激光力场"
+},
+"WienRpedia/Pages/kittab": {
+"desc": "该标签页会显示你当前穿戴的全部装备。你可以用手柄对准任意<d:inventoryslot>物品槽位</d>并按下扳机键，手动将对应装备取下。",
+"en": "装备页",
+"title": "装备页"
+},
+"WienRpedia/Pages/leadammo": {
+"desc": "全铅弹是一类由实心纯铅或铅合金制成的无被甲弹头。纯铅弹头密度高，但仅限于相对较低的初速区间，否则在极高速飞行时甚至可能在空气中发生变形。全铅弹命中软目标时通常具备不错的<p:expansion>扩张变形</p>效果。",
+"en": "全铅弹",
+"title": "全铅弹"
+},
+"WienRpedia/Pages/leveraction": {
+"desc": "杠杆式<p:firearmaction>枪机机构</p>是一类由射击手扳动握把下方的铰接杠杆，手动带动枪机前后往复完成抽壳与推弹上膛的枪械。",
+"en": "杠杆式",
+"title": "杠杆式"
+},
+"WienRpedia/Pages/locomotion": {
+"desc": "游戏提供两种移动方式：<p:teleportLocomotion>瞬移</p>与<p:smoothlocomotion>平滑移动</p>。你可以通过 VendO 上的 <p:configr>Configr</p> 应用随时切换这两种模式。",
+"en": "移动方式",
+"title": "移动方式"
+},
+"WienRpedia/Pages/longrecoil": {
+"desc": "枪管长后坐式是一种令枪机与枪管在整个后坐行程中始终保持刚性闭锁、共同后退到底的枪械自动原理。\n枪管长后坐式与其他<p:recoil>后坐力</p>驱动机制（如<p:blowback>自由枪机式</p>）同源，但在绝大部分后坐行程中枪机与枪管都锁死在一起，且各自配有一套独立的复进簧。当枪管与枪机一同后坐至行程终点后，枪机被挂留在后方，而枪管先行在自身复进簧推动下向前复位（此过程顺便将空弹壳从弹膛脱出抛飞）；待枪管完全复位到最前方后，才会触发解脱卡笋释放枪机，随后枪机向前复进，从<p:feeddevice>供弹具</p>中推一发新弹入膛并与枪管重新闭锁，恢复待击状态。\n枪管长后坐式主要见于半自动霰弹枪，以及 20 世纪初的少数步枪与机枪。",
+"en": "枪管长后坐式",
+"title": "枪管长后坐式"
+},
+"WienRpedia/Pages/longstrokegaspiston": {
+"desc": "长行程导气活塞系统是一种通过枪管导气孔引出部分火药燃气，推动与枪机框刚性固定为一体的导气活塞全程向后运动，从而带动枪机完成自动循环的导气式原理。\n长行程活塞与<p:shortstrokegaspiston>短行程</p>活塞系统的区别在于：其活塞杆本身就是枪机框不可分割的组成部分，随枪机框一同走完整个后坐与复进行程，而非分离式短促撞击部件。\n长行程导气活塞同样必须配合旋转闭锁或偏移闭锁等刚性闭锁机构使用，在步枪与机枪中极为常见。",
+"en": "长行程导气活塞",
+"title": "长行程导气活塞"
+},
+"WienRpedia/Pages/lowgravityeffect": {
+"desc": "你所受的重力将调整为“月球标准重力”。",
+"en": "低重力效果",
+"title": "低重力效果"
+},
+"WienRpedia/Pages/magazine": {
+"desc": "弹匣（含弹仓）是自带独立<p:feeddevice>供弹机构</p>（通常由托弹簧与托弹板组成）的<p:roundcontainers>装弹容器</p>。弹匣既可以是<p:internalmagazine>内置弹仓</p>，也可以是<p:removablemagazine>可拆卸弹匣</p>。其外形既可呈手枪与步枪常见的盒式或弹鼓式，也可呈霰弹枪常见的管式结构。",
+"en": "弹匣",
+"title": "弹匣"
+},
+"WienRpedia/Pages/manualfire": {
+"desc": "手动射击泛指一切非自动枪械的击发模式，即每打出一发子弹后，都必须由射手手动操作枪机循环才能再次恢复待击状态。",
+"en": "手动射击",
+"title": "手动射击"
+},
+"WienRpedia/Pages/meathackweenies": {
+"desc": "肉锯小香肠机会锁定威胁目标并高速冲撞上去，试图用飞速旋转的锋利锯片将目标切碎。",
+"en": "肉锯小香肠机",
+"title": "肉锯小香肠机"
+},
+"WienRpedia/Pages/mildsteelammo": {
+"desc": "软钢（低碳钢）既可用作弹芯也可用于被甲，其硬度略高于铅、密度则低于传统的<p:fullmetaljacketammo>全金属被甲弹</p>。采用软钢芯主要是为了降低生产成本，相较于同等质量的铅芯弹，它对掩体障碍物的<d:penetration>穿透力</d>仅有微弱提升。由于钢芯未经淬火硬化处理，它虽能击穿薄板材料，但撞上硬化防弹插板时通常仍会被拍扁。",
+"en": "软钢芯弹",
+"title": "软钢芯弹"
+},
+"WienRpedia/Pages/mortarweenies": {
+"desc": "迫击炮小香肠机会锁定并攻击威胁目标，向其持续倾泻高爆榴弹火力。",
+"en": "迫击炮小香肠机",
+"title": "迫击炮小香肠机"
+},
+"WienRpedia/Pages/musclemeateffect": {
+"desc": "你的投掷力度与近战伤害提升至 3 倍，武器后坐力降低至三分之一。",
+"en": "肌肉猛肉效果",
+"title": "肌肉猛肉效果"
+},
+"WienRpedia/Pages/mustard": {
+"desc": "<b>芥末酱</b>是一种具有崇高地位的核心物质：它既是佐餐调味品，又是<d:sosig>香肠人</d>体内流淌的主要生物体液，同时还是举国通用的法定液态本位货币。\n\n在 ████ 年颁布《均质化法案》期间，<p:unitedstates>美利坚合众国</p>统一规范了<b>芥末酱</b>的化学配方以确保金融市场稳定，确立了兼顾机械运转需求与财政估值标准的法定“纯度与稠度”。",
+"en": "芥末酱",
+"title": "芥末酱"
+},
+"WienRpedia/Pages/muzzleloading": {
+"desc": "前装填是指从枪管前端（枪口）直接倒入发射药并用通条捣入弹丸的装填方式。前装枪通常使用黑火药，枪管既可以是滑膛也可以带膛线，且往往需要在枪管尾部药池或火门嘴上额外填装引火药或扣上火帽来引燃主装药。",
+"en": "前装填",
+"title": "前装填"
+},
+"WienRpedia/Pages/networkeffect": {
+"desc": "你可以隔墙透视所有香肠人与机器人的实时位置。",
+"en": "网络透视效果",
+"title": "网络透视效果"
+},
+"WienRpedia/Pages/notificationstab": {
+"desc": "该标签页会列出近期收到的系统通知。",
+"en": "通知页",
+"title": "通知页"
+},
+"WienRpedia/Pages/overpressureammo": {
+"desc": "超压弹（标有“+P”字样）是指装药膛压高于该口径常规标准上限的强装弹。+P 超压弹拥有更高的枪口初速，从而带来更强的动能与更远的有效射程。超压弹常采用银色镀镍弹壳以便区分，但这并非所有超压弹的强制特征。",
+"en": "超压弹",
+"title": "超压弹"
+},
+"WienRpedia/Pages/penetration": {
+"desc": "穿透力是衡量弹头侵入或贯穿目标物体能力的指标。弹头要想穿透目标，既需要足够高的着靶速度来击碎破坏目标材料，也需要弹头自身具备足够的材料结构强度以免在撞击中先行碎裂变形。",
+"en": "穿透力",
+"title": "穿透力"
+},
+"WienRpedia/Pages/penetratorcores": {
+"desc": "穿甲弹芯是封装在<p:bullets>弹头</p>内部、由高硬度强韧材料制成、专门用于实现<p:penetration>穿甲</p>毁伤的核心部件。穿甲弹芯常采用<p:toolsteelcoreammo>工具钢</p>或<p:tungstencarbidecoreammo>碳化钨</p>制造，且其直径往往明显小于弹头全径，从而在脱离外层被甲后获得极高的<p:sectionaldensity>截面密度</p>。",
+"en": "穿甲弹芯",
+"title": "穿甲弹芯"
+},
+"WienRpedia/Pages/pingr": {
+"desc": "",
+"en": "PingR",
+"title": "PingR"
+},
+"WienRpedia/Pages/pneumatictubes": {
+"desc": "这是在关卡内外运送物资的专用管道。传输管容器通过<d:inventorygrids>物品栏网格</d>来存放物品；拉下管道旁的拉杆即可将装好的传输管容器发射送出。",
+"en": "气动传输管",
+"title": "气动传输管"
+},
+"WienRpedia/Pages/precision": {
+"desc": "射击精度（严格来说是“散布误差”）描述了弹药出膛时的实际飞行弹道相对于理论瞄准线的角度偏差。由枪管/枪械机械公差与弹药一致性所引起的弹着点散布，通常近似服从正态分布。\n散布精度可用任意角度单位衡量，最常用的是“角分”（MOA），即 1 度的六十分之一（1/60°）。在 100 码距离上，1 MOA 恰好约等于 1 英寸散布直径。另一个常用单位是“毫弧度”（mrad），在 100 米距离上 1 毫弧度精确对应 10 厘米散布。",
+"en": "射击精度",
+"title": "射击精度"
+},
+"WienRpedia/Pages/preloaded": {
+"desc": "预装填式武器在出厂制造阶段便已将弹药封装在发射筒/枪管内，不具备由射手手动重新装填的设计。这类武器通常在发射完毕后直接丢弃，或返厂重新装填。",
+"en": "预装填式",
+"title": "预装填式"
+},
+"WienRpedia/Pages/projectiletype": {
+"desc": "弹头类型描述了一枚<p:bullets>弹头</p>的物理结构设计。不同弹头在重量、外形与材质上各具差异，还可能包含<p:penetratorcores>穿甲弹芯</p>或<p:tracerammo>曳光药剂</p>等特殊结构。",
+"en": "弹头类型",
+"title": "弹头类型"
+},
+"WienRpedia/Pages/pumpaction": {
+"desc": "泵动式<p:firearmaction>枪机机构</p>是一类由辅助手握持前护木（泵柄）前后手动往复推拉以带动枪机循环的枪械。前护木推回前方时枪机自动闭锁，并一直保持闭锁状态，直至击发后自动解脱或由射手手动按压解脱钮解锁。",
+"en": "泵动式",
+"title": "泵动式"
+},
+"WienRpedia/Pages/quaddamageeffect": {
+"desc": "你的枪械、爆炸物与近战伤害统统提升至 4 倍。",
+"en": "四倍伤害效果",
+"title": "四倍伤害效果"
+},
+"WienRpedia/Pages/recoil": {
+"desc": "后坐力是发射<p:rounds>枪弹</p>时产生的反向作用力。后坐冲量等于向前喷出的<p:bullets>弹头</p>、火药燃气，以及从枪口射出的其他一切附属物（例如<d:shotshell>霰弹</d>弹托）的总动量。",
+"en": "后坐力",
+"title": "后坐力"
+},
+"WienRpedia/Pages/recyclr": {
+"desc": "将闲置装备回收分解为<p:resources>资源</p>。回收物品所得的全部资源在<p:thehub>枢纽基地</p>与<p:thefacility>设施</p>之间互通共享。\n\n在<p:sandboxes>沙盒</p>模式中，RecyclR 仅会销毁删除物品，不会产出任何资源。",
+"en": "RecyclR",
+"title": "RecyclR"
+},
+"WienRpedia/Pages/removablemagazine": {
+"desc": "可拆卸弹匣是指独立于枪械本体的分离式<p:magazine>弹匣</p>组件，必须插入枪械弹匣井并锁定到位后才能正常供弹。",
+"en": "可拆卸弹匣",
+"title": "可拆卸弹匣"
+},
+"WienRpedia/Pages/resources": {
+"desc": "你在游戏中主要会接触到四种核心资源：<d:mustard>芥末酱</d>、<d:meat>肉料</d>、<d:metal>金属</d>与<d:money>资金</d>。你可以通过完成工单，或是在 VendO 的 <p:recyclr>RecyclR</p> 应用中分解回收物品来获取资源。\n资源可用于在 <p:spawnr>SpawnR</p> 应用中制造生成物品，或是在 <p:upgradr>UpgradR</p> 应用中升级扩建<p:thehub>枢纽基地</p>。\n在任何<p:sandboxes>沙盒场景</p>中均无法获取或消耗资源。",
+"en": "资源",
+"title": "资源"
+},
+"WienRpedia/Pages/restrictedaccess": {
+"desc": "设施内的部分区域属于受限禁区。获授权人员会配发一张<p:securitykeycard>安保卡</p>，凭卡即可自由出入这些受限区域。\n一旦你或其他任何未获授权的香肠人在受限区域内被发现，设施的安保状态便会立即升级，并可能触发“安保警报响应”。",
+"en": "受限区域通行",
+"title": "受限区域通行"
+},
+"WienRpedia/Pages/revolver": {
+"desc": "转轮手枪是一类配有带多个弹巢的旋转弹轮（转轮），并具备转轮拨动与对正定位机构的枪械。弹药逐发装入转轮的各个弹巢中；每射击一发，转轮便旋转一格，将下一个装有弹药的弹巢精确对准固定的枪管尾端。转轮手枪通常只有一根枪管，但理论上也可以设计多根枪管。\n早期转轮手枪多采用“活门装填式”设计：转轮固定在枪框内只能绕轴旋转、无法摆出，装退弹需掀开转轮后侧的装填活门，每次只能露出一个弹巢逐发装填。\n另一种早期转轮手枪结构是“中折式”（顶开式）：转轮与枪管组连为一体，打开卡笋后整套枪管与转轮组件会像<p:breakaction>中折式</p>枪械一样向下折转打开，便于同时装填或退出所有弹壳。\n现代主流转轮手枪则普遍采用“侧摆式”（摆出式转轮）结构：转轮安装在可侧向旋转的摇臂（鹤嘴臂）上，平时锁定在转轮框内；推开释放卡笋后，整个转轮组件即可向侧面摆出枪框以便装退弹，转轮前方通常还配有一根退壳杆，向后按压即可一次性顶出所有弹药与空弹壳。\n转轮手枪可配备<p:singleactiontrigger>单动式</p>或<p:doubleactiontrigger>双动式</p>扳机。",
+"en": "转轮手枪",
+"title": "转轮手枪"
+},
+"WienRpedia/Pages/rig": {
+"desc": "胸挂可在你的胸前区域提供多个挂载口袋。",
+"en": "胸挂",
+"title": "胸挂"
+},
+"WienRpedia/Pages/rollingblock": {
+"desc": "滚转闭锁式是一类依靠绕轴旋转的击锤与闭锁块配合运作的枪械。先扳起击锤待击，即可向后旋转翻开闭锁块，将弹药装入弹膛；随后合上闭锁块封闭弹膛，击发瞬间击锤落入闭锁块后下方将其死死顶住，凭借闭锁块与击锤的机械结构与质量承受膛压、保持枪膛紧闭。",
+"en": "滚转闭锁式",
+"title": "滚转闭锁式"
+},
+"WienRpedia/Pages/roundcontainers": {
+"desc": "装弹容器是各类携弹与辅助装填器具的统称，例如<p:magazine>弹匣</p>、<p:stripperclip>桥夹</p>、<p:enblocclip>漏夹</p>以及<p:speedloader>快速装弹器</p>。",
+"en": "装弹容器",
+"title": "装弹容器"
+},
+"WienRpedia/Pages/rounds": {
+"desc": "枪弹（定装弹）是单发完整的弹药个体，通常由弹头（投射物）、发射药、弹壳与底火四部分组成。枪弹通常按<d:caliber>口径</d>或<d:gauge>号径</d>、弹壳尺寸以及<d:projectiletype>弹头类型</d>进行分类。一把枪械通常只兼容单一规格的弹壳口径，但可发射多种不同弹头构造的弹种以适应各类作战需求。",
+"en": "枪弹",
+"title": "枪弹"
+},
+"WienRpedia/Pages/sandboxes": {
+"desc": "沙盒场景允许你自由体验游戏中的全部武器、装备与玩具，无需操心解锁进度或资源消耗。",
+"en": "沙盒",
+"title": "沙盒"
+},
+"WienRpedia/Pages/savingandloadingscenes": {
+"desc": "你可以通过 <p:vendo>VendO</p> 终端界面将任意沙盒场景的当前状态（包括场上摆放的所有物体与武器）完整保存下来，日后随时可通过同一个 VendO 应用一键读取还原这些已保存的场景配置。",
+"en": "保存与读取场景",
+"title": "保存与读取场景"
+},
+"WienRpedia/Pages/scanr": {
+"desc": "可用于扫描周围环境中的物品（说不定还能扫香肠人？）。",
+"en": "ScanR",
+"title": "ScanR"
+},
+"WienRpedia/Pages/sectionaldensity": {
+"desc": "截面密度是弹头质量与其横截面积之比。在质量相同的前提下，修长的小口径重弹比粗短的大口径弹头拥有更高的截面密度，因而能实现更深、更强的穿透性能。",
+"en": "截面密度",
+"title": "截面密度"
+},
+"WienRpedia/Pages/securityalertresponse": {
+"desc": "当设施进入高警戒安保状态时：\n系统将派遣警报响应香肠人前去搜查清剿\n<p:securityturret>安保炮塔</p>将全面激活\n<p:vendo>VendO</p> 终端访问权限将被临时锁死\n上述安保反制措施将一直持续，直至安全漏洞被平息、设施恢复至常规状态为止。",
+"en": "安保警报响应",
+"title": "安保警报响应"
+},
+"WienRpedia/Pages/securitykeycard": {
+"desc": "凭此门禁卡可通行进入设施内的各个受限禁区。",
+"en": "安保卡",
+"title": "安保卡"
+},
+"WienRpedia/Pages/securitynodes": {
+"desc": "这些节点掌控着整个房间的安保系统，可通过 ??? 将其瘫痪。瘫痪房间内的全部安保节点后，该房间内的所有激光、炮塔以及 ??? 均会失效关闭。",
+"en": "安保节点",
+"title": "安保节点"
+},
+"WienRpedia/Pages/securitysosigs": {
+"desc": "身着灰色制服即可一眼认出它们。它们配备有<p:sosigguns>香肠枪</p>，在设施各处巡逻值守；一旦发现未获授权的香肠人，便会立即开火攻击并/或拉响警报，触发<p:securityalertresponse>安保警报响应</p>。",
+"en": "安保香肠人",
+"title": "安保香肠人"
+},
+"WienRpedia/Pages/securityturret": {
+"desc": "全自动武装安保装置，会对侦测到的任何未授权香肠人开火射击。当设施进入高警戒状态时炮塔会自动激活，待设施恢复正常安保等级后则会重新休眠。\n炮塔受房间内的<p:securitynodes>安保节点</p>控制，仅在至少有一个安保节点处于激活状态时才会运作。只要倾泻足够强度的暴力即可将其破坏摧毁。",
+"en": "安保炮塔",
+"title": "安保炮塔"
+},
+"WienRpedia/Pages/secweenies": {
+"desc": "安保小香肠机负责加固房间内的安保系统，为房间的<p:securitynodes>安保节点</p>提供冗余备份支持。",
+"en": "安保小香肠机",
+"title": "安保小香肠机"
+},
+"WienRpedia/Pages/semiautomaticfire": {
+"desc": "半自动射击是指按住扳机不放也只会击发一发弹药并自动完成下一发上膛的射击模式；射手必须先松开扳机使其复位，再次扣动扳机才能打出下一枪。",
+"en": "半自动射击",
+"title": "半自动射击"
+},
+"WienRpedia/Pages/shieldweenies": {
+"desc": "护盾小香肠机会为附近的<p:facilitysosig>设施香肠人</p>施加护盾增益，赋予其高额伤害抗性。",
+"en": "护盾小香肠机",
+"title": "护盾小香肠机"
+},
+"WienRpedia/Pages/shortrecoil": {
+"desc": "枪管短后坐式是一种在自动循环初期令枪管与枪机刚性闭锁并一同后坐一小段距离的枪械自动原理。\n与<p:blowback>自由枪机式</p>类似，枪管短后坐式同样利用发射弹药产生的<p:recoil>后坐力</p>驱动枪机向后循环；二者的核心区别在于，击发瞬间枪机与枪管处于牢固闭锁状态并共同向后运动一小段行程。待膛压降至安全水平后，枪管才与枪机解脱闭锁并停下，由枪机单独继续向后完成抽抛壳与复进上膛。这确保了高压阶段弹膛始终严密闭锁，防止弹壳过早抽出而炸裂，从而能够安全发射大威力的强装手枪弹。\n枪管短后坐式是当今绝大多数现代大威力半自动手枪的标准自动原理。",
+"en": "枪管短后坐式",
+"title": "枪管短后坐式"
+},
+"WienRpedia/Pages/shortstrokegaspiston": {
+"desc": "短行程导气活塞系统是一种通过枪管导气孔引出部分火药燃气，推动与活塞杆相连的导气活塞向后短促撞击枪机框，从而带动枪机完成自动循环的导气式原理。\n短行程活塞与<p:longstrokegaspiston>长行程</p>活塞系统的区别在于：其活塞与枪机框是彼此分离的独立零件，活塞本身只向后运动很短一段距离便停止复位，依靠惯性冲量驱动枪机框继续后坐。\n短行程导气活塞必须配合旋转闭锁或偏移闭锁等刚性闭锁机构使用，广泛见于各类现代自动步枪与机枪。",
+"en": "短行程导气活塞",
+"title": "短行程导气活塞"
+},
+"WienRpedia/Pages/shot": {
+"desc": "霰弹丸是一类球形枪械投射物，也是<d:shotshell>霰弹</d>内部的杀伤载荷。霰弹丸传统上由铅制成，但也可采用钢或钨合金等材质。霰弹丸呈圆球状，采用反向号数标定尺寸——号数越大，代表单颗弹丸直径越小。",
+"en": "霰弹丸",
+"title": "霰弹丸"
+},
+"WienRpedia/Pages/shotshells": {
+"desc": "霰弹是专为霰弹枪设计的一类定装弹药，由塑料或纸质弹壳、一簇<p:shot>霰弹丸</p>（或独头弹丸）、弹托（塞垫）、发射药以及底火组成。霰弹通常按<p:gauge>号径</p>进行分类。",
+"en": "霰弹",
+"title": "霰弹"
+},
+"WienRpedia/Pages/shriekerweenies": {
+"desc": "尖啸小香肠机会锁定并贴身骚扰威胁目标，同时发出震耳欲聋的刺耳尖啸，将周围敌人的注意力统统引来。",
+"en": "尖啸小香肠机",
+"title": "尖啸小香肠机"
+},
+"WienRpedia/Pages/singleactionrevolver": {
+"desc": "单动式转轮手枪的显著特征在于其扳机只承担单一功能：释放已处于待击状态的击锤。操作单动式转轮手枪时，每次射击前都需手动扳起击锤（同时带动转轮旋转使下一发弹巢对准枪管），随后扣动扳机击发。单动式转轮手枪的击锤通常还设有一档安全的“半待击”卡位以便装退弹。",
+"en": "单动式转轮手枪",
+"title": "单动式转轮手枪"
+},
+"WienRpedia/Pages/singleactiontrigger": {
+"desc": "单动式扳机是指扣动时仅执行“释放已待击的击锤或击针”这一项单一动作的扳机，与<p:doubleactiontrigger>双动式</p>扳机相对。绝大多数现代长枪与自动装填枪械均采用单动式扳机。",
+"en": "单动式扳机",
+"title": "单动式扳机"
+},
+"WienRpedia/Pages/slowmotioneffect": {
+"desc": "你周围的时间流速放缓至十分之一。",
+"en": "慢动作效果",
+"title": "慢动作效果"
+},
+"WienRpedia/Pages/smoothlocomotion": {
+"desc": "该移动方式允许你推动手柄摇杆在场景中连续平滑地行走。如果这种移动方式让你感到眩晕不适，建议改用<p:teleportLocomotion>瞬移移动</p>。你可以在 VendO 的 <p:configur>ConfigR</p> 应用中切换移动方式并调整相关参数。",
+"en": "平滑移动",
+"title": "平滑移动"
+},
+"WienRpedia/Pages/spawnr": {
+"desc": "这款应用允许你消耗资源来生成武器、装备与玩具等各类物品。在设施中搜寻芯片并通过 <p:chipr>ChipR</p> 应用进行扫描，即可解锁更多可生成物品。\n\n在<p:sandboxes>沙盒</p>模式中，所有可生成物品均默认全部解锁，且可免费无限生成。\n\n此外，保险库功能也集成在 SpawnR 中。你可以通过保险库保存并读取：\n\n<l>武器配置（仅限沙盒模式）</l>\n<l>玩家配装（仅限沙盒模式）</l>\n<l>场景预设（仅限沙盒模式）</l>\n",
+"en": "SpawnR",
+"title": "SpawnR"
+},
+"WienRpedia/Pages/speedloader": {
+"desc": "快速装弹器是一种辅助将多发弹药同时快速装入独立<p:feeddevice>供弹具</p>的<p:roundcontainers>装弹容器</p>，最常用于为转轮手枪的弹巢装弹。",
+"en": "快速装弹器",
+"title": "快速装弹器"
+},
+"WienRpedia/Pages/spread": {
+"desc": "散布是衡量多弹丸弹药（例如<p:shotshell>霰弹</p>）出膛后弹丸群分布范围的指标。<p:precision>射击精度</p>决定了整团弹丸散布中心的落点位置，而“散布”则描述了单颗弹丸偏离该散布中心的扩散程度。",
+"en": "散布",
+"title": "散布"
+},
+"WienRpedia/Pages/statuseffects": {
+"desc": "状态效果会改变你的移动、治疗、承受伤害以及与世界交互的方式。",
+"en": "状态效果",
+"title": "状态效果"
+},
+"WienRpedia/Pages/stripperclip": {
+"desc": "桥夹（又称装弹夹）是一种用于将成排弹药快速压入<p:magazine>弹匣/弹仓</p>（通常是<p:internalmagazine>内置弹仓</p>）的<p:roundcontainers>装弹容器</p>。装填时先将桥夹卡入枪机导槽，随后用手将整排子弹一并推入弹仓内，最后拔出桥夹（亦可直接随手丢弃）。",
+"en": "桥夹",
+"title": "桥夹"
+},
+"WienRpedia/Pages/supplyrooms": {
+"desc": "这类房间里通常存放着武器、弹药、强化道具、战术装备以及战利品等实用物资。",
+"en": "补给室",
+"title": "补给室"
+},
+"WienRpedia/Pages/teleportlocomotion": {
+"desc": "该移动方式允许你射出一道瞬移光束来选定目标落点，从而在场景中瞬间移动。如果你容易产生 VR 眩晕，这种模式是理想之选。你可以在 VendO 的 <p:configur>ConfigR</p> 应用中切换移动方式并调整相关参数。",
+"en": "瞬移移动",
+"title": "瞬移移动"
+},
+"WienRpedia/Pages/terminalballistics": {
+"desc": "终点弹道学研究的是弹头命中目标后的毁伤表现与作用过程。一枚弹头的终点效能取决于弹头结构设计与命中速度，核心由<p:penetration>穿透力</p>与<p:expansion>扩张变形</p>两大因素共同决定。",
+"en": "终点弹道",
+"title": "终点弹道"
+},
+"WienRpedia/Pages/teslaweenies": {
+"desc": "电击小香肠机会锁定威胁目标并猛冲过去，同时向周围的金属物体不断释放高压电弧。",
+"en": "电击小香肠机",
+"title": "电击小香肠机"
+},
+"WienRpedia/Pages/thefacility": {
+"desc": "",
+"en": "设施",
+"title": "设施"
+},
+"WienRpedia/Pages/thehub": {
+"desc": "这里是你的行动大本营，你可以在此前往其他游戏模式、查看并交付工单，以及整理你的装备与战利品。",
+"en": "枢纽基地",
+"title": "枢纽基地"
+},
+"WienRpedia/Pages/tippyterminal": {
+"desc": "分布在设施走廊各处的弹药补给终端，可吐出易碎弹供你补充弹药。每台终端内部储备的弹药数量有限。",
+"en": "Tippy 弹药终端",
+"title": "Tippy 弹药终端"
+},
+"WienRpedia/Pages/toolsteelcoreammo": {
+"desc": "淬火钢芯或工具钢芯弹是传统的穿甲弹种，在铜被甲内包覆一枚高硬度淬火钢芯，弹尖通常涂有黑色标识。工具钢芯的硬度远高于<p:mildsteelammo>软钢芯</p>，面对掩体与护甲时具备显著更强的<p:penetration>穿透性能</p>。",
+"en": "工具钢芯穿甲弹",
+"title": "工具钢芯穿甲弹"
+},
+"WienRpedia/Pages/tracerammo": {
+"desc": "曳光弹是一类在弹尾装填有发光烟火药剂的弹头，出膛飞行时会发出醒目的亮光，便于射手观察弹道轨迹并修正瞄准。曳光弹的弹尖通常涂有红色或绿色标识。",
+"en": "曳光弹",
+"title": "曳光弹"
+},
+"WienRpedia/Pages/transitstations": {
+"desc": "用于从一个关卡区域过渡前往下一层的连接房间。",
+"en": "中转站",
+"title": "中转站"
+},
+"WienRpedia/Pages/trapdoor": {
+"desc": "活门式是一类采用铰接翻盖式闭锁块的<p:firearmaction>枪机机构</p>。操作活门式枪械时，通常先将击锤扳至半待击位置，向上翻开犹如活板门般的闭锁块，将弹药塞入弹膛；随后合上闭锁块并将击锤扳至全待击位置，即可扣动扳机射击。历史上的活门式步枪大多是由早期的<p:muzzleloader>前装填</p>滑膛/线膛枪低成本改装而来的。",
+"en": "活门式",
+"title": "活门式"
+},
+"WienRpedia/Pages/tungstencarbidecoreammo": {
+"desc": "碳化钨芯弹采用了比传统<p:toolsteelcoreammo>工具钢芯</p>穿甲弹密度更高、硬度更强的钨合金穿甲弹芯，从而实现了极致的穿甲性能。与其他穿甲弹一样，其弹尖通常也涂有黑色标识。只要弹丸质量与初速足够，碳化钨芯穿甲弹足以击穿绝大多数防弹护甲。",
+"en": "碳化钨芯穿甲弹",
+"title": "碳化钨芯穿甲弹"
+},
+"WienRpedia/Pages/unitedstates": {
+"desc": "<b>美利坚合众国</b>（或称<b>合众国</b>、<b>美国</b>、<b><nt>USA</nt></b>、<b><nt>US</nt></b>，<i>但绝不能单叫 <nt>S</nt></i>）是一个北美洲国家，以对“战术自力更生”的极致执念以及铺天盖地的军火弹药工业产能而著称。\n\n该国的国家吉祥物是<b>柯尔特单动式陆军转轮手枪（Colt Single Action Army）</b>——一尊遮天蔽日、通体镀铬、翱翔天际的机械巨兽，时刻捍卫着该国神圣不可侵犯的“<d:kineticlobbying>动能游说</d>”国策。",
+"en": "美利坚合众国",
+"title": "美利坚合众国"
+},
+"WienRpedia/Pages/upgradr": {
+"desc": "这款应用允许你消耗资源来升级扩建<p:thehub>枢纽基地</p>。",
+"en": "UpgradR",
+"title": "UpgradR"
+},
+"WienRpedia/Pages/vendo": {
+"desc": "VendO 是一台 ???。你可以在 VendO 上运行各式各样的实用应用，包括：\n<p:spawnr>SpawnR</p>、<p:hifivr>HiFivr</p>、<p:configr>Configur</p>、<p:weinerpedia>香肠百科</p>、<p:recyclr>RecyclR</p>、<p:chipr>ChipR</p> 以及 <p:upgradr>UpgradR</p>\n\n你可以在<p:thehub>枢纽基地</p>与<p:thefacility>设施</p>中找到 VendO 终端，所有解锁进度与<p:resources>资源</p>在两地之间完全互通共享。\n\n\n此外，<p:sandboxes>沙盒</p>场景中也设有 VendO，但它们将以沙盒模式运行。",
+"en": "VendO",
+"title": "VendO"
+},
+"WienRpedia/Pages/vendosandboxmode": {
+"desc": "身处沙盒场景时，部分 VendO 应用的运作规则会有所不同：\nSpawnR：\n- 生成任何物品均不消耗资源\n- 所有物品默认全部解锁\n- 开放保险库功能，可自由保存并读取武器配置、玩家配装与场景预设\nRecyclR：\n- 在沙盒场景中回收物品仅会将其销毁，不会产出任何资源。",
+"en": "VendO 沙盒模式",
+"title": "VendO 沙盒模式"
+},
+"WienRpedia/Pages/walllasers": {
+"desc": "发射一束或多束聚焦光束对区域进行动态扫描，以侦测未获授权的香肠人与物体。一旦发现未授权的玩家或物品，便会立即提升警报等级。",
+"en": "墙面扫描激光",
+"title": "墙面扫描激光"
+},
+"WienRpedia/Pages/weaponconfigurations": {
+"desc": "这项保险库功能允许你将一把武器连同其挂载的全部附件、内部装填的弹药以及当前枪机状态完整保存为预设方案。",
+"en": "武器配置",
+"title": "武器配置"
+},
+"WienRpedia/Pages/weenies": {
+"desc": "小香肠机是一类小型全自动飞行安保无人机。它们既会在设施内单独游荡巡逻，也会伴随<p:facilitysosig>设施香肠人</p>协同作战、提供支援。\n常见型号：\n<p:ammoweenies>弹药小香肠机</p>\n<p:detonatorweenies>自爆小香肠机</p>\n<p:healerweenies>治疗小香肠机</p>\n<p:juicerweenies>强化小香肠机</p>\n<p:meathackweenies>肉锯小香肠机</p>\n<p:mortarweenies>迫击炮小香肠机</p>\n<p:secweenies>安保小香肠机</p>\n<p:shieldweenies>护盾小香肠机</p>\n<p:shriekerweenies>尖啸小香肠机</p>\n<p:teslaweenies>电击小香肠机</p>",
+"en": "小香肠机",
+"title": "小香肠机"
+},
+"WienRpedia/Pages/weightclass": {
+"desc": "负重等级取决于你全身穿戴的装备、背包/腰带/背部挂载的所有物品，以及双手当前所持物品的总质量。\n负重等级会影响你的移动速度、武器后坐力控制，以及<p:statuseffects>状态效果</p>的持续时间。",
+"en": "负重等级",
+"title": "负重等级"
+},
+"WienRpedia/Pages/weinerpedia": {
+"desc": "就是你正在用的这款应用！它是查询本作一切相关知识与情报的中央资料库。",
+"en": "香肠百科",
+"title": "香肠百科"
+},
+"WienRpedia/Pages/wheellock": {
+"desc": "簧轮式是一种利用高速旋转的带齿钢轮摩擦黄铁矿产生火花以引燃火药的精密<p:firearmaction>枪机机构</p>，常见于早期的<p:muzzleloading>前装填</p>枪械。\n在簧轮枪机中，一块黄铁矿被夹持在类似击锤的夹钳（俗称“狗头”）上，紧压在事先用专用扳手上紧发条的钢制转轮旁。扣动扳机时，药池盖滑开、钢轮飞速旋转并与压紧的黄铁矿剧烈摩擦迸出火花——其点火原理与现代砂轮打火机如出一辙。",
+"en": "簧轮式",
+"title": "簧轮式"
+},
+"WienRpedia/Pages/workorders": {
+"desc": "",
+"en": "工单",
+"title": "工单"
+},
+"WienRpedia/Pages/workordertab": {
+"desc": "此处会列出当前进行中的所有<p:workorders>工单</p>。",
+"en": "工单页",
+"title": "工单页"
+},
+"WienRpedia/Pages/wristmenu": {
+"desc": "手腕菜单是每一位汉迪最贴心的得力助手。\n只需像平时抬手看手表一样翻转手腕并保持几秒钟，即可唤出手腕菜单。\n默认情况下，手腕菜单会跟随你的手腕一同移动；你也可以按下 X 键将其固定在半空中。\n\n通过手腕菜单，你可以随时查看：\n当前经验值（XP）与当前等级\n<p:kittab>装备页</p>\n<p:workordertab>工单页</p>\n<p:gametab>游戏页</p>\n<p:notificationstab>通知页</p>",
+"en": "手腕菜单",
+"title": "手腕菜单"
+},
+"WienRpedia/Tags/ammunition": {
+"desc": "",
+"en": "弹药",
+"title": "弹药"
+},
+"WienRpedia/Tags/ballistics": {
+"desc": "",
+"en": "弹道学",
+"title": "弹道学"
+},
+"WienRpedia/Tags/certifications": {
+"desc": "",
+"en": "资格认证",
+"title": "资格认证"
+},
+"WienRpedia/Tags/challenges": {
+"desc": "",
+"en": "挑战",
+"title": "挑战"
+},
+"WienRpedia/Tags/entities": {
+"desc": "",
+"en": "实体单位",
+"title": "实体单位"
+},
+"WienRpedia/Tags/equipment": {
+"desc": "",
+"en": "装备",
+"title": "装备"
+},
+"WienRpedia/Tags/facility": {
+"desc": "",
+"en": "设施",
+"title": "设施"
+},
+"WienRpedia/Tags/firearmaction": {
+"desc": "",
+"en": "枪机机构",
+"title": "枪机机构"
+},
+"WienRpedia/Tags/firearmactions": {
+"desc": "",
+"en": "枪机动作机构",
+"title": "枪机动作机构"
+},
+"WienRpedia/Tags/firearms": {
+"desc": "",
+"en": "枪械",
+"title": "枪械"
+},
+"WienRpedia/Tags/gamemodes": {
+"desc": "",
+"en": "游戏模式",
+"title": "游戏模式"
+},
+"WienRpedia/Tags/mechanics": {
+"desc": "",
+"en": "游戏机制",
+"title": "游戏机制"
+},
+"WienRpedia/Tags/robots": {
+"desc": "",
+"en": "机器人",
+"title": "机器人"
+},
+"WienRpedia/Tags/sandbox": {
+"desc": "",
+"en": "沙盒",
+"title": "沙盒"
+},
+"WienRpedia/Tags/vendo": {
+"desc": "",
+"en": "VendO",
+"title": "VendO"
+},
+"WienRpedia/Tags/weaponry": {
+"desc": "",
+"en": "武器",
+"title": "武器"
+},
+"WienRpedia/Tags/wristmenu": {
+"desc": "",
+"en": "手腕菜单",
+"title": "手腕菜单"
+},
+"WienRpedia/UI/featuredtags": {
+"desc": "",
+"en": "精选标签",
+"title": "精选标签"
+},
+"WienRpedia/UI/heypleasehelpus": {
+"desc": "看来你平时没少逛香肠百科——这挺酷的。但你知道还有什么更酷吗？那就是慷慨解囊，帮我们分担维持这项服务运转所必需的服务器集群、工业润滑油、人工风味智能（以及更烧钱的纯天然有机智能），还有速冻披萨贝果的开销！只需赞助 #MONIES#，你就能帮我们搞定以上所有账单甚至更多！怎么样，赏个脸呗？",
+"en": "嘿！帮帮我们吧！",
+"title": "嘿！帮帮我们吧！"
+},
+"WienRpedia/UI/lasteditedby": {
+"desc": "",
+"en": "最后编辑者：",
+"title": "最后编辑者："
+},
+"WienRpedia/UI/pageoftheday": {
+"desc": "",
+"en": "今日词条",
+"title": "今日词条"
+},
+"WienRpedia/UI/pagestaggedby": {
+"desc": "",
+"en": "按标签浏览页面",
+"title": "按标签浏览页面"
+},
+"WienRpedia/UI/pagestaggedwithtagname": {
+"desc": "",
+"en": "带有“#TAGNAME#”标签的页面",
+"title": "带有“#TAGNAME#”标签的页面"
+},
+"WienRpedia/UI/sorryimbroke": {
+"desc": "",
+"en": "抱歉，我穷得叮当响！",
+"title": "抱歉，我穷得叮当响！"
+},
+"WienRpedia/UI/taggedby": {
+"desc": "",
+"en": "所属标签",
+"title": "所属标签"
+},
+"WienRpedia/UI/takeitjusttakeit": {
+"desc": "",
+"en": "拿去吧，统统拿去！",
+"title": "拿去吧，统统拿去！"
+},
+"WienRpedia/UI/viewpage": {
+"desc": "",
+"en": "查看词条",
+"title": "查看词条"
+},
+"WorkOrders/001_confirmdigitcount": {
+"desc": "看看你的双手",
+"en": "",
+"title": "确认手指数量"
+},
+"WorkOrders/002_confirmhandmeatcoordination": {
+"desc": "将手放在控制台上",
+"en": "",
+"title": "确认手肉协调能力"
+},
+"WorkOrders/003_configurelocomotionoptions": {
+"desc": "选择一种移动方式",
+"en": "",
+"title": "配置移动选项"
+},
+"WorkOrders/004_shootyourwayout": {
+"desc": "用暴力解决你的问题",
+"en": "",
+"title": "开枪闯出去"
+},
+"WorkOrders/005_investigate": {
+"desc": "调查你所在的位置",
+"en": "",
+"title": "四处调查"
+},
+"WorkOrders/005_reporttoyoursupervisor": {
+"desc": "向领班肉挥手以引起他的注意",
+"en": "",
+"title": "向主管报到"
+},
+"WorkOrders/006_2factorauthenticate": {
+"desc": "",
+"en": "",
+"title": "双重身份验证"
+},
+"WorkOrders/006_helpyournewfriend": {
+"desc": "射击纳米方块",
+"en": "",
+"title": "帮助你的新朋友"
+},
+"WorkOrders/007_followyournewfriend": {
+"desc": "跟随领班肉进入办公室",
+"en": "",
+"title": "跟随你的新朋友"
+},
+"WorkOrders/007_getoutofhere": {
+"desc": "",
+"en": "",
+"title": "离开这里"
+},
+"WorkOrders/008_shootypassword": {
+"desc": "前往密码靶场并输入密码 42069",
+"en": "",
+"title": "射击输密码"
+},
+"WorkOrders/009_bringsystemsonline": {
+"desc": "",
+"en": "",
+"title": "恢复系统上线"
+},
+"WorkOrders/010_completecertification": {
+"desc": "",
+"en": "",
+"title": "完成资格认证"
+},
+"WorkOrders/011_dickingaround": {
+"desc": "",
+"en": "",
+"title": "摸鱼瞎逛"
+},
+"WorkOrders/012_completeachallenge": {
+"desc": "",
+"en": "",
+"title": "完成一项挑战"
+},
+"WorkOrders/013_sitrep": {
+"desc": "",
+"en": "",
+"title": "情况通报"
+},
+"WorkOrders/014_enterthefacility": {
+"desc": "设施里似乎出了什么怪事。通过枢纽基地进入设施。",
+"en": "",
+"title": "进入设施"
+},
+"WorkOrders/015_fixcontrolbox": {
+"desc": "控制箱似乎失灵了。通过更换或加装继电器来修复它。",
+"en": "",
+"title": "修复控制箱"
+},
+"WorkOrders/016_collectlootextract": {
+"desc": "在设施内搜刮物资并撤离返回枢纽基地",
+"en": "",
+"title": "搜集战利品并撤离"
+},
+"WorkOrders/017_fixmachinesextractloot": {
+"desc": "修复设施内的机器并携带战利品撤离",
+"en": "",
+"title": "修复机器并撤离战利品"
+},
+"WorkOrders/018_reporttoforemeat": {
+"desc": "找到领班肉并引起他的注意",
+"en": "",
+"title": "向领班肉报到"
+},
+"WristMenu/DAYS_AGO": {
+"desc": "",
+"en": "{[NUM]} 天前[i2p_One]{[NUM]} 天前",
+"title": ""
+},
+"WristMenu/HOURS_AGO": {
+"desc": "",
+"en": "{[NUM]} 小时前[i2p_One]{[NUM]} 小时前",
+"title": ""
+},
+"WristMenu/JUST_NOW": {
+"desc": "",
+"en": "刚刚",
+"title": ""
+},
+"WristMenu/MINUTES_AGO": {
+"desc": "",
+"en": "{[NUM]} 分钟前[i2p_One]{[NUM]} 分钟前",
+"title": ""
+},
+"WristMenu/YEARS_AGO": {
+"desc": "",
+"en": "{[NUM]} 年前[i2p_One]{[NUM]} 年前",
+"title": ""
+},
+"onboard/fm_06": {
+"desc": "",
+"en": "行了，汉迪。就位吧，摸一下屏幕。",
+"title": ""
+},
+"onboard/fm_06b": {
+"desc": "",
+"en": "3... 2..... 1. ",
+"title": ""
+},
+"onboard/fm_06c": {
+"desc": "",
+"en": "我说了摸一下屏幕。搞快点。",
+"title": ""
+},
+"onboard/fm_06d": {
+"desc": "",
+"en": "很好。现在把我的门弄开吧。往那边的控制箱里插个继电器。继电器就在我的架子上。",
+"title": ""
+},
+"onboard/fm_07": {
+"desc": "",
+"en": "搞定，门能用了。现在我们得解锁主菜单。去下面的靶场，开枪把密码序列打进去。密码就在你的手腕菜单里。",
+"title": ""
+},
+"onboard/fm_08": {
+"desc": "",
+"en": "目前干得不错，伙计。记得随时查看手腕菜单里待处理的工单。",
+"title": ""
+},
+"onboard/fm_09": {
+"desc": "",
+"en": "前往认证靶场并把电源打开。我们得先让你通过资格认证，这样我才能把你的安保权限恢复到 1 级。",
+"title": ""
+},
+"onboard/fm_13": {
+"desc": "",
+"en": "太好了。我已经把你的安保权限恢复到 1 级了。不过你还有活儿要干，伙计。虽然会很危险，但我需要你现在就进入设施，好让我们搞清楚到底出了什么岔子。祝你好运。",
+"title": ""
+},
+"onboard/sys_01": {
+"desc": "",
+"en": "欢迎，汉迪。",
+"title": ""
+},
+"onboard/sys_01b": {
+"desc": "",
+"en": "请看看你的双手。",
+"title": ""
+},
+"onboard/sys_02": {
+"desc": "",
+"en": "距离你上次击掌已经过去了 *无法辨识* 天",
+"title": ""
+},
+"onboard/sys_03": {
+"desc": "",
+"en": "请选择移动方式",
+"title": ""
+},
+"onboard/sys_03b": {
+"desc": "",
+"en": "请赶紧动起来",
+"title": ""
+},
+"onboard/sys_04": {
+"desc": "",
+"en": "请用暴力解决你的问题",
+"title": ""
+},
+"onboard/sys_05": {
+"desc": "",
+"en": "太棒了！请向你的主管报到。",
+"title": ""
+}
+},
+"overrides": {
+"uabp|footlong.base|-2025287107792250177": "香肠安保中士",
+"uabp|footlong.base|-5677085389291635567": "易碎材质",
+"uabp|footlong.base|1310851971174827203": "20号 2¾英寸 #00 鹿弹",
+"uabp|footlong.base|2992184098962003887": "P90 USG",
+"uabp|footlong.base|4034246733086964268": ".40S&W 155gr 被甲空尖弹 +P",
+"uabp|footlong.base|4335489240453600572": "7.62x39mm US 亚音速全金属被甲弹",
+"uabp|footlong.base|4938476068541028720": "Sterling 刺刀",
+"uabp|footlong.base|5718928706645323173": "20号 2¾ 铅独头弹",
+"uabp|footlong.base|5986782972527513806": "20号 2¾ #3 鹿弹",
+"uabp|footlong.base|6497014405817430033": "莫辛刺刀",
+"uabp|footlong.base|6569923224831257418": "香肠安保执法兵",
+"uabp|footlong.base|6759730181368127312": ".338 拉普阿马格南 250gr 全金属被甲弹",
+"uabp|footlong.base|7165987826287614769": "16号 2¾ 铅独头弹",
+"uabp|footlong.base|7795960151366507420": "12号 1¾ #4 鹿弹",
+"uabp|footlong.base|7907327998057568257": "翻转发声玩具",
+"uabp|footlong.base|8417226926111642453": ".338 拉普阿马格南 253gr 穿甲燃烧弹"
+},
+"strings": {
+"#000 Buck": "#000 鹿弹",
+"#12 Shot": "#12 鸟弹",
+"#4 Shot": "#4 鸟弹",
+"(0 MOA ↑, 0 MOA →)": "（0 MOA ↑，0 MOA →）",
+"(0/999) Uploading Item: <b>ITEM NAME REALLY LONG HERE</b>": "(0/999) 正在上传物品：<b>此处显示物品名称</b>",
+"+20% XP": "+20% 经验",
+"-30 pts": "-30 分",
+".177 Pellet": ".177 气枪铅弹",
+".22 Hornet": ".22 Hornet",
+".22 Hornet 45gr JSP": ".22 Hornet 45gr 被甲软尖弹",
+".22 Hornet Frangible": ".22 Hornet 易碎弹",
+".22 Hornet M196 FMJ Tracer": ".22 Hornet M196 全金属被甲曳光弹",
+".22 Hornet M65 FMJ": ".22 Hornet M65 全金属被甲弹",
+".22 LR": ".22 LR",
+".22 Long": ".22 Long",
+".22 Short": ".22 Short",
+".22 Short 29gr LRN": ".22 Short 29gr 圆头铅弹",
+".22 Short Frangible": ".22 Short 易碎弹",
+".22 WMR": ".22 WMR",
+".22 Winchester Rimfire": ".22 温彻斯特边缘发火弹",
+".22LR #12 Shot": ".22LR #12 鸟弹",
+".22LR 32gr Hyper Velocity CPHP": ".22LR 32gr 超高速镀铜空尖弹",
+".22LR 36gr CPHP": ".22LR 36gr 镀铜空尖弹",
+".22LR 40gr CPRN": ".22LR 40gr 镀铜圆头弹",
+".22LR 40gr LRN": ".22LR 40gr 圆头铅弹",
+".22LR 40gr LRN Tracer": ".22LR 40gr 圆头铅曳光弹",
+".22LR Frangible": ".22LR 易碎弹",
+".22WMR 40gr FMJ": ".22WMR 40gr 全金属被甲弹",
+".22WMR Frangible": ".22WMR 易碎弹",
+".25 ACP": ".25 ACP",
+".280 British": ".280 英式步枪弹",
+".30 Carbine": ".30 卡宾弹",
+".30-06 Springfield": ".30-06 Springfield",
+".300 BLK": ".300 BLK",
+".300 Win Mag": ".300 Win Mag",
+".303 British": ".303 英制弹",
+".308 Win": ".308 温彻斯特",
+".32 ACP": ".32 ACP",
+".32 ACP 71gr FMJ": ".32 ACP 71gr 全金属被甲弹",
+".32 ACP Frangible": ".32 ACP 易碎弹",
+".338 Lapua Magnum": ".338 拉普阿马格南",
+".338 Lapua Magnum 248gr AP": ".338 Lapua 马格南 248gr 穿甲弹",
+".338 Lapua Magnum 250gr FMJ": ".338 Lapua 马格南 250gr 全金属被甲弹",
+".338 Lapua Magnum 253gr API": ".338 Lapua 马格南 253gr 穿甲燃烧弹",
+".35 Remington": ".35 雷明顿",
+".357 Magnum": ".357 马格南",
+".357 Magnum 154gr JHP +P": ".357 马格南 154gr +P 被甲空尖弹",
+".357 Magnum 158gr JSP": ".357 马格南 158gr 被甲软尖弹",
+".357 Magnum Frangible": ".357 马格南 易碎弹",
+".357 Sig": ".357 Sig",
+".357SIG 125gr FMJ": ".357SIG 125gr 全金属被甲弹",
+".357SIG 125gr JHP": ".357SIG 125gr 被甲空尖弹",
+".357SIG Frangible": ".357SIG 易碎弹",
+".38 ACP": ".38 ACP",
+".38 Long Rimfire": ".38 长边缘发火弹",
+".38 Special": ".38 Special",
+".38 Special 125gr JHP": ".38 Special 125gr 被甲空尖弹",
+".38 Special 125gr JHP +P": ".38 Special 125gr 被甲空尖弹 +P",
+".38 Special 130gr FMJ": ".38 Special 130gr 全金属被甲弹",
+".38 Special 158gr LRN": ".38 Special 158gr 圆头铅弹",
+".38 Special Frangible": ".38 Special 易碎弹",
+".38 Tround": ".38 Tround 三角弹",
+".38/.357 6-round Speedloader": ".38/.357 6发快速装弹器",
+".380 ACP": ".380 ACP",
+".380 ACP 90gr JHP": ".380 ACP 90gr 被甲空尖弹",
+".380 ACP 90gr JHP +P": ".380 ACP 90gr 被甲空尖弹 +P",
+".380 ACP 95gr FMJ": ".380 ACP 95gr 全金属被甲弹",
+".380 ACP Frangible": ".380 ACP 易碎弹",
+".40 S&W": ".40 S&W",
+".408 Chey Tac": ".408 Chey Tac",
+".40S&W 155gr JHP +P": ".40S&W 155gr +P 被甲空尖弹",
+".40S&W 180gr FMJ": ".40S&W 180gr 全金属被甲弹",
+".40S&W 180gr JHP": ".40S&W 180gr 被甲空尖弹",
+".40S&W Frangible": ".40S&W 易碎弹",
+".41 Short": ".41 短弹",
+".41 Short Frangible": ".41 Short 易碎弹",
+".41 Short LRN": ".41 Short 圆头铅弹",
+".41 Volcanic": ".41 火山弹",
+".410 Bore #000 Buck": ".410口径 #000 鹿弹",
+".410 Bore #000 Buck Frangible": ".410口径 #000 易碎鹿弹",
+".410 Bore #4 Shot": ".410口径 #4 鸟弹",
+".410 Bore 2 1/2 Inch": ".410口径 2 1/2英寸",
+".44 Henry Rimfire": ".44 Henry 边缘发火弹",
+".44 Magnum": ".44 马格南",
+".44-40 Winchester": ".44-40 温彻斯特",
+".45 ACP": ".45 ACP",
+".45 ACP 230gr JHP": ".45 ACP 230gr 被甲空尖弹",
+".45 ACP 230gr JHP +P": ".45 ACP 230gr 被甲空尖弹 +P",
+".45 ACP Frangible": ".45 ACP 易碎弹",
+".45 ACP M1 FMJ Tracer": ".45 ACP M1 全金属被甲曳光弹",
+".45 ACP M1911 FMJ": ".45 ACP M1911 全金属被甲弹",
+".45 Long Colt": ".45 Long Colt",
+".45-110 Sharps": ".45-110 夏普斯",
+".45-70 Govt": ".45-70 Govt",
+".45-70 Govt. 300gr +P JHP": ".45-70 Govt. 300gr +P 被甲空尖弹",
+".45-70 Govt. 300gr JHP": ".45-70 Govt. 300gr 被甲空尖弹",
+".45-70 Govt. 405gr LRNFP": ".45-70 Govt. 405gr 平头铅弹",
+".45-70 Govt. 405gr LRNFP Tracer": ".45-70 Govt. 405gr 平头铅曳光弹",
+".45-70 Govt. 730gr Subsonic WFN": ".45-70 Govt. 730gr 亚音速宽平头弹",
+".45-70 Govt. Blank": ".45-70 Govt. 空包弹",
+".45-70 Govt. Frangible": ".45-70 Govt. 易碎弹",
+".454 Casull": ".454 卡苏尔",
+".455 Webley": ".455 韦伯利",
+".455 Webley Auto": ".455 韦伯利 Auto",
+".455 Webley Frangible": ".455 韦伯利 易碎弹",
+".455 Webley MkII LRN": ".455 韦伯利 MkII 圆头铅弹",
+".46 Lead Ball": ".46 铅球弹",
+".50 AE": ".50 AE",
+".50 BMG": ".50 BMG",
+".50 BMG M33 FMJ": ".50 BMG M33 全金属被甲弹",
+".50 Imaginary": ".50 幻想弹",
+".50 Remington Black Powder Frangible": ".50 雷明顿黑火药易碎弹",
+".50 Remington Black Powder M1868 LRN": ".50 雷明顿黑火药 M1868 圆头铅弹",
+".50 Remington Navy": ".50 雷明顿海军弹",
+".500 S&W 300gr THP": ".500 S&W 300gr 尖头空尖弹",
+".500 S&W 325gr SJSP": ".500 S&W 325gr 半被甲软尖弹",
+".500 S&W 350gr JHP": ".500 S&W 350gr 被甲空尖弹",
+".500 S&W Magnum": ".500 S&W 马格南",
+".500 S&W Magnum Frangible": ".500 S&W 马格南 易碎弹",
+".55 Boys": ".55 Boys",
+".577/450 Martini-Henry": ".577/450 马蒂尼-亨利",
+".577/450 Martini-Henry Frangible": ".577/450 马提尼-亨利易碎弹",
+".577/450 Martini-Henry Mk2 LRN": ".577/450 马提尼-亨利 Mk2 圆头铅弹",
+".challenge range": ".挑战靶场",
+"0 = -0 Points": "0 = -0 分",
+"0.0kg | Naked": "0.0kg | 空身",
+"000 Meat cannot be extracted.": "000 肉料无法提取。",
+"000 Metal cannot be extracted.": "000 金属无法提取。",
+"000 Mustard cannot be extracted.": "000 芥末酱无法提取。",
+"0mm deviation, 0mm spread": "0mm 偏差，0mm 散布",
+"1 = -10 Points": "1 = -10 分",
+"1 Challenge": "1 个挑战",
+"1 Dot Fast Ring": "单点速瞄环",
+"1 MOA Dot": "1 MOA 光点",
+"1.5 MOA Dot": "1.5 MOA 红点",
+"10 <color=#FFFFFF40>item</color>\n10 <color=#FFFFFF40>item</color>\n10 <color=#FFFFFF40>item</color>\n10 <color=#FFFFFF40>item</color>\n10 <color=#FFFFFF40>item</color>\n10 <color=#FFFFFF40>item</color>\n10 <color=#FFFFFF40>item</color>": "10 <color=#FFFFFF40>物品</color>\n10 <color=#FFFFFF40>物品</color>\n10 <color=#FFFFFF40>物品</color>\n10 <color=#FFFFFF40>物品</color>\n10 <color=#FFFFFF40>物品</color>\n10 <color=#FFFFFF40>物品</color>\n10 <color=#FFFFFF40>物品</color>",
+"10.6x25mmR": "10.6x25mmR",
+"10mm Auto": "10mm Auto",
+"11 pts": "11 分",
+"11 pts / 12.32s": "11 分 / 12.32 秒",
+"115gr FMJ": "115gr 全被甲弹",
+"115gr Tracer": "115gr 曳光弹",
+"12 Gauge 1¾ #4 Buck": "12号 1¾英寸 #4 鹿弹",
+"12 Gauge 1¾ Lead Slug": "12号 1¾英寸 铅独头弹",
+"12 Gauge 1¾\"": "12号 1¾英寸",
+"12 Gauge 2¾ #00 Buck": "12号 2¾\" #00 鹿弹",
+"12 Gauge 2¾ #00 Buck Magnum": "12号 2¾\" #00 马格南鹿弹",
+"12 Gauge 2¾ #4 Shot Magnum": "12号 2¾ #4 马格南鸟弹",
+"12 Gauge 2¾ 1oz Lead Slug": "12号 2¾ 1盎司铅独头弹",
+"12 Gauge 2¾ Frangible #00 Buck": "12号 2¾ #00 易碎鹿弹",
+"12 Gauge 2¾\"": "12号 2¾\"",
+"12 Gauge 3\"": "12号霰弹 3\"",
+"12 Gauge 3½ #00 Buck Magnum": "12号 3½英寸 #00 马格南鹿弹",
+"12 Gauge 3½\"": "12号 3½英寸",
+"12 Gauge 60mm": "12号霰弹 60mm",
+"12 Gauge Belted": "12号弹链装霰弹",
+"12 Gauge Choke": "12号霰弹枪喉缩",
+"12 Gauge Short": "12号短弹",
+"12 MOA Dot": "12 MOA 红点",
+"12.7x108mm": "12.7x108mm",
+"124gr JHP +P": "124gr +P 空尖弹",
+"125gr FMJ": "125gr 被甲弹",
+"125gr JHP": "125gr 空尖弹",
+"125gr JHP +P": "125gr 空尖弹 +P",
+"125gr JSP": "125gr 软尖弹",
+"13.2x92mmSR TuF": "13.2x92mmSR TuF",
+"130gr FMJ": "130gr 全被甲弹",
+"147gr JHP": "147gr 空尖弹",
+"154gr JHP +P": "154gr 空尖弹 +P",
+"155gr JHP +P": "155gr +P 空尖弹",
+"158gr JSP": "158gr 软尖弹",
+"158gr LRN": "158gr 铅圆头弹",
+"16 Gauge 2¾ #1 Buck": "16号 2¾英寸 #1 鹿弹",
+"16 Gauge 2¾ #4 Shot": "16号 2¾\" #4 鸟弹",
+"16 Gauge 2¾ Frangible #1 Buck": "16号 2¾ #1 易碎鹿弹",
+"16 Gauge 2¾ Lead Slug": "16号 2¾\" 铅独头弹",
+"16 Gauge 2¾\"": "16号 2¾\"",
+"16 MOA Dot": "16 MOA 光点",
+"180gr FMJ": "180gr 全金属被甲弹",
+"180gr JHP": "180gr 空尖弹",
+"1913 Rail": "1913 导轨",
+"1x MiniPrism": "MiniPrism ×1",
+"1¾ #4 Buck": "1¾英寸 #4 鹿弹",
+"1¾ Lead Slug": "1¾英寸 铅独头弹",
+"2 = 10 Points": "2 = 10 分",
+"2 = 4 Points": "2 = 4 分",
+"2 MOA Dot": "2 MOA 光点",
+"2-Factor Authenticate": "双重身份验证",
+"2.5 MOA Dot": "2.5 MOA 红点",
+"20 Gauge 2¾ #00 Buck": "20号 2¾\" #00 鹿弹",
+"20 Gauge 2¾ #3 Buck": "20号 2¾英寸 #3 鹿弹",
+"20 Gauge 2¾ Frangible #00 Buck": "20号 2¾\" #00 易碎鹿弹",
+"20 Gauge 2¾ Lead Slug": "20号 2¾英寸 铅独头弹",
+"20 Gauge 2¾\"": "20号霰弹 2¾\"",
+"20 Gauge Choke": "20号霰弹枪喉缩",
+"200 Meat": "200 肉料",
+"200 Metal": "200 金属",
+"200 Mustard": "200 芥末酱",
+"200 empty light probes to load repeatedly in proc gen levels": "用于在程序化生成关卡中重复加载的 200 个空光照探针",
+"20x82mm": "20x82mm",
+"230gr JHP": "230gr 空尖弹",
+"230gr JHP +P": "230gr 空尖弹 +P",
+"23x75mmR": "23x75mmR",
+"248gr AP": "248gr 穿甲弹",
+"250gr FMJ": "250gr 被甲弹",
+"253gr API": "253gr 穿甲燃烧弹",
+"28 Gauge 2 3/4 Inch": "28号 2¾\"",
+"29gr LRN": "29gr 铅圆头弹",
+"2¾ #00 Buck": "2¾\" #00 鹿弹",
+"2¾ #00 Buck Magnum": "2¾\" #00 马格南鹿弹",
+"2¾ #1 Buck": "2¾英寸 #1 鹿弹",
+"2¾ #3 Buck": "2¾英寸 #3 鹿弹",
+"2¾ #4 Shot": "2¾英寸 #4 鸟弹",
+"2¾ #4 Shot Magnum": "2¾ #4 马格南鸟弹",
+"2¾ Frangible #00 Buck": "2¾英寸 #00 易碎鹿弹",
+"2¾ Frangible #1 Buck": "2¾ #1 易碎鹿弹",
+"2¾ Lead Slug": "2¾\" 铅独头弹",
+"3 = 12 Points": "3 = 12 分",
+"3 = 15 Points": "3 = 15 分",
+"3 MOA Dot": "3 MOA 光点",
+"3.25 MOA Dot": "3.25 MOA 红点",
+"3.5 MOA Dot": "3.5 MOA 红点",
+"300gr JHP": "300gr 空尖弹",
+"300gr JHP +P": "300gr 空尖弹 +P",
+"300gr THP": "300gr 尖头空尖弹",
+"325gr SJSP": "325gr 半被甲软尖弹",
+"32gr HVCPHP": "32gr 超高速空尖弹",
+"350gr JHP": "350gr 空尖弹",
+"35x32mm Grenade": "35x32mm 榴弹",
+"36gr CPHP": "36gr 镀铜空尖弹",
+"3x MiniPrism": "MiniPrism ×3",
+"3½ #00 Buck Magnum": "3½ #00 马格南鹿弹",
+"4 MOA Dot": "4 MOA 光点",
+"4.5 MOA Dot": "4.5 MOA 红点",
+"4.6x30mm": "4.6x30mm",
+"4.7x33mm Caseless": "4.7x33mm 无壳弹",
+"405gr LRNFP": "405gr 平头铅弹",
+"405gr LRNFP Tracer": "405gr 平头铅曳光弹",
+"40gr CPRN": "40gr 镀铜圆头弹",
+"40gr FMJ": "40gr 全金属被甲弹",
+"40gr LRN": "40gr 圆头铅弹",
+"40gr LRN Tracer": "40gr 铅圆头曳光弹",
+"40mm VOG-25": "40mm VOG-25",
+"40x46mm Grenade": "40x46mm 榴弹",
+"40x53mm Grenade": "40x53mm 榴弹",
+"41 pts": "41 分",
+"45gr JSP": "45gr 软尖弹",
+"5 MOA Dot": "5 MOA 光点",
+"5.45x18mm": "5.45x18mm",
+"5.45x39mm": "5.45x39mm",
+"5.45x39mm 7BT4 AP Tracer": "5.45x39mm 7BT4 穿甲曳光弹",
+"5.45x39mm 7N22 BP AP": "5.45x39mm 7N22 BP 穿甲弹",
+"5.45x39mm 7N40 AP": "5.45x39mm 7N40 穿甲弹",
+"5.45x39mm 7N6 PS FMJ": "5.45x39mm 7N6 PS 全金属被甲弹",
+"5.45x39mm 7T3 FMJ Tracer": "5.45x39mm 7T3 全金属被甲曳光弹",
+"5.45x39mm 7U1 Subsonic FMJ": "5.45x39mm 7U1 亚音速全金属被甲弹",
+"5.45x39mm Frangible": "5.45x39mm 易碎弹",
+"5.56x45mm": "5.56x45mm",
+"5.56x45mm 77gr Subsonic FMJ": "5.56x45mm 77gr 亚音速全金属被甲弹",
+"5.56x45mm 7N6 PS FMJ": "5.56x45mm 7N6 PS 全金属被甲弹",
+"5.56x45mm Frangible": "5.56x45mm 易碎弹",
+"5.56x45mm M193 FMJ": "5.56x45mm M193 全金属被甲弹",
+"5.56x45mm M196 FMJ Tracer": "5.56x45mm M196 全金属被甲曳光弹",
+"5.56x45mm M855 FMJ": "5.56x45mm M855 全金属被甲弹",
+"5.56x45mm M855A1 AP": "5.56x45mm M855A1 穿甲弹",
+"5.56x45mm M856 FMJ Tracer": "5.56x45mm M856 全金属被甲曳光弹",
+"5.56x45mm M856A1 FMJ Tracer": "5.56x45mm M856A1 全金属被甲曳光弹",
+"5.56x45mm M995 AP": "5.56x45mm M995 穿甲弹",
+"5.56x45mm Mk262 Mod 1 FMJ": "5.56x45mm Mk262 Mod 1 全金属被甲弹",
+"5.7x28mm": "5.7x28mm",
+"5.7x28mm Frangible": "5.7x28mm 易碎弹",
+"5.7x28mm L191 AP Tracer": "5.7x28mm L191 穿甲曳光弹",
+"5.7x28mm SB193 Subsonic FMJ": "5.7x28mm SB193 亚音速全金属被甲弹",
+"5.7x28mm SS190 AP": "5.7x28mm SS190 穿甲弹",
+"5.7x28mm SS192 FMJ": "5.7x28mm SS192 全金属被甲弹",
+"5.8x42mm": "5.8x42mm",
+"5kg Tungsten Cube": "5kg 钨立方体",
+"6 MOA Dot": "6 MOA 红点",
+"6.5 MOA Dot": "6.5 MOA 光点",
+"6.5mm Creedmoor": "6.5mm 克里德莫尔",
+"6.5x25mm CBJ": "6.5x25mm CBJ",
+"6.5x52mm Carcano": "6.5x52mm 卡尔卡诺",
+"6.5x55mm": "6.5x55mm",
+"60mm Mortar": "60mm 迫击炮弹",
+"7.5x54mm French": "7.5x54mm 法国步枪弹",
+"7.5x55mm Swiss": "7.5x55mm 瑞士步枪弹",
+"7.62x25mm Tokarev": "7.62x25mm 托卡列夫",
+"7.62x36mm": "7.62x36mm",
+"7.62x38mmR Nagant": "7.62x38mmR 纳甘",
+"7.62x39mm": "7.62x39mm",
+"7.62x39mm 125gr JSP": "7.62x39mm 125gr 被甲软尖弹",
+"7.62x39mm BP AP": "7.62x39mm BP 穿甲弹",
+"7.62x39mm BZ API": "7.62x39mm BZ 穿甲燃烧弹",
+"7.62x39mm Frangible": "7.62x39mm 易碎弹",
+"7.62x39mm LTC AP": "7.62x39mm LTC 穿甲弹",
+"7.62x39mm M67 FMJ": "7.62x39mm M67 全金属被甲弹",
+"7.62x39mm PS FMJ": "7.62x39mm PS 全金属被甲弹",
+"7.62x39mm T45 FMJ Tracer": "7.62x39mm T45 全金属被甲曳光弹",
+"7.62x39mm US FMJ Subsonic": "7.62x39mm US 全金属被甲亚音速弹",
+"7.62x42mmR": "7.62x42mmR",
+"7.62x51mm Frangible": "7.62x51mm 易碎弹",
+"7.62x51mm M118LR Match FMJ": "7.62x51mm M118LR 竞赛级全金属被甲弹",
+"7.62x51mm M61 AP": "7.62x51mm M61 穿甲弹",
+"7.62x51mm M62 FMJ Tracer": "7.62x51mm M62 全金属被甲曳光弹",
+"7.62x51mm M80 FMJ": "7.62x51mm M80 全金属被甲弹",
+"7.62x51mm M993 AP": "7.62x51mm M993 穿甲弹",
+"7.62x51mm NATO": "7.62x51mm NATO",
+"7.62x54mmR": "7.62x54mmR",
+"7.62x54mmR 7N1 PS FMJ": "7.62x54mmR 7N1 PS 全金属被甲弹",
+"7.62x54mmR 7N37 BS AP": "7.62x54mmR 7N37 BS 穿甲弹",
+"7.62x54mmR Frangible": "7.62x54mmR 易碎弹",
+"7.62x54mmR T46 FMJ Tracer": "7.62x54mmR T46 全金属被甲曳光弹",
+"7.63x25mm Mauser": "7.63x25mm 毛瑟",
+"7.65x25mm Borchardt": "7.65x25mm 博查特",
+"7.92x33mm Kurz": "7.92x33mm 短弹",
+"7.92x57mm Mauser": "7.92x57mm 毛瑟",
+"71gr FMJ": "71gr 全金属被甲弹",
+"72 FPS": "72 帧",
+"730gr WFN Subsonic": "730gr 亚音速宽平头弹",
+"77gr Subsonic": "77gr 亚音速弹",
+"7BT4 AP Tracer": "7BT4 穿甲曳光弹",
+"7D MRAD": "7D MRAD",
+"7F BDC": "7F BDC",
+"7N1 PS": "7N1 PS",
+"7N21 AP": "7N21 穿甲弹",
+"7N22 BP": "7N22 BP 穿甲弹",
+"7N37 AP": "7N37 穿甲弹",
+"7N40 AP": "7N40 穿甲弹",
+"7N6 FMJ": "7N6 被甲弹",
+"7T3 Tracer": "7T3 曳光弹",
+"7U1 Subsonic": "7U1 亚音速弹",
+"8 MOA Dot": "8 MOA 红点",
+"84mm": "84mm",
+"8mm Bergmann-Simplex": "8mm 伯格曼-辛普莱克斯",
+"8mm Roth-Steyr": "8mm 罗斯-斯太尔",
+"8x22mm Nambu": "8x22mm 南部",
+"8x50mmR Lebel": "8x50mmR 勒贝尔",
+"8x50mmR Lebel Balle M FMJ": "8x50mmR 勒贝尔 Balle M 全金属被甲弹",
+"8x50mmR Lebel Balle N FMJ": "8x50mmR 勒贝尔 Balle N 全金属被甲弹",
+"8x50mmR Lebel Frangible": "8x50mmR 勒贝尔易碎弹",
+"9.4x22mmR Belgian Nagant": "9.4x22mmR 比利时纳甘",
+"90gr JHP": "90gr 空尖弹",
+"90gr JHP +P": "90gr 空尖弹 +P",
+"95gr FMJ": "95gr 被甲弹",
+"9mm Belgian Frangible": "9mm 比利时易碎弹",
+"9mm Belgian LRN": "9mm 比利时圆头铅弹",
+"9x18mm Makarov": "9x18mm 马卡洛夫",
+"9x19mm\nNot allowed!": "9x19mm\n禁止使用！",
+"9x19mm 115gr FMJ": "9x19mm 115gr 全金属被甲弹",
+"9x19mm 115gr FMJ Tracer": "9x19mm 115gr 全金属被甲曳光弹",
+"9x19mm 124gr JHP +P": "9x19mm 124gr +P 被甲空尖弹",
+"9x19mm 147gr JHP": "9x19mm 147gr 被甲空尖弹",
+"9x19mm 7N21 AP": "9x19mm 7N21 穿甲弹",
+"9x19mm Frangible": "9x19mm 易碎弹",
+"9x19mm M882 FMJ": "9x19mm M882 全金属被甲弹",
+"9x19mm Parabellum": "9x19mm 帕拉贝鲁姆",
+"9x23mm Steyr": "9x23mm 斯太尔",
+"9x39mm": "9x39mm",
+":(                                            <color=blue>.</color>                                  \nMALFUNCTION IN \nFACILITY": ":(                                            <color=blue>.</color>                                  \n设施发生\n故障",
+"<b>Local Floor Network Only</b>\nResources shared across local VendOS panels. Visit Hub for global resource access.": "<b>仅限当前楼层局域网</b>\n资源仅在本楼层各 VendOS 终端间共享。请前往基地以访问全局资源。",
+"<b>Local Floor Network</b>\nRecycled resources stay on this floor. Withdraw and extract to Hub to upload resources.": "<b>当前楼层局域网</b>\n回收的资源仅保留在本楼层。请取出资源并撤离至基地以上传资源。",
+"<b>Sandbox Mode Enabled</b>\nResources are ignored in sandbox mode.": "<b>沙盒模式已启用</b>\n沙盒模式下不消耗资源。",
+"<b>Status Name: </b> <color=red>Status Value</color>": "<b>状态名称：</b> <color=red>状态数值</color>",
+"<b>VendOS</b> uplink unavailable. Please use <b>Hub</b> uplink.": "<b>VendOS</b> 上行链路不可用。请使用<b>基地</b>上行链路。",
+"<color=#4F85D1>TIPPY</color>\nTERMINAL": "<color=#4F85D1>TIPPY</color>\n终端",
+"<color=#C30000>Killed By: </color> Sosig armed with Item": "<color=#C30000>击杀者：</color> 持有物品的香肠人",
+"<color=#FFFFFF40>Game Mode</color>\nBiome\nLevel Name\n<color=#FFFFFF40>Time: </color> 00:00.00": "<color=#FFFFFF40>游戏模式</color>\n生态区\n关卡名称\n<color=#FFFFFF40>用时：</color> 00:00.00",
+"<color=#eeaa00><b>Warning</b>: No Authorized Items!</color>\n<size=20><b>Please insert <b>CHIP</b>™ or submit Item Requisition Form 92013.161226 to your Supervisor!</b></size>\n<size=14><b><color=#666>ERROR CODE: 4E6F4974656D73466F72596F75</color></b></size>": "<color=#eeaa00><b>警告</b>：无已授权物品！</color>\n<size=20><b>请插入 <b>CHIP</b>™ 芯片，或向您的主管提交第 92013.161226 号物品申领表！</b></size>\n<size=14><b><color=#666>错误代码：4E6F4974656D73466F72596F75</color></b></size>",
+"<color=#eeaa00><b>Warning</b>: No Matching Items!</color>\n<size=20><b>Please change your filters to show hidden items.</b></size>\n<size=14><b><color=#666>ERROR CODE: 546F6F4D616E7946696C74657273</color></b></size>": "<color=#eeaa00><b>警告</b>：无匹配物品！</color>\n<size=20><b>请更改筛选条件以显示隐藏物品。</b></size>\n<size=14><b><color=#666>错误代码：546F6F4D616E7946696C74657273</color></b></size>",
+"<font=\"VendOS/FontAwesome/FA6SDF\"></font> RUN_HISTORY": "<font=\"VendOS/FontAwesome/FA6SDF\"></font> 历史记录",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nArmory": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n军械库",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nEmpty": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n清空",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nVault": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n保险库",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nSpawn": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n生成",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nHome": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n主页",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nExit": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n退出",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nSpawn 8": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n生成 8",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nBack": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n返回",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nBack": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n返回",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nForward": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n前进",
+"<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nFill With": "<size=12><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n装填",
+"<size=72><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\nOFFLINE": "<size=72><font=\"VendOS/FontAwesome/FA6SDF\"></font></size>\n离线",
+"<size=9><font=\"VendOS/FontAwesome/FA6SDF\"></font></size> Directory Name (999)": "<size=9><font=\"VendOS/FontAwesome/FA6SDF\"></font></size> 目录名称 (999)",
+"A First Base Upgrade": "首次基地升级",
+"A Zone (5 Points):": "A区（5分）：",
+"A circular, 20cm diameter steel plate on a self-resetting base.": "安装在自动复位底座上的直径 20cm 圆形钢板靶。",
+"A circular, 30cm diameter steel plate on a self-resetting base.": "安装在自动复位底座上的直径 30 厘米圆形钢靶。",
+"A handy steel rack to place your plate targets on.": "实用的钢制靶架，可用来摆放你的圆盘靶。",
+"A random set of equipment appropriate for the level.": "适合该等级的一套随机装备。",
+"A spinning Texas Star carrying 3 plates that detach when hit.": "带有 3 块靶片的德州之星旋转靶，靶片被击中后会脱落。",
+"A spinning Texas Star carrying 4 plates that detach when hit.": "带有 4 块靶片的德州之星旋转靶，靶碟被击中后会脱落。",
+"A spinning Texas Star carrying 5 plates that detach when hit.": "带有 5 块靶片的德州之星旋转靶，靶片被击中后会脱落。",
+"A spinning Texas Star carrying 6 plates that detach when hit.": "带有 6 块靶片的德州之星旋转靶，靶片被击中后会脱落。",
+"A spinning plate rack carrying 4 plates that detach when hit.": "带有 4 块靶片的旋转钢靶架，靶片被击中后会脱落。",
+"A spinning plate rack carrying 6 plates that detach when hit.": "带有 6 块靶片的旋转钢靶架，靶片被击中后会脱落。",
+"A spinning plate rack carrying 8 plates that detach when hit.": "带有 8 块靶片的旋转钢靶架，靶碟被击中后会脱落。",
+"A2 Flash Hider": "A2 消焰器",
+"A4 Carry Handle": "A4 提把",
+"AAharaAgAhgh": "啊啊哈呃啊嘎啊呃",
+"ACOS": "ACOS",
+"ACOS Mini": "ACOS Mini",
+"ACOS RM35 Mount": "ACOS RM35 转接座",
+"ACOS TA31": "ACOS TA31 光学瞄准镜",
+"ACOS TA51 Rail Mount": "ACOS TA51 导轨底座",
+"ACOS Top Mount": "ACOS 顶部瞄具座",
+"ACTIVE ALERT IN EFFECT": "警报生效中",
+"AGGRESSIVE": "过激",
+"AK": "AK",
+"AK 10rd Stamped Magazine": "AK 10发冲压弹匣",
+"AK 20rd Stamped Magazine": "AK 20发冲压钢弹匣",
+"AK 30rd 6L10 Bakelite Magazine": "AK 30发 6L10 电木弹匣",
+"AK 30rd Stamped Magazine": "AK 30发冲压钢弹匣",
+"AK 40rd 6L33 Bakelite Magazine": "AK 40发 6L33 电木弹匣",
+"AK 40rd Stamped Magazine": "AK 40发冲压弹匣",
+"AK 7.62x39": "AK 7.62x39",
+"AK Muzzle": "AK 枪口接口",
+"AK Optic": "AK 瞄具座",
+"AK-74": "AK-74",
+"AK-74 10rd Molot Magazine": "AK-74 10发 Molot 弹匣",
+"AK-74 20rd Polyamide Magazine": "AK-74 20发聚酰胺弹匣",
+"AK-74 30rd 6L20 Bakelite Magazine": "AK-74 30发 6L20 电木弹匣",
+"AK-74 30rd 6L23 Plum Magazine": "AK-74 30发 6L23 李子色弹匣",
+"AK-74 30rd 6L23 Polymer Magazine": "AK-74 30发 6L23 聚合物弹匣",
+"AK-74 45rd 6L18 Bakelite Magazine": "AK-74 45发 6L18 电木弹匣",
+"AK-74 Muzzle": "AK-74 枪口接口",
+"AKM": "AKM",
+"AR-15": "AR-15",
+"AR-15 Bayonet": "AR-15 刺刀座",
+"AR-15 Carry Handle": "AR-15 提把接口",
+"AR-15 Carry Handle Gooseneck": "AR-15 提把鹅颈导轨",
+"ATTACHED": "已连接",
+"Abandon": "放弃",
+"Active Work Orders": "进行中的工单",
+"Actuator": "作动器",
+"Adapter": "转接座",
+"Add-Ons": "附加内容",
+"Advanced Magazine": "弹匣进阶操作",
+"AimPro Mikro 30mm Spacer": "AimPro Mikro 30mm 垫片",
+"AimPro Mikro 39mm Spacer": "AimPro Mikro 39mm 垫片",
+"AimPro Mikro Standard Mount": "AimPro Mikro 标准转接座",
+"AimPro Mikro T-2 Reflex Sight": "AimPro Mikro T-2 反射式瞄具",
+"Aiming 101": "瞄准入门",
+"Air Fryer": "空气炸锅",
+"Air Purifier": "空气净化器",
+"Alacrity:": "迅捷：",
+"Alarm Button": "警报按钮",
+"Alarm Light": "警报灯",
+"Alert Laser": "警报激光",
+"Alert Laser Field": "警报激光场",
+"Alert Response Medic": "警报响应医疗兵",
+"Alert Response Officer": "警报响应军官",
+"Alert Response Ranger": "警报响应游骑兵",
+"Alert Response Rifler": "警报响应步枪香肠人",
+"Alert Response Scout": "警报响应侦察兵",
+"Alert Response Sosig": "警报响应香肠人",
+"All Meat\n<size=5>In 200 Unit Increments</size>": "全部肉料\n<size=5>以 200 为单位整取</size>",
+"All Metal\n<size=5>In 200 Unit Increments</size>": "全部金属\n<size=5>以 200 为单位整取</size>",
+"All Mustard\n<size=5>In 200 Unit Increments</size>": "全部芥末酱\n<size=5>以 200 为单位整取</size>",
+"Alpha Pistol": "阿尔法手枪",
+"Alpha Rifle": "阿尔法步枪",
+"Alpha Shotgun": "阿尔法霰弹枪",
+"Aluminum 10mm": "铝板 10mm",
+"Aluminum 20mm": "铝板 20mm",
+"Ammo Weenie": "弹药小香肠机",
+"Analog Turning": "类比转向",
+"Angled Rail": "斜置导轨",
+"Angled Rail Double": "双侧斜置导轨",
+"Another Folder Here I gues": "另一个文件夹大概",
+"Another Folder Here I guess": "另一个文件夹大概",
+"Anti Materiel Rifle": "反器材步枪",
+"Anti Materiel Round": "反器材弹药",
+"Anti-Air Front Sight": "防空准星",
+"Anti-Air Rear Sight": "防空环照门",
+"Appearance": "外观",
+"Apply": "应用",
+"Are You Sure?": "确定吗？",
+"Are you sure you want to delete:\n\"<b>FILENAME</b>\"?": "确定要删除：\n\"<b>文件名</b>\" 吗？",
+"Armor": "护甲",
+"Armor Steel 1/4\"": "装甲钢 1/4\"",
+"Armor Steel 1/8\"": "装甲钢 1/8\"",
+"Arms Procurement": "军火采购",
+"Armswinger": "摆臂移动",
+"Armswinger Jumping": "摆臂跳跃",
+"Atrium": "中庭",
+"Attach": "装配",
+"Attachable Firearm": "下挂枪械",
+"Attachable Launcher": "下挂式发射器",
+"Attachable Pistol": "下挂式手枪",
+"Attachable Shotgun": "下挂式霰弹枪",
+"Attachments": "配件",
+"Audio": "音频",
+"Augmeatations: Tech": "肉体强化：科技",
+"Authentication successfull!\n\n\n\n\n\nWelcome Back,\nHandy!": "身份验证成功！\n\n\n\n\n\n欢迎回来，\n汉迪！",
+"Auto": "自动",
+"Axis Shift": "轴向偏移座",
+"B51 Flash Hider": "B51 消焰器",
+"BACK": "返回",
+"BODY_TEXT": "正文内容",
+"BP": "BP 穿甲弹",
+"BROADCAST_ONLY": "仅广播",
+"BROKEN": "坏掉了",
+"BUFFER OVERFLOW": "缓冲区溢出",
+"BUNKER": "地堡",
+"BZ API": "BZ 穿甲燃烧弹",
+"Back": "返回",
+"Backpack": "背包",
+"Balle M": "Balle M",
+"Balle N": "Balle N",
+"Ballistic Block Aluminum 10mm": "弹道测试块：铝板 10mm",
+"Ballistic Block Aluminum 20mm": "铝制弹道测试块 20mm",
+"Ballistic Block Armor Steel 1/4\"": "弹道测试块：装甲钢 1/4\"",
+"Ballistic Block Armor Steel 1/8\"": "弹道测试块：装甲钢 1/8\"",
+"Ballistic Block Concrete 10mm": "混凝土弹道测试块 10mm",
+"Ballistic Block Concrete 25mm": "弹道测试块：混凝土 25mm",
+"Ballistic Block Concrete 50mm": "弹道测试块：混凝土 50mm",
+"Ballistic Block Drywall 1/2\"": "弹道测试块：石膏板 1/2\"",
+"Ballistic Block Drywall 1/4\"": "石膏板弹道测试块 1/4\"",
+"Ballistic Block Meat 150mm": "弹道测试块：肉块靶 150mm",
+"Ballistic Block Meat 300mm": "弹道测试块：肉块靶 300mm",
+"Ballistic Block Mild Steel 10mm": "弹道测试块：低碳钢 10mm",
+"Ballistic Block Mild Steel 3mm": "弹道测试块：低碳钢 3mm",
+"Ballistic Block Mild Steel 5mm": "弹道测试块：低碳钢 5mm",
+"Ballistic Block Wood 24mm": "弹道测试块：木板 24mm",
+"Ballistic Block Wood 48mm": "木制弹道测试块 48mm",
+"Ballistic Blocks": "弹道测试块",
+"Ballistic Energy": "弹道能量",
+"Ballistic Mass": "弹道质量",
+"Ballistic Velocity": "弹道速度",
+"Banana Foregrip": "香蕉前握把",
+"Bandito Backpack": "匪徒背包",
+"Barrel Extender": "枪管延长管",
+"Barrel Length": "枪管长度",
+"Barrier": "掩体护栏",
+"Barrier Field": "屏障力场",
+"Base Upgrade Debug UI": "基地升级调试界面",
+"Base Zero": "基础归零",
+"Bask Laser": "Bask 激光指示器",
+"Bayonet": "刺刀",
+"Bayonets": "刺刀",
+"Beer Mug": "啤酒杯",
+"Belt": "腰带",
+"Belt-fed Guns": "弹链供弹枪械",
+"Best Score:": "最高分：",
+"Biome I": "生态区 I",
+"Biome I - Name:": "生态区 I - 名称：",
+"Bipod Attachments": "两脚架配件",
+"Blank": "空包弹",
+"Blank Sosig Profile": "空白香肠人配置",
+"Blazing": "极速",
+"Blondie": "Blondie 袖珍手枪",
+"Bolt": "枪栓",
+"Bolt Action Induction": "栓动式入门",
+"Bolt Action Pistol": "栓动式手枪",
+"Bolt Action Rifle": "栓动式步枪",
+"Bolt-Action Guns": "栓动式枪械",
+"Bookish Glasses": "书卷气眼镜",
+"Boot System": "启动系统",
+"Brawn:": "蛮力：",
+"Break Action": "中折式",
+"Break Action Induction": "中折式入门",
+"Break Action Shotgun": "中折式霰弹枪",
+"Breech Loading Pistol": "后装手枪",
+"Breech Loading Rifle": "后装步枪",
+"Bring Systems Online": "启动系统上线",
+"Bring any items you want": "可自由携带任意装备",
+"Bronze 0 - Silver 0 - Gold 0": "铜牌 0 - 银牌 0 - 金牌 0",
+"Bullet Drop & Zeroing": "弹道下坠与归零",
+"Bunker": "地堡",
+"Bunker Bathroom": "地堡盥洗室",
+"Bunker Botanical Halls": "地堡植物长廊",
+"Bunker Office Halls": "地堡办公走廊",
+"Bunker Room": "地堡房间",
+"Bunker Service Halls": "地堡勤务走廊",
+"Bunker Stilt": "地堡高架房",
+"Bunker Supply Room": "地堡补给室",
+"Bunker Train Station": "地堡列车站",
+"Bunker Transit Halls": "地堡中转走廊",
+"Bunker Vertical Transition": "地堡垂直通道",
+"Bunker Warehouse": "地堡仓库",
+"Button": "按钮",
+"Button Text": "按钮文本",
+"Buy": "购买",
+"By returning to the Hub you will loose all non-extracted gear. Continue?": "返回基地将丢失所有未提取的装备。是否继续？",
+"By returning to the Hub you will loose the current progress. Continue?": "返回基地将丢失当前进度。是否继续？",
+"C Zone (3 Points):": "C区（3分）：",
+"C-Tracer Laser": "C-Tracer 激光指示器",
+"C7 Bayonet": "C7 刺刀",
+"CAMPAIGN_MODE": "战役模式",
+"CAMPAIGN_MODE\n<size=28><color=#ddd>Story progression, permanent unlocks and rewards. Go as far as you can.</color></font>": "战役模式\n<size=28><color=#ddd>体验剧情推进、永久解锁与丰厚奖励。尽可能走得更远吧。</color></font>",
+"CAN Bayonet": "CAN 刺刀",
+"CHALLENGES": "挑战",
+"CHAOTIC_NEUTRAL": "混沌中立",
+"CHIP": "CHIP 芯片",
+"COMING\nSOON": "敬请\n期待",
+"COMPLIANT": "顺从",
+"CONFUSED": "混乱",
+"CONTROL ERROR CONTROL ERROR CONTROL ERROR CONTROL ERROR CONTROL ERROR CONTROL ERROR CONTROL ERROR CONTROL ERROR CONTROL ERROR": "控制错误 控制错误 控制错误 控制错误 控制错误 控制错误 控制错误 控制错误 控制错误 ",
+"COP .357 Derringer": "COP .357 德林格袖珍手枪",
+"CQ Sling Mount": "CQ 背带环座",
+"Calibrate Height": "校准身高",
+"Campaign Score:": "战役得分：",
+"Cancel": "取消",
+"Canned Meat": "罐头肉",
+"Cannot Afford To Fill Item Fully": "资源不足，无法装满该物品",
+"Capacitor Bank": "电容器组",
+"Carpenter Work Belt": "木工工具腰带",
+"Cartridges & Containers": "弹药与容器",
+"Cash Money Gloves": "钞票手套",
+"Categories": "分类",
+"Category Description": "分类说明",
+"Category Name": "分类名称",
+"Cell Squottle Medium": "中型细胞方瓶",
+"Cell Squottle Small": "小号细胞液方瓶",
+"Cell Squottle Tall": "高型细胞方瓶",
+"Certification Complete!": "资格认证完成！",
+"Certification Range": "认证靶场",
+"Certification Ranges": "认证靶场",
+"Certifications": "资格认证",
+"Certifications :": "资格认证：",
+"Certifications:": "资格认证：",
+"Certifications: ": "资格认证：",
+"Chaff Grenade": "箔条干扰手榴弹",
+"Challenge Completed!": "挑战完成！",
+"Challenge Description here Challenge Description here Challenge Description here Challenge Description here Challenge Description here Challenge Description here Challenge Description here Challenge Description here Challenge Description here": "此处显示挑战说明文本 此处显示挑战说明文本 此处显示挑战说明文本 ",
+"Challenge Failed!": "挑战失败！",
+"Challenge Name": "挑战名称",
+"Challenge Pack": "挑战包",
+"Challenge Range": "挑战靶场",
+"Challenges": "挑战",
+"Challenges_Range": "挑战靶场",
+"Charging Handle": "拉机柄",
+"Chem Squottle Medium": "中型化剂方瓶",
+"Chem Squottle Small": "小型化剂方瓶",
+"Chem Squottle Tall": "高款化学品方瓶",
+"Chemist Leather Belt": "化学师皮腰带",
+"Chevron": "山形准星",
+"Chevron 5.56": "5.56 尖顶分划",
+"Chevron Dot": "山形加点准星",
+"Chevron Horseshoe BDC": "山形马蹄 BDC 分划",
+"Chill": "寒意",
+"Choose\nLocomotion Preset": "选择\n移动方式预设",
+"Chronograph": "测速仪",
+"Circle": "圆环准星",
+"Circle Crosshair": "圆环十字准星",
+"Circle Dot": "圆环光点",
+"Circle Dots": "圆环多点",
+"Circle-Dot": "圆环光点",
+"Classic HOLOsight": "经典全息瞄具",
+"Clean Kill": "利落击杀",
+"Cleanse Capsule": "净化胶囊",
+"Cleanse Grenade": "净化手榴弹",
+"Cleanse Powerup": "净化强化道具",
+"Clear": "清空",
+"Clear All Mags": "清除所有弹匣",
+"Clear Empty Mags": "清除空弹匣",
+"Clear Everything": "清除全部物品",
+"Clear Weapons": "清除武器",
+"Clearance": "门禁权限",
+"Cleaver": "剁骨刀",
+"Click To Upgrade": "点击升级",
+"Clip": "弹夹",
+"Clipboard": "写字夹板",
+"Close": "关闭",
+"Closed-Bolt Guns": "闭膛待击枪械",
+"Coach Gun 12ga": "12号双管马车霰弹枪",
+"Coffee Mug": "咖啡杯",
+"Cogbox": "齿轮箱",
+"Collect Loot": "收集物资",
+"Collect Loot & Extract": "收集物资并撤离",
+"Collect and Extract Loot": "收集并带出战利品",
+"Color Array": "颜色列表",
+"Coming Soon": "敬请期待",
+"Compensator": "枪口补偿器",
+"Competitor Tactical Belt": "竞技射击腰带",
+"Complete A Challenge": "完成一项挑战",
+"Complete Certification": "完成资格认证",
+"Complete Pistol Certification": "完成手枪资格认证",
+"Complete a Certification": "完成一项资格认证",
+"Complete any Certification": "完成任意资格认证",
+"Complete any Challenge": "完成任意一项挑战",
+"Concepts": "基础概念",
+"Concrete 10mm": "混凝土 10mm",
+"Concrete 25mm": "混凝土 25mm",
+"Concrete 50mm": "混凝土 50mm",
+"Confetti Party": "彩纸派对",
+"Configure Locomotion Options": "配置移动方式选项",
+"Confirm": "确认",
+"Confirm Digit Count": "确认手指数量",
+"Confirm Hand-Meat Coordination": "确认手肉协调性",
+"Confirm Locomotion Options": "确认移动方式选项",
+"Congratulations! You are now certified to use break action guns. Celebrate by choosing your freedom weapon of choice.": "恭喜！你已获得中折式枪械的使用资格认证。挑选一把心仪的自由利器来庆祝一下吧。",
+"Connected": "已连接",
+"Containment Ranger": "收容区游骑兵",
+"Contender G2 .223": "竞争者 G2 .223",
+"Contender G2 .22LR": "Contender G2 .22LR",
+"Contender G2 .45-70 Govt": "竞争者 G2 .45-70 Govt",
+"Contender G2 Rail": "竞争者 G2 导轨",
+"Contender Top Rail": "Contender 顶部导轨",
+"Continue": "继续",
+"Controller Filtering": "手柄滤波",
+"Controllers": "控制器",
+"Coordination:": "协调：",
+"Copper Plated Hollow Point": "镀铜空尖弹",
+"Copper Plated Round Nose": "镀铜圆头弹",
+"Cost:": "花费：",
+"Could Not Connect To Server": "无法连接到服务器",
+"Craft": "制作",
+"Craft Ammo In The Facility": "在设施中制造弹药",
+"Craft Any Items In The Bunker": "在地堡内制造任意物品",
+"Craft Breech Loading Guns In The Bunker Biome": "在地堡生态区制造后装枪",
+"Craft Grenades In The Bunker Biome": "在地堡生态区制造手榴弹",
+"Craft Modern Guns In The Facility": "在设施内制造现代枪械",
+"Craft Powerups In The Bunker Biome": "在地堡生态区制造强化道具",
+"Craft a Health Powerup and Use it to heal at least 20 health": "制造一个生命强化道具并用它恢复至少 20 点生命值",
+"Craft a gun & a magazine & ammo in Bunker Biome": "在地堡生态区内制造一把枪、一个弹匣及弹药",
+"Craft items in The Facility (0/5)": "在设施中制作物品 (0/5)",
+"Creative Procurement": "创造性采购",
+"Crosshair": "十字分划",
+"Crosshair 5.56": "5.56 十字分划板",
+"Crosshair Dot": "十字中心点准星",
+"Crouch Toggle": "蹲下切换",
+"Crouching": "蹲下",
+"Crowbar": "撬棍",
+"Cryo Grenade": "低温冰冻手榴弹",
+"Custom": "自定义",
+"D Zone (1 Points):": "D区（1分）：",
+"D601 Bayonet": "D601 刺刀",
+"DAILY_RUN\n<size=28><color=#ddd>Compete for a high score on a new level each day. Only your first run scores.</color></font>": "每日挑战\n<size=28><color=#ddd>每天在全新关卡中角逐最高分。仅每日首次挑战计入成绩。</color></font>",
+"DATE": "日期",
+"DEPTH": "深度",
+"DESCRIPTION": "说明",
+"DISINTERESTED": "漠然",
+"DO NOT PANIC": "请勿恐慌",
+"DREAM_CONTENT_FILTER": "梦境内容过滤",
+"Damage Resist": "伤害抗性",
+"Damage Resistance Powerup": "伤害抗性强化道具",
+"Dart": "飞镖",
+"Dash": "冲刺",
+"Data Hoarding": "数据囤积",
+"Debug": "调试",
+"Debug Bullet Trails": "调试弹道尾迹",
+"Debug Menu": "调试菜单",
+"Debug give money": "调试：发放资金",
+"Debug options": "调试选项",
+"Decorative": "装饰",
+"Decorative Attachments": "装饰性配件",
+"Default": "默认",
+"Delete": "删除",
+"Delete EVERYTHING?": "删除全部数据？",
+"Delete Progress?": "删除进度？",
+"Deploy to Facility with Maintenance Loadout": "携带维护配装部署至设施",
+"Deposit": "存款",
+"Deposit Loot in Extraction Tubes and push lever upwards": "将物资放入撤离传输管并向上推拉杆",
+"Derringer Induction": "德林格袖珍手枪入门",
+"Description of the job here... This can be a bit longer.": "此处显示工作详情说明……内容可能会稍长一些。",
+"Description text here that is a description of the item": "此处显示该物品的详细说明文本",
+"Desk Picture Frame": "桌面相框",
+"Destination: Hub": "目的地：基地",
+"Destructive Target": "可破坏靶标",
+"Detach": "拆下",
+"Detonator Weenie": "自爆小香肠机",
+"Dev Tools": "开发者工具",
+"Developer Sandbox": "开发者沙盒",
+"Dialog": "对话",
+"Dialog option": "对话选项",
+"Dicking Around": "摸鱼瞎玩",
+"Die": "死亡",
+"Different Fates": "不同下场",
+"Difficulty": "难度",
+"Difficulty:": "难度：",
+"Disabled": "已禁用",
+"Dismiss": "关闭",
+"Distance": "距离",
+"Document Binder Large": "大型档案夹",
+"Document Binder Medium": "中型文件夹",
+"Document Binder Small": "小型档案夹",
+"Document Binder Thick": "加厚档案夹",
+"Document Organizer": "文件收纳架",
+"Doin' Inventory: Backpacks": "清点库存：背包",
+"Doin' Inventory: Helmets": "清点库存：头盔",
+"Doin' Inventory: Junk": "清点库存：杂物",
+"Doin' Inventory: Relays": "清点库存：继电器",
+"Done": "完成",
+"Donut 5.56": "5.56 圆环分划",
+"Dot Bars": "点杠分划",
+"Double Down Derringer": "Double Down 德林格袖珍手枪",
+"Drop Box": "投递箱",
+"Drywall 1/2\"": "石膏板 1/2\"",
+"Drywall 1/4\"": "石膏板 1/4\"",
+"Dump Pouch Large": "大型战术回收袋",
+"Dump Pouch Small": "小型战术回收袋",
+"Duney Range": "沙丘靶场",
+"Dynamic": "动态",
+"Dynamic Shooting": "动态射击",
+"EG2000F Bayonet": "EG2000F 刺刀",
+"EJECT": "弹出",
+"ELECTRIC_SHEEP": "电子羊",
+"EMPTY": "空",
+"ENABLE_SPAWN_LOCKING": "启用生成锁定",
+"END": "终点",
+"ENGROSSED": "沉浸",
+"ENTITY_SELF_ID": "实体自身标识",
+"ERROR": "错误",
+"ERROR: Can't afford item!": "错误：无法负担该物品！",
+"ERROR: Can't save non-sandbox scene!": "错误：无法保存非沙盒场景！",
+"ERROR: Can't store more than one item!": "错误：无法存放超过一件物品！",
+"ERROR: Current loadout is empty!": "错误：当前配装为空！",
+"ERROR: Loadouts cannot be loaded in non-sandbox scene!": "错误：无法在非沙盒场景中加载配装！",
+"ERROR: Saved scene does not match current scene!": "错误：已存场景与当前场景不匹配！",
+"EVERYTHING IS NOT OKAY": "一切都不正常",
+"EVERYTHING IS OKAY": "一切正常",
+"EXP-3 Holographic Sight": "EXP-3 全息瞄具",
+"EXTRACT \nTO HUB": "撤离至\n基地",
+"EXTRACTED": "成功撤离",
+"EYE_CONTACT_STAMINA": "眼神接触耐力",
+"Earwear": "护耳装备",
+"Easy": "简单",
+"Elevation (+ Up)": "高低（+ 上）",
+"Enable Armswinger": "启用摆臂移动",
+"Enable Cheats?": "启用作弊？",
+"Enabled": "已启用",
+"Engineer Glasses": "工程师眼镜",
+"Engineer Worker": "工程员工",
+"Engineered Meat": "工程肉",
+"English": "英语",
+"Enter The Facility": "进入设施",
+"Enter text...": "输入文本...",
+"Enter the Facility": "进入设施",
+"Equip": "装备",
+"Equip Loadout": "装备配装",
+"Estimated Time Remaining:": "预计剩余时间：",
+"Exit": "退出",
+"Exit Lesson": "退出课程",
+"Exit to Hub": "返回基地",
+"Exotic Guns": "奇异枪械",
+"Exotic Round": "特种异形弹",
+"Explode": "爆炸",
+"Explosives": "爆炸物",
+"Extender": "导轨延长件",
+"External HDD": "外置硬盘",
+"Extract": "撤离",
+"Extract 1 item via a Pneumie Tube": "通过气动传输管送出 1 件物品",
+"Extract C.H.I.P.": "带出 C.H.I.P. 芯片",
+"Extract Yourself": "自行撤离",
+"Extracted": "已撤离",
+"Extracted \nLoot:": "已撤离\n战利品：",
+"Extracted loot:": "已撤离战利品：",
+"Extruder": "挤出成型机",
+"Eyewear": "护目与眼镜",
+"FACILITY": "设施",
+"FEATURED_PAGE_TITLE_LONG": "精选词条标题",
+"FEATURED_TAGS": "精选标签",
+"FINGERS": "手指",
+"FIX": "修复",
+"FIX ME": "修好我",
+"FOMO": "FOMO",
+"FRAGMENTED": "碎片化",
+"FRAYED": "磨损",
+"FREE": "自由",
+"FREE_PLAY\n<size=28><color=#ddd>Just for fun, configurable practice mode.\nPlay any level you've unlocked.</color></font>": "自由游玩\n<size=28><color=#ddd>纯粹娱乐的可配置练习模式。\n畅玩任意已解锁的关卡。</color></font>",
+"FULL_DUPLEX": "全双工",
+"Face Shield": "防护面罩",
+"Facility": "设施",
+"Facility Scoreboard": "设施计分板",
+"FacilityScoreboard": "设施计分板",
+"Fade": "渐隐",
+"Falling Block Induction": "升降闭锁式入门",
+"Fashion Meat": "时尚肉",
+"Fast": "快",
+"Fast Greydog": "迅捷灰狗香肠人",
+"Featurette cheat menu": "演示版作弊菜单",
+"Fetch": "跑腿取物",
+"Fetch Item": "取回物品",
+"Field Rearmament": "战地重整军备",
+"Fill Container": "装满容器",
+"Fill with junk": "填满杂物",
+"Filling with": "正在装填",
+"Filter": "过滤器",
+"Find A Relay": "找到一个继电器",
+"Find Fore Meat in Facility Now! Hurry!": "立即前往设施寻找领班肉！快！",
+"Find Garrys Pet": "寻找加里的宠物",
+"Find Old Meat": "寻找老腊肉",
+"Find Relays": "寻找继电器",
+"Find the Extraction Point E": "找到撤离点 E",
+"Finish Lesson": "完成课程",
+"Fire": "射击",
+"Fire Axe": "消防斧",
+"Firearms": "枪械",
+"Fix Control Box": "修复控制箱",
+"Fix Machines & Extract Loot": "修复机器并带出战利品",
+"Fix Machines in the Facility and extract loot": "修复设施内的机器并撤离带出战利品",
+"Fixed Foveated Rendering": "固定注视点渲染",
+"Fixed Scope": "定倍瞄准镜",
+"Flagtachment": "导轨挂旗",
+"Flash Hider": "消焰器",
+"Flash Suppression": "消焰",
+"Flashlight Attachments": "战术手电配件",
+"Float Capsule": "漂浮胶囊",
+"Float/Int": "数值",
+"Float/Int Array": "数值列表",
+"Floating Mine": "悬浮雷",
+"Follow Fore Meat": "跟随领班肉",
+"Follow Your New Friend": "跟随你的新朋友",
+"Food Backpack": "食品保温背包",
+"Food Tray": "餐盘",
+"For when the machines fight back.": "专为机器造反时准备。",
+"Fore Meat": "领班肉",
+"Forecast:": "预报：",
+"Foregrip": "前握把",
+"Fork": "叉子",
+"Frangible": "易碎弹",
+"Free loadout with a basic long gun.": "免费初始配装，配备一把基础长枪。",
+"Free loadout with basic handgun and plenty of storage space.": "免费初始配装，配备一把基础手枪与充足的储物空间。",
+"Friendly": "友军",
+"Friends": "好友\n",
+"Front Lens Cover": "前镜盖",
+"Full": "完整",
+"Full Document Organizer": "装满的文件收纳架",
+"Full Metal Jacket": "全金属被甲",
+"Full Paper Tray": "装满的文件托盘",
+"Full Power Round": "全威力弹",
+"Fully upgraded!": "已升至满级！",
+"Funds:": "资金：",
+"Furniture": "家具",
+"Furry Gloves 1": "毛绒手套 1款",
+"Furry Gloves 2": "毛绒手套 2",
+"Furry Gloves 3": "毛绒手套 3",
+"Furry Gloves 4": "毛绒手套 4",
+"Furry Gloves 5": "毛绒手套 5",
+"Furry Gloves 6": "毛绒手套 6",
+"Furry Gloves 7": "毛绒手套 7款",
+"Furry Gloves 8": "毛绒手套 8",
+"Fuse": "保险丝",
+"Fused Explosive": "引信爆炸物",
+"G-Series": "G系列",
+"G-Series .40": "G系列 .40",
+"G-Series 9mm": "G系列 9mm",
+"G-Series 9mm Compact": "G系列 9mm 紧凑型",
+"G-Series Pistol Rail": "G系列手枪导轨",
+"G17 9mm 17rd Magazine": "G17 9mm 17发弹匣",
+"G17 Gen3 9x19mm": "G17 Gen3 9x19mm",
+"G22 15rd Magazine": "G22 15发弹匣",
+"G22 Gen3 .40S&W": "G22 Gen3 .40S&W",
+"G31 15rd Magazine": "G31 15发弹匣",
+"G31 Gen3 .357 SIG": "G31 Gen3 .357 SIG",
+"GET A GRIP": "抓稳了",
+"GHOST_IN_MACHINE": "机器幽灵",
+"GUEST_ACCESS": "访客访问",
+"Gadgets": "实用装置",
+"Game": "游戏",
+"Gameplay": "玩法",
+"Gas Setting": "导气设置",
+"Gas Squottle Medium": "中型气体方瓶",
+"Gas Squottle Small": "小型气体方瓶",
+"Gas Squottle Tall": "高型气体方瓶",
+"Gasket": "密封垫圈",
+"Gather Resources": "收集资源",
+"Gear Up": "装备整备",
+"Gel Squottle Medium": "中型凝胶方瓶",
+"Gel Squottle Small": "小号凝胶方瓶",
+"Gel Squottle Tall": "高款凝胶方瓶",
+"German Post": "德式三柱分划",
+"Get Air Fryer": "获取空气炸锅",
+"Get Out Of Here": "离开这里",
+"Get Thermos": "获取保温瓶",
+"Ghost": "幽灵",
+"Ghost Capsule": "幽灵胶囊",
+"Ghost Powerup": "幽灵隐身强化道具",
+"GhostDR 1x/4x Scope": "GhostDR 1x/4x 光学瞄准镜",
+"GhostDR RMR Mount": "GhostDR RMR 转接座",
+"GhostDR Top Mount": "GhostDR 顶部瞄具座",
+"Give a Sosig Pistol and Shotgun ammo to Canned Meat": "给「罐头肉」一把香肠手枪和霰弹枪弹药",
+"Give a Sosig Pistol, Shotgun, and ammo for each to Canned Meat": "将一把香肠手枪、一把香肠霰弹枪及各自对应的弹药交给罐头肉",
+"Give meat": "发放肉料\n",
+"Give metal": "发放金属",
+"Give money": "发放资金",
+"Give mustard": "发放芥末酱",
+"Global": "全球",
+"Gloomy": "阴霾",
+"Gloves": "手套",
+"Go To The Certification Range": "前往认证靶场",
+"Go To The Challenge Range": "前往挑战靶场",
+"Go to the Horseshoe pit": "前往马蹄铁投掷场",
+"Go to the Password Range": "前往密码靶场",
+"Go to the Password Range and enter the password 42069": "前往密码靶场并输入密码 42069",
+"Goodbye": "再见",
+"Gooseneck Carry Handle Rail": "鹅颈提把导轨",
+"Gore": "血腥效果",
+"Got any work for me?": "有活儿给我吗？",
+"Grab": "抓取",
+"Graphics": "图像",
+"Grav Sink Grenade": "引力阱手榴弹",
+"Gravity": "重力",
+"Gravity Storm": "重力风暴",
+"Grenade Launcher": "榴弹发射器",
+"Grenade Round": "榴弹弹药",
+"Greydog": "灰狗香肠人",
+"Greydog Grenadier": "灰狗掷弹兵",
+"Grill": "炙烤",
+"Grilling Spree": "大烤特烤",
+"Grinder": "撤离粉碎台",
+"Grip": "握把",
+"Grit:": "坚韧：",
+"Gun Basics": "枪械基础\n",
+"Gun Nut": "“枪迷”坚果挂饰",
+"Gun Types": "枪械类型",
+"Gunshot Sensor": "枪声传感器",
+"HALF_DUPLEX": "半双工",
+"HAND": "手",
+"HANDY": "汉迪",
+"HC507 Reflex Sight": "HC507 反射式瞄具",
+"HC510 Reflex Sight": "HC510 反射式瞄具",
+"HEDC Backpack": "HEDC 携行背包",
+"HERE_BE_DRAGONS": "此处有龙",
+"HEY_PLEASE_HELP_US_BODY": "求助信息正文",
+"HEY_PLEASE_HELP_US_TITLE": "求助信息标题",
+"HG1 Soft Armor": "HG1 软质护甲",
+"HG2 Hard Armor": "HG2 硬质护甲",
+"HG2 Soft Armor": "HG2 软质防弹衣",
+"HIGH_FIVE_EAGERNESS": "击掌渴望",
+"HK-6 .38/357 Speedloader": "HK-6 .38/357 快速装弹器",
+"HPVO Scope": "HPVO 光学瞄准镜",
+"HPoint .380": "HPoint .380",
+"HPoint .380 10rd Magazine": "HPoint .380 10发弹匣",
+"HPoint .380 8rd Magazine": "HPoint .380 8发弹匣",
+"HPoint .380 ACP": "HPoint .380 ACP",
+"HPoint .380 Tactical": "HPoint .380 战术版",
+"HS22 Derringer": "HS22 德林格袖珍手枪",
+"HSling Backpack": "H型斜挎背包",
+"Hab": "居住舱",
+"Habs": "居住区",
+"Hair Clippers": "电推剪",
+"Hair Dryer": "吹风机",
+"Hammer": "锤子",
+"Hand": "手部",
+"Hand Grenade": "手榴弹",
+"Hand Grenade Rail Charm": "手榴弹导轨挂饰",
+"Hands": "手部",
+"Handy": "汉迪",
+"Handy Outfit": "汉迪工作服",
+"Handycraft: Ammo": "汉迪手造：弹药",
+"Handycraft: Breechloaders": "汉迪手造：后装枪",
+"Handycraft: Grenades": "汉迪手造：手榴弹",
+"Handycraft: Modern Guns": "汉迪手造：现代枪械",
+"Handycraft: Powerups": "汉迪手造：强化道具",
+"Handymaid: Backpacks": "汉迪勤务：背包",
+"Handymaid: Junk": "汉迪勤务：杂物",
+"Handymaid: Sosig Ammo": "汉迪勤务：香肠弹药",
+"Handymaid: Sosig Guns": "汉迪勤务：香肠枪",
+"Handymain: Guns": "汉迪勤务：枪械",
+"Hangar": "机库",
+"Hard": "困难",
+"Hard Hat": "安全帽",
+"Hat": "帽子",
+"Hatchet": "手斧",
+"Head": "头部",
+"Header Text": "标题文本",
+"Healer Weenie": "治疗小香肠机",
+"Healing": "治疗",
+"Healing Powerup": "治疗强化",
+"Health Capsule": "生命胶囊",
+"Heatsink": "散热器",
+"Heavy Greydog": "重装灰狗香肠人",
+"Heavy Machine Gun": "重机枪",
+"Heavy Ordnance Round": "重武器弹药",
+"Held Object Left Hand": "左手持握物品",
+"Held Object Right Hand": "右手持握物品",
+"Hello": "你好",
+"Hello there": "你好",
+"Helmet": "头盔",
+"Help your new Friend": "帮助你的新朋友",
+"Here's a job! [ProcGen]": "有活儿了！[程序生成]",
+"Hi, I'm Canned Meat. Thanks for opening the door, I was stuck in here.": "嗨，我是「罐头肉」。谢谢你打开门，我被困在这儿了。",
+"Hi, I'm Fashion Meat. Thanks for opening the door, I was stuck in here.": "嗨，我是「时尚肉」。谢谢你打开门，我被困在这儿了。",
+"Hi, I'm Hoarding Meat. Thanks for opening the door, I was stuck in here.": "嗨，我是「囤积肉」。谢谢你打开门，我被困在这儿了。",
+"Hi, I'm Pocket Meat. Thanks for opening the door, I was stuck in here.": "嗨，我是「口袋肉」。谢谢你打开门，我被困在这儿了。",
+"Hi-Sec Laser Field": "高安保激光网",
+"High": "高",
+"High Five to\nSpawn Guns": "击掌以\n生成枪械",
+"High Scores": "排行榜",
+"High Scores and Achievements will be disabled!": "最高分记录与成就将被禁用！",
+"High Steaks Jumping": "高风险牛排跳",
+"High-Five the Screen": "与屏幕击掌",
+"Historical": "历史枪械",
+"Hit": "受击",
+"Hit (5 Points):": "命中（5分）：",
+"Hit Factor": "命中系数",
+"Hit the horseshoe post with something": "用某样东西击中马蹄铁立柱",
+"Hits": "命中",
+"Hoarding Meat": "囤积肉",
+"Holographic Sight Settings": "全息瞄具设置",
+"Horseshoe": "马蹄铁",
+"Horseshoe Dot 5.56": "5.56 马蹄点分划",
+"Horseshoe Rail Charm": "马蹄铁导轨挂饰",
+"Horseshoes": "马蹄铁",
+"Hostile": "敌对",
+"Hot Dog Rail Charm": "热狗导轨挂饰",
+"Hub": "基地",
+"Hull 1": "车体 1",
+"Hunter": "猎手",
+"I need more training": "我还需要更多训练",
+"I need your help. [Story Quest]": "我需要你帮忙。[剧情任务]",
+"I'll see you back in the Hub!": "基地见！",
+"INDUSTRIAL": "工业区",
+"INTACT": "完好",
+"INTERBIOME BRIDGE CONTROL": "跨生态区桥梁控制台",
+"ITEM": "物品",
+"Ice Axe": "冰镐",
+"Ignitor": "点火器",
+"Illumination": "照明",
+"Imperial": "英制",
+"Improves performance by reducing resolution at the edges": "通过降低边缘分辨率来提升性能",
+"Improvised": "简易自制",
+"Improvised Explosive": "简易爆炸物",
+"In Transit": "转运中",
+"In scenes with dynamic music, shows a graph of the intensity over time.": "在含动态音乐的场景中，显示强度随时间变化的曲线。",
+"InVent<color=#FF9D40>O</color>": "InVent<color=#FF9D40>O</color> 物品栏",
+"InVentO": "InVentO",
+"Increase capacities in UpgradR!": "可在 UpgradR 中提升容量上限！",
+"Indoor Range": "室内靶场",
+"Infected": "感染",
+"Infinite Ammo": "无限弹药",
+"Infinite Ammo Capsule": "无限弹药胶囊",
+"Infinite Ammo Powerup": "无限弹药强化道具",
+"Infinite Health:": "无限生命：",
+"Installed": "已安装",
+"Installing 99%": "正在安装 99%",
+"Instant Teleport\n\n45° Snap Turning\n\nCrouching & Jumping Disabled\n\nVignette Enabled": "瞬间传送\n\n45° 分段转向\n\n禁用下蹲与跳跃\n\n启用防晕暗角",
+"Intermediate Round": "中间威力弹",
+"Intro": "入门简介",
+"Intro Handycrafts": "汉迪手造入门",
+"Intro Maintenance": "维护入门",
+"Investigate": "展开调查",
+"Invulnerability Toggle": "无敌模式开关",
+"Iron Sight": "机械瞄具",
+"Item Cost": "物品花费",
+"Item Name": "物品名称",
+"Item Name Here": "物品名称",
+"Item definitions that are marked as hidden will show up in SpawnR": "标记为隐藏的物品定义也会出现在 SpawnR 中",
+"Items will be delivered to Hub storage": "物品将配送至基地仓库",
+"J1 BDC": "J1 BDC 分划板",
+"Jacketed Hollow Point": "被甲空尖弹",
+"Jacketed Mild Steel": "被甲低碳钢",
+"Jacketed Soft Point": "被甲软尖弹",
+"Job Name": "工单名称",
+"Job Provider name": "工单发布人",
+"Joystick Locomotion\n\n45° Snap Turning\n\nCrouching & Jumping Enabled\n\nVignette Disabled": "摇杆平滑移动\n\n45° 分段转向\n\n启用下蹲与跳跃\n\n禁用防晕暗角",
+"Juice Glass": "果汁杯",
+"Juicer Weenie": "强化小香肠机",
+"Jumping": "跳跃",
+"K 300m Rear Sight": "K型 300米照门",
+"K 600m Rear Sight": "K式 600m 照门",
+"K Front Sight": "K型准星",
+"K High-Riser": "K型高增高座",
+"K Rail Cover (11-Rib)": "K式导轨护片（11肋）",
+"K Rail Cover (2-Rib)": "K型导轨护片（2肋）",
+"K Rail Cover (4-Rib)": "K式导轨护片（4肋）",
+"K Rail Cover (5-Rib)": "K型导轨护片（5肋）",
+"K Rail Cover (6-Rib)": "K式导轨护片（6肋）",
+"K Rail Cover (9-Rib)": "K式导轨护片（9肋）",
+"K-Micro 300m Rear Sight": "K-Micro 300米照门",
+"K-Micro 600m Rear Sight": "K-Micro 600米照门",
+"K-Micro Front Sight": "K-Micro 准星",
+"K77 Bayonet": "K77 刺刀",
+"KM4 Flash Hider": "KM4 消焰器",
+"KM4 QD Suppressor": "KM4 快拆消音器接口",
+"KNT4 5.56mm Suppressor": "KNT4 5.56mm 消音器",
+"KNT4 Tan 5.56mm Suppressor": "KNT4 沙色 5.56mm 消音器",
+"KVFG Foregrip": "KVFG 垂直前握把",
+"Kabartana": "卡巴武士刀",
+"Kabartana Double Sided": "双头卡巴武士刀",
+"Keyhole Glasses": "锁孔鼻梁眼镜",
+"Kill": "击杀",
+"Kill Laser Field": "致命激光场",
+"Kill Sosigs In Facility": "在设施内击杀香肠人",
+"Kill Sosigs In Melee Without Raising Alert": "在不触发警报的情况下近战击杀香肠人",
+"Kit": "装备",
+"Kitchen Knife": "菜刀",
+"KnitNight Glasses": "KnitNight 眼镜",
+"Kukri": "廓尔喀弯刀",
+"L191 AP Tracer": "L191 穿甲曳光弹",
+"L4 Carry Handle Rail": "L4 提把导轨",
+"LACKING DIGITS": "缺失手指",
+"LAST CHANCE": "最后机会",
+"LAST_EDITED_BY": "最后编辑者",
+"LEVEL_HEADER": "关卡",
+"LISTEN": "听着",
+"LM8 Front Sight": "LM8 准星",
+"LM8 Rear Sight": "LM8 照门",
+"LOADOUT": "配装",
+"LOADOUT_HEADER": "配装",
+"LPVO Scope": "LPVO 光学瞄准镜",
+"LRN": "圆头铅弹",
+"LTC AP": "LTC 穿甲弹",
+"Label 1": "标签 1",
+"Label for Field": "字段标签",
+"Label label": "标签",
+"Lancaster Pistol": "兰开斯特手枪",
+"Language": "语言",
+"Large Bowl": "大碗",
+"Large Pistol Muzzle Thread": "大型手枪枪口螺纹",
+"Large Plate": "大餐盘",
+"Laser Aiming Device": "激光瞄准指示器",
+"Laser Designator": "激光指示器",
+"Lead": "铅",
+"Leaderboard": "排行榜",
+"Learn the Main Menu": "熟悉主菜单",
+"Leave the room": "离开房间",
+"Left": "左",
+"Left Hand Base Speed": "左手基础速度",
+"Lemon Rail Charm": "柠檬导轨挂饰",
+"Lesson Title": "课程标题",
+"Level": "关卡",
+"Level Info": "关卡信息",
+"Level Name": "关卡名称",
+"Level Seed": "关卡种子",
+"Level Up!": "等级提升！",
+"Levels (999)": "关卡 (999)",
+"Lever Action Pistol": "杠杆式手枪",
+"Lever Action Rifle": "杠杆式步枪",
+"Lever Action Shotgun": "杠杆式霰弹枪",
+"Librarian Glasses": "图书管理员眼镜",
+"Light Eyepro": "轻型护目镜",
+"Light Helmet": "轻型头盔",
+"Light Machine Gun": "轻机枪",
+"Load": "载入",
+"Load Scene": "加载场景",
+"Loading Magazines": "装填弹匣",
+"Loadout": "配装",
+"Loadout Cost:": "配装花费：",
+"Loadouts (999)": "配装 (999)",
+"Locate and Fix Machines": "定位并修复机器",
+"Locked": "已锁定",
+"Locomotion": "移动方式",
+"Longer": "更长",
+"Look at your hands": "看看你的双手",
+"LookAt": "注视",
+"Loot 3 guns in the Facility": "在设施内搜刮 3 把枪械",
+"Loot 3 items from the Facility": "从设施中搜刮 3 件物品",
+"Loot the facility and extract back to the Hub": "在设施中搜刮物资并撤离返回基地",
+"Low": "低",
+"Low Gravity": "低重力",
+"Low Gravity Powerup": "低重力强化道具",
+"Low gore hides surface damage on Sosigs. Off replaces mustard splashes with confetti.": "低血腥度会隐藏香肠人表面的损伤；关闭则把芥末酱飞溅替换为彩纸屑。",
+"M1 Tracer": "M1 曳光弹",
+"M111 Grenade": "M111 手榴弹",
+"M118LR": "M118LR 竞赛弹",
+"M150 Chevron 5.56": "M150 5.56 尖顶分划",
+"M16 Birdcage": "M16 鸟笼式消焰器接口",
+"M1868 LRN": "M1868 圆头铅弹",
+"M1911": "M1911",
+"M1911 .45 ACP": "M1911 .45 ACP",
+"M1911 8rd Magazine": "M1911 8发弹匣",
+"M1911 FMJ": "M1911 全被甲弹",
+"M1911A1": "M1911A1",
+"M1911A1 7rd Magazine": "M1911A1 7发弹匣",
+"M1911A1 Longflopper": "M1911A1 加长软管手枪",
+"M193": "M193",
+"M196 Tracer": "M196 曳光弹",
+"M24A1": "M24A1",
+"M24A2": "M24A2",
+"M24A2 Magazine": "M24A2 弹匣",
+"M3 Trench Knife": "M3 战壕刀",
+"M33 FMJ": "M33 全金属被甲弹",
+"M4A1 <color=#FFFFAA>[5.56x45mm M855]</color>": "M4A1 <color=#FFFFAA>[5.56x45mm M855]</color>",
+"M4A1 Carbine": "M4A1 卡宾枪",
+"M6 Rocket": "M6 火箭弹",
+"M61 AP": "M61 穿甲弹",
+"M62 Tracer": "M62 曳光弹",
+"M65 FMJ": "M65 全被甲弹",
+"M67": "M67 被甲弹",
+"M67 Grenade": "M67 手榴弹",
+"M7 Bayonet": "M7 刺刀",
+"M72 Rocket": "M72 火箭弹",
+"M80": "M80",
+"M84 Stun Grenade": "M84 震撼弹",
+"M855": "M855",
+"M855A1": "M855A1 穿甲弹",
+"M856 Tracer": "M856 曳光弹",
+"M856A1 Tracer": "M856A1 曳光弹",
+"M882": "M882",
+"M9 Bayonet": "M9 刺刀",
+"M9 Bayonet Black": "M9 刺刀（黑色）",
+"M993 AP": "M993 穿甲弹",
+"M995 AP": "M995 穿甲弹",
+"MANUAL OVERRIDE": "手动接管",
+"MEAT": "肉",
+"MEAT_PRIDE_TRANSMISSION": "肉之自豪传输",
+"METAL": "金属",
+"MISSED_TITLE": "已错过",
+"MLG Airhorn Foregrip": "MLG 气喇叭前握把",
+"MLOK Adapter": "MLOK 转接座",
+"MONEY": "资金",
+"MORAL_COMPASS": "道德罗盘",
+"MP Angled Foregrip": "MP 直角前握把",
+"MPOB Horseshoe": "MPOB 马蹄铁",
+"MPOC Course": "MPOC 训练场",
+"MPOC High Area": "MPOC 高处区域",
+"MPOC Range": "MPOC 靶场",
+"MPOC Scene": "MPOC 场景",
+"MPVO Scope": "MPVO 光学瞄准镜",
+"MT Rear Sight": "MT 照门",
+"MUSTARD": "芥末酱",
+"MY_SCORES": "我的成绩",
+"Machine Pistol": "冲锋手枪",
+"Machinist Leather Belt": "机修工皮腰带",
+"Magazine": "弹匣",
+"Magazine Insertion Assist": "弹匣插入辅助",
+"Magma-45 Suppressor": "Magma-45 消音器",
+"Magma-45K Suppressor": "Magma-45K 消音器",
+"Magnifier": "倍率镜",
+"Main Menu": "主菜单",
+"Maintenance": "维护",
+"Manifold": "歧管",
+"MapR": "MapR",
+"Martini Henry": "马提尼-亨利步枪",
+"Mass": "质量",
+"Master": "主音量",
+"Maximum": "最大",
+"Measurement": "测量工具",
+"Meat 150mm": "肉块靶 150mm",
+"Meat 300mm": "肉块靶 300mm",
+"Meat Chunk Large": "大肉块",
+"Meat Chunk Small": "小肉块",
+"Meat Container Large": "大型肉料容器",
+"Meat Container Medium": "中型肉料容器",
+"Meat Container Small": "小型肉料容器",
+"Meathack Weenie": "肉锯小香肠机",
+"Meatster Fixit": "万能修肉工",
+"Med": "中",
+"Medium": "中",
+"Medium Eyepro": "中型战术护目镜",
+"Medium Helmet": "中型头盔",
+"Medium Machine Gun": "中型机枪",
+"Medium Muzzle Thread": "中型枪口螺纹",
+"MegaDot FOMOGraphic Sight": "MegaDot FOMO 全息瞄具",
+"MegaDot Panner Reflex Sight": "MegaDot 全景反射式瞄具",
+"Melee": "近战",
+"Melee Weapons": "近战武器",
+"Meme": "整活搞怪",
+"Meta Quest Preorder Bonus": "Meta Quest 预购奖励",
+"Metal Container Large": "大型金属容器",
+"Metal Container Medium": "中型金属箱",
+"Metal Container Small": "小型金属容器",
+"Metal Cube": "金属方块",
+"Metal Remaining": "剩余金属",
+"Metric": "公制",
+"Micro Sight": "微型瞄具",
+"Mild Steel 10mm": "低碳钢 10mm",
+"Mild Steel 3mm": "低碳钢 3mm",
+"Mild Steel 5mm": "低碳钢 5mm",
+"Mild Steel Core": "低碳钢芯",
+"MiniPrism Cantilever Spacer": "MiniPrism 悬臂垫片",
+"MiniPrism Rail Mount": "MiniPrism 导轨底座",
+"MiniPrism Spacer": "MiniPrism 垫片",
+"Missed (-10 Points):": "脱靶（-10分）：",
+"Missed (-10pts)": "脱靶（-10分）",
+"Missile Launcher": "导弹发射器",
+"Misty": "薄雾",
+"Mk 2 Grenade": "Mk 2 手榴弹",
+"Mk2 LRN": "Mk2 圆头铅弹",
+"Mk262 Mod 1": "Mk262 Mod 1",
+"Mk46 Foregrip": "Mk46 前握把",
+"Mk46 Tan Foregrip": "Mk46 沙色前握把",
+"Mk46k Foregrip": "Mk46k 前握把",
+"Mk46k Tan Foregrip": "Mk46k 沙色前握把",
+"MkII LRN": "MkII 圆头铅弹",
+"Model 37": "Model 37",
+"Model 37 Extended 12ga": "Model 37 加长型 12号霰弹枪",
+"Model 37 Riot 12ga": "12号 37型防暴霰弹枪",
+"Model 37 Stakeout 12ga": "Model 37 警用短管型 12号霰弹枪",
+"Model 6 Derringer": "6型德林格袖珍手枪",
+"Model 95 Derringer": "Model 95 德林格袖珍手枪",
+"Moderate": "适中",
+"Modern 1911": "现代型 1911",
+"Mortar": "迫击炮",
+"Mortar Weenie": "迫击炮小香肠机",
+"Mosin 3.5x21mm PU Scope": "莫辛 3.5x21mm PU 光学瞄准镜",
+"Mosin 5rd Stripper Clip": "莫辛 5发桥夹",
+"Mosin 91/30 Optic Mount": "莫辛 91/30 瞄具导轨座",
+"Mosin Bayonet": "莫辛刺刀座",
+"Mosin M91/30 PU": "莫辛 M91/30 PU",
+"Mosin Stripper Clip": "莫辛桥夹",
+"Mount": "安装座",
+"Move": "移动",
+"Multi-Grabbing": "多重抓取",
+"Muscle Meat": "肌力肉",
+"Muscle Meat Capsule": "肌力肉胶囊",
+"Muscle Meat Powerup": "肌力肉强化",
+"Music": "音乐",
+"Music Intensity": "音乐强度",
+"Mustard Blob Large": "大型芥末酱团",
+"Mustard Blob Small": "小型芥末酱团",
+"Mustard Container Large": "大型芥末酱罐",
+"Mustard Container Medium": "中型芥末酱容器",
+"Mustard Container Small": "小型芥末酱容器",
+"Muzzle Adapter": "枪口转接座",
+"Muzzle Brake": "枪口制退器",
+"Muzzle Device": "枪口装置",
+"Muzzle Loading Guns": "前装枪械",
+"Muzzle Loading Rifle": "前装步枪",
+"NARRATIVE_COHESION": "叙事连贯性",
+"NEED": "需要",
+"NEED HANDS": "需要双手",
+"NEED YOU": "需要你",
+"NEW": "新",
+"NO HANDS FOUND": "未检测到双手",
+"NON_EUCLIDEAN": "非欧几里得",
+"NOT ALONE": "并不孤单",
+"NPC Damage Received": "香肠人受到的伤害",
+"NSun Laser": "NSun 激光指示器",
+"NSun Slim Laser": "NSun 超薄激光指示器",
+"NUM": "数字",
+"Nagant M1877": "纳甘 M1877",
+"Naked": "裸装",
+"Name of Item": "物品名称",
+"Nameplate": "桌牌",
+"Nanite Leak": "纳米机器人泄漏",
+"Napkin Holder": "餐巾架",
+"Narrow Muzzle Thread": "细牙枪口螺纹",
+"Narrow Thread Protector": "细牙枪口螺纹保护帽",
+"Nerve:": "胆量：",
+"Network": "网络骇入",
+"Network Powerup": "网络强化道具",
+"Neutral Sec:": "中立安保：",
+"New Workorder": "新工单",
+"New game": "新游戏",
+"New items available in SpawnR!": "SpawnR 中已有新物品可用！",
+"New!": "新！",
+"Next": "下一步",
+"Next Lesson": "下一课程",
+"Nightstick": "警棍",
+"No": "否",
+"No (Cancel)": "否（取消）",
+"No AI:": "禁用AI：",
+"No Connection": "无连接",
+"No Shoot (-10 Points):": "禁射靶（-10分）：",
+"No extra equipment.": "无任何额外装备。\n",
+"No new items present on inserted <b>CHIP</b>s": "已插入的 <b>CHIP</b> 芯片中没有新物品",
+"No resources will be given upon removal!": "移除后不会返还任何资源！",
+"No. 69 Mk1 Grenade": "No. 69 Mk1 手榴弹",
+"Noclip Gun": "穿墙枪",
+"None": "无",
+"Nope, no jobs.": "不了，没有活儿。",
+"Nope, nothing new. Find something else to do.": "没有，也没新的。去找点别的事做吧。",
+"Normal": "普通",
+"Not Enough Capacity!": "容量不足！",
+"Not Enough Meat": "肉料不足",
+"Not Enough Metal": "金属不足",
+"Not Enough Mustard": "芥末酱不足",
+"Nothing in recycle chute!": "回收槽是空的！",
+"Notification Title": "通知标题",
+"OK": "确定",
+"OPERATIONAL": "运行中",
+"OPTIMAL": "极佳",
+"OPTIONS_HEADER": "选项",
+"OVERFLOW": "溢出暂存",
+"OZ Green Laser": "OZ 绿激光指示器",
+"Objects (999)": "物品 (999)",
+"Occlusion Overlay": "遮挡叠加",
+"Off": "关",
+"Office Room": "办公室",
+"Office Worker": "办公员工",
+"Offices": "办公区",
+"Oil Filter .46 Cal. Suppressor": ".46口径机油滤芯消音器",
+"Old Gas Mask 1": "旧式防毒面具 1",
+"Old Gas Mask 2": "旧式防毒面具 2",
+"Old Gas Mask 3": "老式防毒面具 3型",
+"Old Meat": "老腊肉",
+"On": "开",
+"Open": "自由",
+"Open Breach": "打开枪膛",
+"Open The Control Box": "打开控制箱",
+"Open Tip Match": "开尖竞赛弹",
+"Open-Bolt Guns": "开膛待击枪械",
+"Operator Gas Mask": "特战防毒面具",
+"Operator Light Vest": "特战轻型背心",
+"Operator Officer Chest Rig": "特战军官胸挂",
+"Operator Rifler Chest Rig": "特战步枪手胸挂",
+"Option A": "选项 A",
+"Option B": "选项 B",
+"Option C": "选项 C",
+"Ordnance": "爆破军械",
+"Out Of Bounds (-10 Points):": "越界（-10分）：",
+"Outfit": "服装",
+"Overdraw": "过度绘制",
+"Override Stats:": "覆盖属性：",
+"P90": "P90",
+"P90 50rd Magazine": "P90 50发弹匣",
+"P90 Muzzle Adapter": "P90 枪口转接器",
+"P90 QD Muzzle": "P90 快拆枪口接口",
+"P90 Tactical": "P90 战术版",
+"P90 USG": "P90 USG",
+"PAGES_TAGGED_WITH_TAGNAME": "包含该标签的词条",
+"PAGE_BODY": "页面正文",
+"PAGE_OF_THE_DAY": "每日词条",
+"PANIC": "恐慌",
+"PAUSED": "已暂停",
+"PBS-1 AK Suppressor": "PBS-1 AK 消音器",
+"PC Keyboard": "电脑键盘",
+"PC Mid Tower": "中塔式电脑主机",
+"PC Mouse": "电脑鼠标",
+"PC Portable": "便携式电脑",
+"PC Rack": "服务器机架",
+"PC Terminal": "电脑终端",
+"PC Tiki": "Tiki 电脑主机",
+"PERMISSION_DENIED": "权限拒绝",
+"PINK_NOISE": "粉红噪声",
+"PISTOL": "手枪",
+"PK1 Derringer": "PK1 德林格袖珍手枪",
+"PLEASE": "求你了",
+"PLEASE SEE OFFICIAL EMPLOYEE HANDBOOK EDITION 289 (QUARTER 3 RELEASE) PAGE 6992, SECTION 4, SUBSECTION 16 FOR INSTRUCTIONS. IF YOU REQUIRE A COPY OF OFFICIAL EMPLOYEE HANDBOOK EDITION 289 (QUARTER 3 RELEASE) PLEASE SEE YOUR NEAREST FACILITY REPRESENTATIVE FOLLOWING THE CONCLUSION OF THIS ALERT": "请参阅《官方员工手册》第289版（第三季度发行版）第6992页第4节第16小节以获取操作指示。如您需要《官方员工手册》第289版（第三季度发行版）副本，请在本警报解除后联系距您最近的设施代表",
+"POINTS": "得分",
+"PPC .32 ACP": "PPC .32 ACP",
+"PPC .32 ACP 7rd magazine": "PPC .32 ACP 7发弹匣",
+"PRESS BUTTON TO": "按下按钮以",
+"PS": "PS 钢芯弹",
+"PSYCHE_EMULATION": "心灵模拟",
+"PT Worker": "体训员工",
+"PULL LEVER TO BEGIN": "拉动拉杆以开始",
+"Page 1": "第 1 页",
+"Page Name Here": "页面名称",
+"Page Title": "页面标题",
+"Paper Targets": "纸靶",
+"Paper Tray": "文件托盘",
+"Paper targets must be hit at least twice\n\n\nFollow up shots can improve your score!": "纸靶至少需要命中两发\n\n\n补枪命中更高分区域可提升成绩！",
+"Pause": "暂停",
+"Penalties": "罚分",
+"Pepper Shaker": "胡椒粉瓶",
+"Perception:": "感知：",
+"Percy the Preorder Tippy Toy": "预购特典珀西翻转玩具",
+"Perf Tests": "性能测试",
+"Personal Best:": "个人最佳：",
+"Physical Challenges": "体能挑战",
+"Pick up a gun": "拿起一把枪",
+"Pipe Wrench": "管钳",
+"Pistol": "手枪",
+"Pistol Circle-Dot": "手枪圆环光点",
+"Pistol Round": "手枪弹",
+"Place Relays in Control Box": "将继电器装入控制箱",
+"Place hand on Hand Terminal": "将手放在手部终端上",
+"Placeholder description": "占位说明",
+"Play Again": "再玩一次",
+"Play Mode": "游玩姿态",
+"Player Damage Received": "玩家受到的伤害",
+"Please insert <b>CHIP</b> with item definitions to upload.": "请插入存有物品数据的 <b>CHIP</b> 芯片以上传。",
+"Plug Relay into Control Box": "将继电器插入控制箱",
+"Pneumatic Round": "气动弹药",
+"Pneumatic Tube": "气动传输管",
+"Pocket Knife": "折刀",
+"Pocket Meat": "口袋肉",
+"Points Score:": "目标得分：",
+"Points:": "点数：",
+"Poke The Bear": "捅马蜂窝",
+"Polish Spinning Plate Rack - 4": "波兰风车旋转钢靶架（4靶片）",
+"Polish Spinning Plate Rack - 6": "波兰旋转盘靶架（6靶）",
+"Polish Spinning Plate Rack - 8": "波兰风车旋转靶架 - 8碟",
+"Pop Steel Plate 20cm": "自动复位圆盘钢靶 20cm",
+"Pop Steel Plate 30cm": "30cm 自动复位圆形钢靶",
+"Pop Steel Target Classic": "经典自动复位钢靶",
+"Pop Steel Target Mini Classic": "迷你经典自动复位钢靶",
+"Pop Steel Target Mini Pepper": "迷你佩珀自动复位钢靶",
+"Pop Steel Target Pepper": "佩珀倒地钢靶",
+"Power Strip": "插线板",
+"Power Ups": "强化道具",
+"PowerUp Duration": "强化道具持续时间",
+"Predefined": "预设",
+"Prerequisitesr": "前置条件",
+"Press and hold the highlighted button on the controller holding the gun’s main grip. The gun should fall open with gravity": "按住握持枪械主握把那只手柄上的高亮按键，枪膛便会在重力作用下自然折开",
+"Previous": "上一步",
+"Price:": "价格：",
+"Primitives": "基础几何体",
+"Proc Gen Dummy Light Probes": "程序化生成虚拟光照探针",
+"Props": "场景道具",
+"Proving Grounds": "试炼场",
+"Pump": "泵机",
+"Pump Action Guns": "泵动式枪械",
+"Pump Action Induction": "泵动式入门",
+"Pump Action Shotgun": "泵动式霰弹枪",
+"Purchase": "购买",
+"Purchase Anything In UpgradR": "在 UpgradR 中购买任意升级项",
+"Python": "蟒蛇",
+"Python .357 6\"": "蟒蛇 .357 转轮手枪 6\"",
+"QUESTIONING": "存疑",
+"Quad Damage": "四倍伤害",
+"Quad Damage Capsule": "四倍伤害胶囊",
+"Quad Damage Powerup": "四倍伤害强化道具",
+"Quadruple Tap": "四连击袖珍手枪",
+"Qualification 1": "资质考核 1",
+"Quit": "退出",
+"Quit Game?": "退出游戏？",
+"Quit to Menu": "退出至主菜单",
+"R10/22": "R10/22",
+"R10/22 10rd Magazine": "R10/22 10发弹匣",
+"R10/22 110rd Drum Magazine": "R10/22 110发弹鼓",
+"R10/22 25rd Magazine": "R10/22 25发弹匣",
+"R10/22 50rd Drum Magazine": "R10/22 50发弹鼓",
+"R10/22 Classic": "R10/22 经典型",
+"R10/22 Tactical": "R10/22 战术型",
+"R10/22 Top Mount": "R10/22 顶部导轨座",
+"R10/22 Top Rail": "R10/22 顶部导轨",
+"R2 .30 Cal. Suppressor": "R2 .30口径消音器",
+"RANDOM": "随机",
+"REJECTED": "拒绝",
+"RESULT": "结果",
+"RETURN TO HUB": "返回基地",
+"RF1 Hard Armor": "RF1 硬质护甲",
+"RF2 Hard Armor": "RF2 硬质防弹护甲",
+"RF3 Hard Armor": "RF3 硬质护甲",
+"RGO Grenade": "RGO 手榴弹",
+"RIFLE": "步枪",
+"RMR": "RMR",
+"RMR Adapter": "RMR 转接座",
+"RMR High Mount": "RMR 高脚镜座",
+"RMR Low Mount": "RMR 低位底座",
+"RMR Reflex Sight": "RMR 反射式瞄具",
+"RMR Skyscraper Mount": "RMR 超高增高座",
+"ROOM NAME": "房间名称",
+"ROOT_ACCESS": "根权限",
+"RPG-7 Rocket": "RPG-7 火箭弹",
+"RSR 1913 Rail Adapter Upper": "RSR 1913 上导轨转接座",
+"RSR Adapter Rail": "RSR 转接导轨",
+"RSR-303M AK Adapter Lower": "RSR-303M AK 下部转接座",
+"RUN_PLAYED": "已完成挑战",
+"Rack Backpack": "背架背包",
+"Radiation Leak": "辐射泄漏",
+"Rail Adapter": "导轨转接座",
+"Rail Axis Shift": "导轨轴向偏移座",
+"Rail Axis Tilt": "倾角调节导轨",
+"Rail Axis Tilt Double-Sided": "双侧倾角调节导轨",
+"Rail Axis Tilt Forward": "导轨前倾转接座",
+"Rail Cover": "导轨护片",
+"Rail Extender Long": "加长导轨延伸座",
+"Rail Extender Short": "短型导轨延长座",
+"Raise both hands rapidly above head to jump": "快速将双手举过头顶即可跳跃",
+"Random": "随机",
+"Randomized": "随机配装",
+"Range Password: 4 2 0 6 9": "靶场密码：4 2 0 6 9",
+"Reactive": "反应靶",
+"Reactive Target": "反应靶",
+"Ready Confirmed\n\n\n\n\nRelease Hands\nto Begin Challenge": "准备已确认\n\n\n\n\n松开双手\n即可开始挑战",
+"Realistic": "真实",
+"Rear Lens Cover": "后镜盖",
+"Receiver": "接收器",
+"Recoil Compensation": "后坐力补偿",
+"Recycle 3 items in Vendo": "在 VendO 售货机中回收 3 件物品",
+"Recycle Backpacks": "回收背包",
+"Recycle Guns": "回收枪械",
+"Recycle Junk": "回收分解杂物",
+"Recycle Sosig Ammo Cells": "回收香肠弹药单元",
+"Recycle Sosiguns": "回收香肠枪",
+"Recycle [0] Items": "回收 [0] 件物品",
+"Recycle [XXX] Items": "回收 [XXX] 件物品",
+"Reduce, Reuse...": "减量、复用……",
+"Reduced": "削减",
+"Reestablishing stable connection.\nDefragging shared database BNK_IND.": "正在重新建立稳定连接。\n正在整理共享数据库 BNK_IND。",
+"Reflex Sight": "反射式瞄具",
+"Reflex Sight Reticle": "反射式瞄具准星",
+"Reflex Sight Settings": "反射式瞄具设置",
+"Reflex:": "反应：\n\n",
+"Regulator": "稳压器",
+"Relay": "继电器",
+"Reload": "重新加载",
+"Reload scene\n(required after unlocking npc)": "重新加载场景\n（解锁 NPC 后需执行）",
+"Remote Explosive": "遥控爆炸物",
+"Render Debugging": "渲染调试",
+"Replace a missing part in a machine": "为机器补装缺失的零件",
+"Report To The Foremeat": "向领班肉报到",
+"Report To Your Supervisor": "向你的主管报到",
+"Report to Fore Meat": "向领班肉报到",
+"Report to Foremeat": "向领班肉报到",
+"Reset": "重置",
+"Resolution Scale": "分辨率缩放",
+"Resource Capacities": "资源容量",
+"Restart": "重新开始",
+"Restart Challenge": "重新开始挑战",
+"Restart Run": "重新开始本局",
+"Resume": "继续",
+"Reticle": "准星",
+"Retrieve Backpacks": "回收背包",
+"Retrieve Helmets": "回收头盔",
+"Retrieve Junk": "寻回杂物",
+"Retrieve Relays": "寻回继电器",
+"Retro Glasses": "复古眼镜",
+"Retry": "重试",
+"Retry\nObstacle Course": "重试\n障碍训练场",
+"Retry Obstacle Course": "重试障碍训练场",
+"Retubing...": "气动传输中...",
+"Return To Challenges Menu": "返回挑战菜单",
+"Return To Hub": "返回基地",
+"Return To Menu": "返回菜单",
+"Return To Origin": "返回原点",
+"Return To Title": "返回标题",
+"Return to Selection": "返回选择",
+"Revolver": "转轮手枪",
+"Revolver Shotgun": "转轮霰弹枪",
+"Revolvers": "转轮手枪",
+"Reward:": "奖励：",
+"Rifle": "步枪",
+"Rifle Bag Long": "长款步枪包",
+"Rifle Bag Short": "短款步枪包",
+"Right": "右",
+"Right Hand Base Speed": "右手基础速度",
+"Rip a CHIP out of a Vendo, Extract with it, bring the CHIP to Foremeat": "从 VendO 售货机里硬扯出一枚 CHIP 芯片，携带它撤离，并将其交给领班肉",
+"Riser": "增高座",
+"Riser / Extender": "增高座 / 延伸座",
+"Rocket Launcher": "火箭筒",
+"Rolling Block - Accuracy": "滚转闭锁式 - 精准射击",
+"Rolling Block 1867 Pistol": "1867型滚转闭锁式手枪",
+"Rolling Block Creedmoor": "克里德莫尔 滚转闭锁式步枪",
+"Rolling Block Induction": "滚转闭锁式入门",
+"Rolling Block Rifle 8x50mmR": "8x50mmR 滚转闭锁步枪",
+"Rookie Tactical Belt": "新兵战术腰带",
+"Round Containers": "供弹具",
+"Round Glasses": "圆框眼镜",
+"Round Types": "弹药类型",
+"Rounds": "弹药",
+"Rusted Horseshoe": "生锈马蹄铁",
+"Ruuso Backpack": "Ruuso 背包",
+"S2 Reflex Sight": "S2 反射式瞄具",
+"S2000 Gen3 9x19mm": "S2000 Gen3 9x19mm",
+"S9R Derringer": "S9R 德林格袖珍手枪",
+"SANDBOXES": "沙盒",
+"SANDBOX_NAME": "沙盒名称",
+"SANDBOX_VENDO": "沙盒 VendOS",
+"SB193 Subsonic FMJ": "SB193 亚音速被甲弹",
+"SCAR": "SCAR",
+"SCAR Rear Sight": "SCAR 照门",
+"SCAR-H": "SCAR-H",
+"SCAR-H 10rd Magazine": "SCAR-H 10发弹匣",
+"SCAR-H 10rd Magazine Tan": "SCAR-H 10发弹匣（沙色）",
+"SCAR-H 20rd Magazine": "SCAR-H 20发弹匣",
+"SCAR-H 20rd Magazine Tan": "SCAR-H 20发弹匣（沙色）",
+"SCAR-H CQC": "SCAR-H CQC",
+"SCAR-L": "SCAR-L",
+"SCAR-L CQC": "SCAR-L CQC",
+"SCORE": "得分",
+"SECOND_HEADER": "副标题",
+"SECURITY ALERT": "安保警报",
+"SEE": "看见",
+"SELECT_CAMPAIGN": "选择战役",
+"SF 4 Prong Flash Hider": "SF 四叉消焰器",
+"SF Muzzle Brake": "SF 枪口制退器",
+"SF QD Suppressor": "SF 快拆消音器",
+"SFRC 5.56mm Suppressor": "SFRC 5.56mm 消音器",
+"SFRC Tan 5.56mm Suppressor": "SFRC 沙色 5.56mm 消音器",
+"SHOTGUN": "霰弹枪",
+"SIMULATION_TOLERANCE": "模拟容差",
+"SLV .38/357 Speedloader": "SLV .38/357 快速装弹器",
+"SMore Railroad Reflex Sight": "SMore 铁道反射式瞄具",
+"SOCIAL_CALIBRATION": "社交校准",
+"SOL .22 Rimfire Suppressor": "SOL .22 边缘发火消音器",
+"SRO Reflex Sight": "SRO 反射式瞄具",
+"SS190 AP": "SS190 穿甲弹",
+"SS192 FMJ": "SS192 全被甲弹",
+"STABLE": "稳定",
+"STANAG BBnB PentaMag 50rd": "STANAG BBnB 五联弹匣 50发",
+"STANAG M16": "STANAG M16",
+"STANAG Polymag 10rd": "STANAG 聚合物弹匣 10发",
+"STANAG Polymag Window 30rd": "STANAG 30发可视窗聚合物弹匣",
+"STANAG Polymag Window 30rd Coupled": "STANAG 30发可视窗聚合物并联弹匣",
+"STATUS": "状态",
+"STEN SMG": "STEN 冲锋枪",
+"STRAINED": "紧绷",
+"STUCK": "困住了",
+"SUFFERING": "煎熬",
+"SVD Optic": "SVD 瞄具座",
+"SVD Universal Optic": "SVD 通用瞄具座",
+"SYNTH COIL Port": "合成线圈接口",
+"SYSTEM_SERVICE_EXCEPTION. STOP Code: 0x0000003B.": "SYSTEM_SERVICE_EXCEPTION。终止代码：0x0000003B。",
+"Salt Shaker": "盐瓶",
+"Sandbox": "沙盒",
+"Sandbox Cleanup": "沙盒清理",
+"Sandbox Description Here Maybe Two line": "此处显示沙盒场景简介文本",
+"Sandbox Scene": "沙盒场景",
+"Sandbox Scene Name": "沙盒场景名称",
+"Sandbox Survey": "沙盒勘察",
+"Sandbox Tools": "沙盒工具",
+"Sandboxes": "沙盒",
+"Save": "保存",
+"Save Item": "保存物品",
+"Save Loadout": "保存配装",
+"Save New Item": "保存新物品",
+"Save Scene": "保存场景",
+"Save and Quit to Menu": "保存并退出至主菜单",
+"Saved Item": "已存物品",
+"Saved Loadout": "已存配装",
+"Saved Scene": "已存场景",
+"ScanR": "ScanR",
+"Scavenger": "拾荒者",
+"Scene Selector": "场景选择",
+"Scholar Glasses": "学者眼镜",
+"Scientist Worker": "科研员工",
+"Scope": "光学瞄准镜",
+"Scope Reticle": "光学瞄准镜分划板",
+"Scope Settings": "瞄准镜设置",
+"Score:": "得分：",
+"Scorpion Front Sight": "蝎式 准星",
+"Scorpion Rear Sight": "蝎式 照门",
+"Scorpion-LPA Front Sight": "蝎式-LPA 准星",
+"Scorpion-LPA Rear Sight": "蝎式 LPA 照门",
+"Scout Chest Rig": "侦察胸挂",
+"Screwdriver": "螺丝刀",
+"Sealed Container Small": "小型密封容器",
+"Sealed Container Small Narrow": "小型窄身密封容器",
+"Sealed Container Small Wide": "小型宽口密封箱",
+"Seated": "坐姿",
+"Seated Mode": "坐姿模式",
+"SecCard L0": "0级安保卡",
+"SecCard L1": "1级安保卡",
+"SecCard L2": "2级安保卡",
+"SecCard L3": "3级安保卡",
+"SecCard L4": "4级安保卡",
+"SecCard L5": "5级安保卡",
+"SecCard L6": "6级安保卡",
+"SecCard L7": "7级安保卡",
+"SecCard WRH": "仓库安保卡",
+"Security Keycard": "安保门禁卡",
+"Security Node": "安保节点",
+"Security Outfit": "安保制服",
+"Security Room": "安保室",
+"Security Weenie": "安保小香肠机",
+"See you back in the Hub!": "回基地见！",
+"Select Containers to Empty": "选择要清空的容器",
+"Select Fire Rifle": "选射步枪",
+"Select Fire Shotgun": "选射霰弹枪",
+"Select a Lesson": "选择课程",
+"Select a lesson from the categories on the left.": "请从左侧分类中选择一门课程。",
+"Self Care": "自我护理",
+"Sell": "出售",
+"Semi Automatic Pistol": "半自动手枪",
+"Semi Automatic Rifle": "半自动步枪",
+"Semi Automatic Shotgun": "半自动霰弹枪",
+"Sensor": "传感器",
+"Sentry": "哨卫",
+"Shadow Meat": "暗影肉",
+"Sharps Pepperbox .22 Short": "夏普斯 .22 Short 胡椒盒手枪",
+"Shield Capsule": "护盾胶囊",
+"Shield Weenie": "护盾小香肠机",
+"Shift Foregrip": "Shift 前握把",
+"Shock And Offal": "震慑与下水",
+"Shoot 3 sosigs, bring 3 sosig ammo objects back to Canned Meat": "射击 3 名香肠人，并将 3 个香肠弹药带回给罐头肉",
+"Shoot Your Way Out": "开枪脱困",
+"Shoot the Password Sequence: 4 2 0 6 9": "按顺序射击密码数字：4 2 0 6 9",
+"Shoot the door": "射击房门",
+"Shooter Ready?": "射手准备好了吗？",
+"Shooter Ready?\n\n\n\n\nPlace Empty Hands on Panels to Ready": "射手准备好了吗？\n\n\n\n\n请将空双手放在感应板上以准备就绪",
+"Shooting": "射击",
+"Shooting range and obstacle course": "射击靶场与障碍训练场",
+"Shooty Password": "开枪输密码",
+"Short Sledgehammer": "短柄大锤",
+"Shorter": "更短",
+"Shotgun": "霰弹枪",
+"Shotgun Shell": "霰弹",
+"Shots Fired: X": "射击发数：X",
+"Shots Missed: X": "脱靶发数：X",
+"Shoulder Stock": "枪托",
+"Show Hidden Items in SpawnR": "在 SpawnR 中显示隐藏物品",
+"Show Music Intensity": "显示音乐强度",
+"Show em Who's Boss": "让他们看看谁才是老大",
+"Shrieker Weenie": "尖啸小香肠机",
+"Shuriken": "手里剑",
+"Sight": "瞄具",
+"Simple Gun": "简易枪",
+"Simplegün": "Simplegün 简易枪",
+"Simul-Grabbing": "同时抓取",
+"Sitrep": "情况汇报",
+"Skip": "跳过",
+"Slide-Fire Pistols": "套筒式手枪",
+"Slot 1": "存档槽 1",
+"Slot 2": "存档槽 2",
+"Slot 3": "存档槽 3",
+"Slot 4": "存档槽 4",
+"Slot 5": "存档槽 5",
+"Slot 6": "存档槽 6",
+"Slow": "慢速",
+"Slow Motion Powerup": "慢动作强化道具",
+"Slow is smooth, smooth is fast": "慢即是顺，顺即是快",
+"Slowmo": "慢动作",
+"Slowmo Capsule": "慢动作胶囊",
+"Small Bowl": "小碗",
+"Small Plate": "小盘子",
+"Smooth": "平滑移动",
+"Smooth Locomotion": "平滑移动",
+"Smooth Turn Speed": "平滑转向速度",
+"Snap": "瞬间",
+"SnapTurn": "瞬间转向",
+"Sneak": "潜行",
+"Sniper Filtering": "狙击滤波",
+"Sniper Range": "狙击靶场",
+"SoSec Body Blank": "香肠安保素体",
+"SoSec Chest Rig": "香肠安保胸挂",
+"SoSec Enforcer": "香肠安保执法者",
+"SoSec Guard": "香肠安保警卫",
+"SoSec Guard T0": "香肠安保警卫 T0",
+"SoSec Guard T1": "香肠安保警卫 T1",
+"SoSec Guard T2": "香肠安保警卫 T2",
+"SoSec Sergeant": "香肠安保军士",
+"Solid": "实心",
+"Something weird is going on in the facility. Enter it via the Hub.": "设施里似乎出了什么怪事。从基地进入设施。",
+"Sosig": "香肠人",
+"Sosig AA12": "香肠枪 AA12",
+"Sosig AA12 Suppressed": "香肠枪 AA12（消音）",
+"Sosig Deagle": "香肠枪 沙鹰",
+"Sosig Deagle Suppressed": "香肠枪 沙鹰（消音）",
+"Sosig Despawn Gun": "香肠人清除枪",
+"Sosig Grenade": "香肠榴弹",
+"Sosig Gun": "香肠枪",
+"Sosig M1014": "香肠枪 M1014",
+"Sosig M1014 Suppressed": "香肠枪 M1014（消音）",
+"Sosig M870": "香肠枪 M870",
+"Sosig M870 Suppressed": "香肠枪 M870（消音）",
+"Sosig M9": "香肠枪 M9",
+"Sosig M9 Suppressed": "香肠枪 M9（消音）",
+"Sosig MP7": "香肠枪 MP7",
+"Sosig MP7 Suppressed": "香肠枪 MP7（消音）",
+"Sosig Machete": "香肠人砍刀",
+"Sosig Melee Weapon": "香肠人近战武器",
+"Sosig Mk17": "香肠枪 Mk17",
+"Sosig Mk17 Suppressed": "香肠枪 Mk17（消音）",
+"Sosig Mk18": "香肠枪 Mk18",
+"Sosig Mk18 Suppressed": "香肠枪 Mk18（消音）",
+"Sosig Name Sosig Name": " 香肠人名称 香肠人名称",
+"Sosig Nanite Club 1": "香肠人纳米短棍 1型",
+"Sosig Nanite Club 2": "香肠人纳米短棍 2型",
+"Sosig Nanite Club 3": "香肠人纳米短棍 3型",
+"Sosig Nanite Knife": "香肠人纳米短刀",
+"Sosig Nanite Launcher": "香肠人纳米发射器",
+"Sosig Nanite Sledge": "香肠人纳米大锤",
+"Sosig Nightstick": "香肠人警棍",
+"Sosig R40DS": "香肠枪 R40DS",
+"Sosig R40DS Suppressed (Somehow)": "香肠枪 R40DS（不知怎么消了音）",
+"Sosig R700": "香肠枪 R700",
+"Sosig R700 Suppressed": "香肠枪 R700（消音）",
+"Sosig Rapier": "香肠人刺剑",
+"Sosig SMG45": "香肠枪 SMG45",
+"Sosig SMG45 Suppressed": "香肠枪 SMG45（消音）",
+"Sosig SMG9k": "香肠枪 SMG9k",
+"Sosig SMG9k Suppressed": "香肠枪 SMG9k（消音）",
+"Sosig Spawn Gun": "香肠人生成枪",
+"Sound Effects": "音效",
+"Sound Making": "发声",
+"Sound Suppression": "声音抑制",
+"Sound Suppressor": "消音器",
+"Spawn Item": "生成物品",
+"Spawn Round": "生成弹药",
+"Spawn a gun": "生成一把枪",
+"Spawn x99": "生成 x99",
+"SpecValue SpecValue SpecValue": "参数值 参数值 参数值",
+"Specialist Tactical Belt": "专家战术腰带",
+"Speedloader": "快速装弹器",
+"Spinning Target": "旋转靶",
+"Spoon": "勺子",
+"Sprint Toggle": "冲刺切换",
+"Squats": "深蹲",
+"Stabilizer": "稳定器",
+"Stand on the Grinder and pull lever": "站上撤离粉碎台并拉下拉杆",
+"Standing": "站姿",
+"Standing Bullseye Large": "大型立式环靶",
+"Standing Bullseye Small": "小型立式环靶",
+"Stapler": "订书机",
+"Start": "开始",
+"Start\nNext Lesson": "开始\n下一课程",
+"Start\nSmooth Locomotion Certification": "开始\n平滑移动资格认证",
+"Start Challenge": "开始挑战",
+"Start Lesson": "开始课程",
+"Start Screen": "开始画面",
+"Starter Meat": "新手肉",
+"State": "状态",
+"Static Target": "固定靶",
+"Stats": "属性",
+"Stats Text": "统计数据",
+"Steel Throwing Knife": "钢制飞刀",
+"Steel targets only need to be hit once\n\n\nBut they must fall over to be scored!": "钢靶只需命中一发\n\n\n但必须将其击倒才算得分！",
+"Step 1": "步骤 1",
+"Step 2": "步骤 2",
+"Step will conclude in one second": "该步骤将在一秒后结束",
+"Steps": "步骤",
+"Sterling 10rd Magazine": "斯特林 10发弹匣",
+"Sterling 34rd Coupled Magazines": "Sterling 34发并联弹匣",
+"Sterling 34rd Magazine": "Sterling 34发弹匣",
+"Sterling Bayonet": "斯特林刺刀座",
+"Sterling Mk4 L2A3": "斯特林 Mk4 L2A3",
+"Sterling Mk5": "斯特林 Mk5",
+"Sterling Mk7": "Sterling Mk7",
+"Sterling SMG": "Sterling 冲锋枪",
+"Stick Orientation": "摇杆方向",
+"Stilts": "高跷",
+"Stock": "枪托",
+"Stock Kitchen": "补充厨房物资",
+"Store": "存放",
+"Strong": "强",
+"Structured Gameplay Mode": "结构化玩法模式",
+"Structured Learning Mode": "结构化教学模式",
+"Submachine Gun": "冲锋枪",
+"Summary": "成绩总览",
+"Supply Room": "补给室",
+"Support": "支援武器",
+"Suppressed": "消音",
+"Swap Backpack and Shoulder Slot": "交换背包与肩部槽位",
+"Swap Locomotion Hands": "交换移动手",
+"Synthcoil": "合成线圈",
+"T": "T形准星",
+"T Cross Dot": "T形十字光点",
+"T45 Tracer": "T45 曳光弹",
+"T46 Tracer": "T46 曳光弹",
+"T51 QD Suppressor": "T51 快拆消音器接口",
+"TAGGED_BY": "词条标签",
+"THEMATIC_DRIFT": "主题漂移",
+"THE_FACILITY": "设施",
+"THIS IS THE USERNAME": "用户名",
+"TIME": "用时",
+"TIME_UNTIL_NEXT_DAY": "距下次刷新剩余时间",
+"TITLE": "标题",
+"TITLE FOR NOTIFICATION HERE": "通知标题",
+"TOO MUCH MEAT": "肉太多了",
+"TOUCH": "触碰",
+"TOUCH ME": "触碰我",
+"TRANSIT OFFLINE - GENERATION ERROR - TUNNELS NOT FOUND -": "传输离线 —— 生成错误 —— 未找到隧道 ——",
+"TRANSIT OFFLINE - GENERATION ERROR - TUNNELS NOT FOUND - ": "传输离线 —— 生成错误 —— 未找到隧道 —— ",
+"TRUE_NORTH": "正北",
+"Tablet": "平板电脑",
+"Tactical": "战术配件",
+"Tactical Hammer-Axe": "战术锤斧",
+"Tactical Karambit": "战术爪刀",
+"Tactical Sickle": "战术镰刀",
+"Tactical Tomahawk": "战术战斧",
+"Tag Name Here (2/16)": "标签名称 (2/16)",
+"Take 50 Or More Damage": "承受 50 点及以上伤害",
+"Take it, just take it! <font=\"VendOS/FontAwesome/FA6SDF\"></font>": "拿着吧，尽管拿去！ <font=\"VendOS/FontAwesome/FA6SDF\"></font>",
+"Talk to Fore Meat": "与领班肉交谈",
+"Talk to your Supervisor": "与你的主管交谈",
+"Tall Angled Rail": "高型斜置导轨",
+"Tall Angled Rail Double": "高脚双侧斜置导轨",
+"Target": "靶标",
+"Target Stand Plate Rack": "钢板靶支架",
+"Tasks:": "任务：",
+"Team:": "阵营：",
+"Tech Frag Grenade": "科技破片手榴弹",
+"Teleport": "瞬移移动",
+"Teleport Mode": "传送模式",
+"Term Description hereTerm Description hereTerm Description hereTerm Description hereTerm Description here": "此处显示词条说明此处显示词条说明此处显示词条说明此处显示词条说明此处显示词条说明",
+"Tesla Weenie": "电击小香肠机",
+"Tesr Backpack": "Tesr 背包",
+"Test Material\nImparted kinetic energy:\n1,000,000.0 Joules\n0 impacts, 0 exits": "测试材质\n传递动能：\n1,000,000.0 焦耳\n0 次命中，0 次贯穿",
+"Test Material 1/4\"\nImparted kinetic energy:\n1,000,000.0 Joules\n0 impacts, 0 exits": "测试材质 1/4\"\n传递动能：\n1,000,000.0 焦耳\n0 次命中，0 次贯穿",
+"Test Material 1/8\"\nImparted kinetic energy:\n1,000,000.0 Joules\n0 impacts, 0 exits": "测试材质 1/8\"\n传递动能：\n1,000,000.0 焦耳\n0 次命中，0 次贯穿",
+"Test Material 10mm\nImparted kinetic energy:\n1,000,000.0 Joules\n0 impacts, 0 exits": "测试材质 10mm\n传递动能：\n1,000,000.0 焦耳\n0 次命中，0 次贯穿",
+"Test Material 150mm\nImparted kinetic energy:\n1,000,000.0 Joules\n0 impacts, 0 exits": "测试材质 150mm\n传递动能：\n1,000,000.0 焦耳\n0 次命中，0 次贯穿",
+"Test your skills and compete on the leaderboards": "测试你的技术并在排行榜上一较高下",
+"Texas Star Spinner - 3": "德州之星旋转靶（3靶片）",
+"Texas Star Spinner - 4": "德州之星旋转靶 - 4碟",
+"Texas Star Spinner - 5": "德州之星旋转靶（5靶片）",
+"Texas Star Spinner - 6": "德州之星旋转靶（6靶）",
+"Text": "文本",
+"Texture Array": "图案列表",
+"The FACILITY has encountered a problem and needs to restart.Please do not leave the area. Please do not interfere with the facility-instantiated alert equipment interfaces. Please do not interfere with certified suppression officials. SYSTEM_SERVICE_EXCEPTION. STOP Code: 0x0000003B.  Please do not panic.     Please do not panic.\nPlease do not panic.": "设施遇到问题，需要重新启动。请勿离开当前区域。请勿干预设施实例化警报设备接口。请勿妨碍持证镇压专员执行公务。SYSTEM_SERVICE_EXCEPTION。终止代码：0x0000003B。  请勿恐慌。     请勿恐慌。\n请勿恐慌。",
+"The Freedom Encyclopedia": "自由的百科全书",
+"The control box doesn't seem to be working. Fix it by replacing or adding relays.": "控制箱似乎失灵了。更换或加装继电器将其修好。",
+"The following resources will be lost:": "以下资源将会丢失：",
+"The main Facility campaign.": "设施主线战役。",
+"The run timer stops on your last shot\n\n\nOnce all targets are clear, you can relax!": "计时器会在你开出最后一枪时停表\n\n\n清空所有目标后即可放松！",
+"Thermos": "保温瓶",
+"Thicker Skin": "皮糙肉厚",
+"This is the body text here and it can be pretty tall but not like, super duper tall.This is the body text here and it can be pretty tall but not like, super duper tall.This is the body text here and it can be pretty tall but not like, super duper tall.This is the body text here and it can be pretty tall but not like, super duper tall.This is the body text here and it can be pretty tall but not like, super duper tall.": "此处为正文内容占位文本，高度可以适中，但不会特别高。此处为正文内容占位文本，高度可以适中，但不会特别高。",
+"This is the objective text": "此处显示目标说明文本",
+"This is the text for the step here!": "此处显示当前步骤的说明文本！",
+"This will prepare you. [Story Quest]": "这能让你做好准备。[剧情任务]",
+"Threat Assessment 1": "威胁评估 1",
+"Threat Assessment 2": "威胁评估 2",
+"Throwback Singleshot 12ga": "12号复古单发霰弹枪",
+"Throwback Singleshot 20ga": "20号复古单发霰弹枪",
+"Throwing": "投掷",
+"Thrown": "投掷武器",
+"Time Score:": "时间得分：",
+"Time Storm": "时间风暴",
+"Time Storm Anti-Nausea": "时间风暴防眩晕",
+"Time to get cooking, Meat! Fore Meat wants to talk to you in the lobby and prepare you for the tasks ahead!": "该开火干活了，新肉！领班肉让你去大厅找他谈话，为接下来的任务做好准备！",
+"Time:": "时间：",
+"Timed Challenges": "限时挑战",
+"Tiny Glasses": "迷你眼镜",
+"Tiny Round": "微型弹药",
+"Tip: You can customize your locomotion style in the settings.": "提示：你可以在设置中自定义移动方式。",
+"Tippy Terminal": "翻转终端",
+"Tippy Toy": "翻转玩具",
+"Title Here": "标题",
+"Title Name": "标题名称",
+"To unlock, please finish the following lessons:": "解锁前请先完成以下课程：",
+"Tool Steel Core": "工具钢芯",
+"Tools": "工具",
+"Tools and Toys": "工具与玩具",
+"Toothbrush": "牙刷",
+"Torso": "躯干",
+"Total:": "总计：",
+"Touch Screen to Boot System": "轻触屏幕启动系统",
+"Track Meat": "田径肉",
+"Train Gun": "火车枪",
+"Trapdoor": "活门式",
+"Trapdoor 1884": "1884型活门步枪",
+"Trapdoor Induction": "活门式入门",
+"Trigger Alert": "触发警报",
+"Try Again": "再试一次",
+"Tuned Default": "调校默认",
+"Tungsten Carbide": "碳化钨",
+"Tungsten Carbide Core": "碳化钨弹芯",
+"Turn Increment": "转向角度步进",
+"Turn Mode": "转向模式",
+"Turret": "安保炮塔",
+"Two-handing Objects": "双手持握物体",
+"UNFINISHED_DESC": "未完成说明",
+"UNFINISHED_DESCRIPTION": "未完成的挑战说明",
+"UNFINISHED_TITLE": "未完成",
+"US Subsonic": "US 亚音速弹",
+"USAS-12": "USAS-12",
+"USAS-12 10rd Magazine": "USAS-12 10发弹匣",
+"USAS-12 20rd Drum": "USAS-12 20发弹鼓",
+"USMC Bayonet": "USMC 刺刀",
+"Unable To Upgrade": "无法升级",
+"Unequip": "卸下",
+"Unhit (-10 Points):": "未命中（-10分）：",
+"Unit Scope": "通用瞄准镜",
+"Units": "单位",
+"Unlock canned meat": "解锁罐头肉",
+"Unlock fashion meat": "解锁时尚肉",
+"Unlock pocket meat": "解锁口袋肉",
+"Unlock starter meat": "解锁新手肉",
+"Unlocked Lessons:": "已解锁课程：",
+"Unstuck": "脱困",
+"Upgrade": "升级",
+"Upgrade Available": "可升级",
+"Upgrade Description": "升级说明",
+"Upgrade Title": "升级标题",
+"Upgrade description. Maybe a long one, that possibly could wrap to another line.": "此处显示升级项的详细说明，内容较长时会自动换行。",
+"Upgrading <b>Item</b> will cost": "升级 <b>物品</b> 将消耗",
+"Upload Item Blueprints To <b>SpawnR</b>": "上传物品蓝图至 <b>SpawnR</b>",
+"Upload Unavailable": "无法上传",
+"Upper Reach": "上层区域",
+"Use Tech Powerups": "使用科技强化道具",
+"Use a security key to unlock a door": "使用安保钥匙解锁一扇门",
+"Using Shared Floor-Level Capacities": "正在使用本楼层共享容量",
+"Utility Chest Rig": "通用战术胸挂",
+"Utility Knife": "美工刀",
+"Utility Quick-Riser": "通用快拆增高座",
+"V2 MOA": "V2 MOA 分划",
+"VALIDATION_DRIVE": "校验驱动器",
+"VIEW_PAGE": "查看页面",
+"VUH1": "VUH1",
+"Vaulters Short Riser": "Vaulters 短型增高座",
+"VendO": "VendO 售货机",
+"Vertex 1-6x24mm LPVO": "Vertex 1-6x24mm LPVO 瞄准镜",
+"Vertex 6-36x56mm HPVO": "Vertex 6-36x56mm HPVO 光学瞄准镜",
+"Veteran Tactical Belt": "老兵战术腰带",
+"Vignette": "暗角",
+"Visit": "访问",
+"Visit 1 Sandbox Scene": "访问 1 个沙盒场景",
+"Visuals": "视觉",
+"Vittra 12 Gauge Suppressor (10\")": "Vittra 12号霰弹枪消音器 (10\")",
+"Volcano": "火山分划",
+"Volt Grenade": "电击手榴弹",
+"WARMING": "升温",
+"WARNING": "警告",
+"WARNING WARMING": "警告 升温",
+"WET_SCREAMS": "湿润尖叫",
+"WHERE": "在哪里",
+"WHO": "是谁",
+"WORLD_LOGIC_INTEGRITY": "世界逻辑完整性",
+"WRITE_ERROR": "写入错误",
+"WRONG": "不对劲",
+"Warehouse Boss": "仓库头目",
+"Warehouses": "仓储区",
+"Warning: Saved scene does not contain any saved items!": "警告：已存场景中不包含任何已保存物品！",
+"Waste Bin": "废纸篓",
+"Wearables": "穿戴装备",
+"Weather": "天气",
+"Weather Name": "天气名称",
+"Webcam": "网络摄像头",
+"Welcome,": "欢迎，",
+"Welder Work Belt": "焊工工具腰带",
+"What's up with the Facility?": "设施那边怎么了？",
+"White Noise Machine": "白噪音机",
+"WienRpedia": "香肠百科",
+"Windage (+ Right)": "风偏（+ 右）",
+"Withdraw": "取款",
+"Withdraw Everything\n<size=5>In 200 Unit Increments</size>": "全部提取\n<size=5>以 200 为单位整取</size>",
+"Withdraw Resources": "提取资源",
+"Withdraw:": "取款：\n",
+"Wood 24mm": "木板 24mm",
+"Wood 48mm": "木板 48mm",
+"Work": "工单",
+"Work Backpack": "工作背包",
+"Work Order Reward": "工单奖励",
+"Work order Name": "工单名称",
+"Wrist Menu Hand": "腕部菜单手",
+"XFast": "极快",
+"XP": "经验值",
+"XP\nMEAT\nMETAL\nMONEY\nMUSTARD": "经验值\n肉料\n金属\n资金\n芥末酱",
+"YOU": "你",
+"YOU DIED": "你已阵亡",
+"YOUR_SCORE": "你的得分",
+"Yes": "是",
+"You Died": "你已阵亡",
+"You can change these options later": "你可以稍后在设置中更改这些选项",
+"You can resume this run later": "你可以稍后继续本局游戏",
+"You or another sentient or semi-sentient being has been found to be culpable or adjacently culpable of an infraction resulting in the activation of one or more facility-instantiated alert equipment interfaces. Please do not leave the area. Please do not interfere with the facility-instantiated alert equipment interfaces. Please do not interfere with certified suppression officials. Please do not panic. Please do not panic.\nPlease do not panic.": "您或另一名具知觉或半知觉实体已被认定对某项违规行为负有直接或连带责任，进而触发了一个或多个设施实例化警报设备接口。请勿离开当前区域。请勿干预设施实例化警报设备接口。请勿妨碍持证镇压专员执行公务。请勿恐慌。请勿恐慌。\n请勿恐慌。",
+"You're not ready. Find something else to do.": "你还没准备好。去找点别的事做吧。",
+"Your Money:": "你的资金：",
+"Your Resources": "你的资源",
+"[1] TERMNAME": "[1] 词条名称",
+"[Debug]\nClear Progress": "[调试]\n清除进度",
+"[RECYCL<b>R</b> HOPPER CONTAINS 10 ITEMS]<size=10>\nThis is the second line": "[RECYCL<b>R</b> 料斗内有 10 件物品]<size=10>\n此处为第二行文本",
+"\\uf05a": "\\uf05a",
+"aAAAhahaAahaAagAaAAgh": "啊啊啊哈哈啊哈嘎啊啊呃",
+"aAAahaArgaagAagh": "啊啊啊哈呃嘎啊嘎呃",
+"aAAahhaaArhaAaaghaAAahhh": "啊啊啊哈哈呃哈啊啊嘎啊啊啊",
+"aAaahahAAhAAArAaghh": "啊哈啊哈啊啊呃啊啊嘎",
+"aArAaAahaagAaagh": "啊呃啊啊啊嘎啊啊呃",
+"aaahAAAraaAgaAah": "啊啊呃啊啊嘎啊啊",
+"ammunition": "弹药",
+"ballistics": "弹道",
+"certifications": "资格认证",
+"disabled": "已禁用",
+"entities": "实体",
+"equipment": "装备",
+"firearmactions": "枪机动作",
+"firearms": "枪械",
+"gamemodes": "游戏模式",
+"lvl 5": "Lv. 5",
+"mechanics": "机制",
+"some other gun": "另一把枪",
+"vendo": "VendOS",
+"weaponry": "武器",
+"wristmenu": "腕部菜单",
+"your money: 1000": "你的资金：1000",
+"Škorpion": "蝎式",
+"Škorpion 10rd .32ACP Magazine": "蝎式 10发 .32ACP 弹匣",
+"Škorpion 10rd 9x19mm Magazine": "蝎式 10发 9x19mm 弹匣",
+"Škorpion 20rd .32ACP Magazine": "蝎式 .32ACP 20发弹匣",
+"Škorpion 20rd 9x19mm Magazine": "蝎式 20发 9x19mm 弹匣",
+"Škorpion 30rd 9x19mm Magazine": "蝎式 30发 9x19mm 弹匣",
+"Škorpion Front Rail": "蝎式 前导轨",
+"Škorpion Rail Adapter": "蝎式 导轨转接座",
+"Škorpion vz. 61": "蝎式 vz. 61",
+"Škorpion vz. 68": "蝎式 vz. 68",
+"• Enter the Facility": "• 进入设施"
+},
+"version": 2
+}

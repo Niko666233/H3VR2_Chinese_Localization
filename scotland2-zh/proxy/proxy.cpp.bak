@@ -1,0 +1,125 @@
+// libmain.so 代理：把原版 libmain 改名成 libmain_orig.so，本 .so 取而代之。
+//
+// 做两件事：
+//   1. JNI_OnLoad 原样转发给原版（Unity 的 Java 侧调用 System.loadLibrary("main") 时不能失败）
+//   2. 起一个线程等 il2cpp 起来，然后 dlopen 我们的汉化 mod，按 Scotland2 的约定依次调
+//      setup(CModInfo*) / load() / late_load()
+//
+// 这样就不需要 Scotland2 本体（也不需要它的 libmain 代理约定），少一层依赖。
+#include <jni.h>
+#include <android/log.h>
+#include <dlfcn.h>
+#include <pthread.h>
+#include <unistd.h>
+
+#include <chrono>
+#include <cstring>
+#include <thread>
+
+#define LOG_TAG "h3vr2zh-proxy"
+#define LOGI(...) __android_log_print(ANDROID_LOG_INFO, LOG_TAG, __VA_ARGS__)
+#define LOGW(...) __android_log_print(ANDROID_LOG_WARN, LOG_TAG, __VA_ARGS__)
+
+namespace {
+
+constexpr const char *kOriginalLib = "libmain_orig.so";
+constexpr const char *kModLib = "libh3vr2zh.so";
+
+using JNIOnLoadFn = jint (*)(JavaVM *, void *);
+using SetupFn = void (*)(void *);
+using VoidFn = void (*)();
+
+struct CModInfo {
+    const char *id;
+    const char *version;
+    const char *version_long;
+};
+
+// 等 il2cpp 完成初始化：libil2cpp.so 已加载 且 il2cpp_domain_get 能拿到 domain
+void WaitForIl2CppAndLoadMod() {
+    bool il2cpp_ok = false;
+    for (int i = 0; i < 600; ++i) {          // 最多等 2 分钟（每 200ms 一次）
+        void *h = dlopen("libil2cpp.so", RTLD_NOLOAD | RTLD_LAZY);
+        if (h) {
+            auto domain_get = reinterpret_cast<void *(*)()>(dlsym(h, "il2cpp_domain_get"));
+            if (domain_get && domain_get() != nullptr) {
+                il2cpp_ok = true;
+                break;
+            }
+        }
+        std::this_thread::sleep_for(std::chrono::milliseconds(200));
+    }
+    if (!il2cpp_ok) {
+        LOGW("等 il2cpp 超时，放弃加载汉化 mod");
+        return;
+    }
+    LOGI("il2cpp 就绪，加载 %s", kModLib);
+
+    // 再等一小会儿，让 Unity 建好第一批对象（避免在 il2cpp 初始化过程中抢执行权）
+    std::this_thread::sleep_for(std::chrono::milliseconds(1500));
+
+    void *mod = dlopen(kModLib, RTLD_NOW | RTLD_LOCAL);
+    if (!mod) {
+        LOGW("dlopen(%s) 失败：%s", kModLib, dlerror());
+        return;
+    }
+    auto setup = reinterpret_cast<SetupFn>(dlsym(mod, "setup"));
+    auto load = reinterpret_cast<VoidFn>(dlsym(mod, "load"));
+    auto late_load = reinterpret_cast<VoidFn>(dlsym(mod, "late_load"));
+    LOGI("mod 符号：setup=%p load=%p late_load=%p", setup, load, late_load);
+
+    if (setup) {
+        CModInfo info{};
+        __android_log_print(ANDROID_LOG_INFO, LOG_TAG, "调用 setup");
+        setup(&info);
+    }
+    if (load) load();
+    if (late_load) late_load();
+}
+
+void *ThreadMain(void *) {
+    WaitForIl2CppAndLoadMod();
+    return nullptr;
+}
+
+}  // namespace
+
+extern "C" __attribute__((visibility("default"))) jint JNI_OnLoad(JavaVM *vm, void *reserved) {
+    LOGI("proxy JNI_OnLoad 进入");
+
+    static void *orig = nullptr;
+    static JNIOnLoadFn orig_onload = nullptr;
+    if (!orig) {
+        orig = dlopen(kOriginalLib, RTLD_NOW);
+        if (!orig) {
+            LOGW("找不到 %s：%s", kOriginalLib, dlerror());
+        } else {
+            orig_onload = reinterpret_cast<JNIOnLoadFn>(dlsym(orig, "JNI_OnLoad"));
+        }
+    }
+
+    // 起线程准备加载汉化层（不能在本函数里阻塞）
+    pthread_t tid;
+    if (pthread_create(&tid, nullptr, ThreadMain, nullptr) == 0) {
+        pthread_detach(tid);
+    } else {
+        LOGW("pthread_create 失败");
+    }
+
+    if (orig_onload) {
+        jint v = orig_onload(vm, reserved);
+        LOGI("原版 JNI_OnLoad 返回 %d", v);
+        return v;
+    }
+    return JNI_VERSION_1_6;
+}
+
+// 有些注入方式直接找 JNI_OnLoad，有些还会找这两个：都转发
+extern "C" __attribute__((visibility("default"))) void JNI_OnUnload(JavaVM *vm, void *reserved) {
+    using Fn = void (*)(JavaVM *, void *);
+    void *orig = dlopen(kOriginalLib, RTLD_NOW | RTLD_NOLOAD);
+    if (orig) {
+        auto fn = reinterpret_cast<Fn>(dlsym(orig, "JNI_OnUnload"));
+        if (fn) fn(vm, reserved);
+    }
+}

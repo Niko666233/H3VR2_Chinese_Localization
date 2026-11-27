@@ -1,0 +1,1649 @@
+﻿archive,path_id,class,obj_name,field,en,zh
+footlong.base,-9215307000087370055,Footlong.Content.MountTypeDef,MountType_SVDUniversalOptic,_displayName,SVD Universal Optic,SVD 通用瞄具座
+footlong.base,-9214685276194669517,Footlong.Content.ItemSpawnerDef,,_itemName,Coach Gun 12ga,12号双管马车霰弹枪
+footlong.base,-9202346781082799501,Footlong.Content.ItemSpawnerDef,,_itemName,.500 S&W Magnum Frangible,.500 S&W Magnum 易碎弹
+footlong.base,-9189013239247565162,Footlong.WorkOrderDefinition,wo_intromaintenance,workOrderData.workOrderName,Intro Maintenance,维护入门
+footlong.base,-9189013239247565162,Footlong.WorkOrderDefinition,wo_intromaintenance,workOrderData.description,Replace a missing part in a machine,为机器补装缺失的零件
+footlong.base,-9188017605560565510,Footlong.Content.RoundTypeDef,RoundType_35x32mmGrenade,_displayName,35x32mm Grenade,35x32mm 榴弹
+footlong.base,-9183939398386546282,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nanite Club 3,烤肠兵纳米短棍 3型
+footlong.base,-9183614950341545828,Footlong.Content.ItemSpawnerDef,,_itemName,Rail Axis Shift,导轨轴向偏移座
+footlong.base,-9180900804131891769,Footlong.Content.ItemSpawnerFolder,Backpack,_name,Backpack,背包
+footlong.base,-9174100846995618286,Footlong.Content.MountTypeDef,MountType_QDMuzzle_M16Birdcage,_displayName,M16 Birdcage,M16 鸟笼式消焰器接口
+footlong.base,-9138007363867824007,Footlong.Content.ItemSpawnerFolder,FlashHider,_name,Flash Hider,消焰器
+footlong.base,-9135583698121698828,Footlong.Content.RoundContainerTypeDef,RC_Magazine_USAS12,_displayName,USAS-12,USAS-12
+footlong.base,-9132655906462785451,Footlong.Content.AreaDef,BunkerOfficeHalls,_displayName,Bunker Office Halls,地堡办公走廊
+footlong.base,-9120508465478996206,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. 405gr LRNFP Tracer,.45-70 Govt. 405gr 平头铅曳光弹
+footlong.base,-9120508465478996206,Footlong.Content.ItemRoundDef,,_shortName,405gr LRNFP Tracer,405gr 平头铅曳光弹
+footlong.base,-9077513750798469326,Footlong.Content.RoundTypeDef,RoundType_556x45mm,_displayName,5.56x45mm,5.56x45mm
+footlong.base,-9062433382427886766,Footlong.Content.ItemSpawnerDef,,_itemName,White Noise Machine,白噪音机
+footlong.base,-9033468285113729441,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M855A1 AP,5.56x45mm M855A1 穿甲弹
+footlong.base,-9033468285113729441,Footlong.Content.ItemRoundDef,,_shortName,M855A1,M855A1 穿甲弹
+footlong.base,-9024133948596651981,Footlong.Content.ItemSpawnerDef,,_itemName,S2 Reflex Sight,S2 反射式瞄具
+footlong.base,-9023456743705275334,Footlong.Content.ItemSpawnerDef,,_itemName,NSun Laser,NSun 激光指示器
+footlong.base,-8989494223597564161,Footlong.Content.ItemSpawnerDef,,_itemName,Kabartana Double Sided,双头卡巴武士刀
+footlong.base,-8986416077779310243,Footlong.Content.ItemSpawnerDef,,_itemName,Work Backpack,工作背包
+footlong.base,-8986053484222802231,Footlong.WorkOrderDefinition,wo_armsprocurement,workOrderData.workOrderName,Arms Procurement,军火采购
+footlong.base,-8986053484222802231,Footlong.WorkOrderDefinition,wo_armsprocurement,workOrderData.description,Loot 3 guns in the Facility,在设施内搜刮 3 把枪械
+footlong.base,-8980867445117118171,Footlong.Content.ItemFamilyTypeDef,FamilyType_M1911,_displayName,M1911,M1911
+footlong.base,-8961585285176930130,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L5,5级安保卡
+footlong.base,-8960278746289151191,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm Frangible,5.45x39mm 易碎弹
+footlong.base,-8956543371406514638,Footlong.Content.RoundTypeDef,RoundType_12Gauge_Short,_displayName,12 Gauge Short,12号短弹
+footlong.base,-8954758418935184788,Footlong.Content.ItemRoundDef,,_displayName,9mm Belgian LRN,9mm 比利时圆头铅弹
+footlong.base,-8954758418935184788,Footlong.Content.ItemRoundDef,,_shortName,LRN,圆头铅弹
+footlong.base,-8949557434401042106,Footlong.Content.MountTypeDef,MountType_ARCarryHandle,_displayName,AR-15 Carry Handle,AR-15 提把接口
+footlong.base,-8940593641690541099,Footlong.Content.ItemSpawnerDef,,_itemName,Crowbar,撬棍
+footlong.base,-8914646855317020568,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm 77gr Subsonic FMJ,5.56x45mm 77gr 亚音速全金属被甲弹
+footlong.base,-8914646855317020568,Footlong.Content.ItemRoundDef,,_shortName,77gr Subsonic,77gr 亚音速弹
+footlong.base,-8912293407867274104,Footlong.Content.ItemSpawnerDef,,_itemName,Double Down Derringer,Double Down 德林杰袖珍手枪
+footlong.base,-8908006837227877998,Footlong.Content.ItemSpawnerDef,,_itemName,.38 Special 130gr FMJ,.38 Special 130gr 全金属被甲弹
+footlong.base,-8905125680323200743,Footlong.Content.ItemRoundDef,,_displayName,7.62x54mmR T46 FMJ Tracer,7.62x54mmR T46 全金属被甲曳光弹
+footlong.base,-8905125680323200743,Footlong.Content.ItemRoundDef,,_shortName,T46 Tracer,T46 曳光弹
+footlong.base,-8903230292121557439,Footlong.Content.ItemSpawnerDef,,_itemName,CAN Bayonet,CAN 刺刀
+footlong.base,-8889063326843093139,Footlong.WorkOrderDefinition,wo_dropbox,workOrderData.workOrderName,Drop Box,投递箱
+footlong.base,-8889063326843093139,Footlong.WorkOrderDefinition,wo_dropbox,workOrderData.description,Extract 1 item via a Pneumie Tube,通过气动传输管送出 1 件物品
+footlong.base,-8888615805962432934,Footlong.Content.AreaDef,Sandbox,_displayName,Sandbox,沙盒
+footlong.base,-8875244139466436608,Footlong.Content.RoundTypeDef,RoundType_47x33mm,_displayName,4.7x33mm Caseless,4.7x33mm 无壳弹
+footlong.base,-8874339917645061091,Footlong.Content.ItemSpawnerDef,,_itemName,K Rail Cover (11-Rib),K式导轨护片（11肋）
+footlong.base,-8850661199931969046,Footlong.WorkOrderProcTemplate,WOT_Handymaid_Guns,templateName,Handymain: Guns,汉迪勤务：枪械
+footlong.base,-8832997434042480648,Footlong.Content.ItemSpawnerDef,,_itemName,"Python .357 6""","蟒蛇 .357 转轮手枪 6"""
+footlong.base,-8823397474034680091,Footlong.Content.ItemSpawnerDef,,_itemName,M111 Grenade,M111 手榴弹
+footlong.base,-8818801730968382089,Footlong.Content.ItemRoundDef,,_displayName,9x19mm 147gr JHP,9x19mm 147gr 被甲空尖弹
+footlong.base,-8818801730968382089,Footlong.Content.ItemRoundDef,,_shortName,147gr JHP,147gr 空尖弹
+footlong.base,-8785138621427559595,Footlong.Content.ItemRoundDef,,_displayName,.338 Lapua Magnum 253gr API,.338 Lapua Magnum 253gr 穿甲燃烧弹
+footlong.base,-8785138621427559595,Footlong.Content.ItemRoundDef,,_shortName,253gr API,253gr 穿甲燃烧弹
+footlong.base,-8719557462915962008,Footlong.Content.ItemSpawnerDef,,_itemName,.500 S&W 325gr SJSP,.500 S&W 325gr 半被甲软尖弹
+footlong.base,-8686261184092214895,Footlong.Content.ItemSpawnerDef,,_itemName,Blondie,Blondie 袖珍手枪
+footlong.base,-8653949013930003301,Footlong.Content.ScopeReticle,ScopeReticle_P90USG,_displayName,P90 USG,P90 USG 分划
+footlong.base,-8639701525210699227,Footlong.Content.ItemSpawnerDef,,_itemName,20 Gauge 2¾ Frangible #00 Buck,"20号 2¾"" #00 易碎鹿弹"
+footlong.base,-8607489734353545444,Footlong.Content.ScannableDef,Scannable_Robot_TeslaWeenie,displayName,Tesla Weenie,电击小香肠机
+footlong.base,-8588650380935892210,Footlong.Content.ItemSpawnerFolder,Furniture,_name,Furniture,家具
+footlong.base,-8580870090776991100,Footlong.Content.ItemSpawnerDef,,_itemName,PC Portable,便携式电脑
+footlong.base,-8572939388772112900,Footlong.Content.ItemSpawnerFolder,Bayonet,_name,Bayonet,刺刀
+footlong.base,-8571421886352596174,Footlong.Content.ItemSpawnerDef,,_itemName,.577/450 Martini-Henry Frangible,.577/450 马提尼-亨利易碎弹
+footlong.base,-8568030736003423203,Footlong.Content.ItemSpawnerFolder,ReflexSight,_name,Reflex Sight,反射式瞄具
+footlong.base,-8553269958590606020,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm US FMJ Subsonic,7.62x39mm US 全金属被甲亚音速弹
+footlong.base,-8553269958590606020,Footlong.Content.ItemRoundDef,,_shortName,US Subsonic,US 亚音速弹
+footlong.base,-8548656482130222379,Footlong.Content.RoundTypeDef,RoundType_57x28mm,_displayName,5.7x28mm,5.7x28mm
+footlong.base,-8507093587079802310,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nanite Club 1,烤肠兵纳米短棍 1型
+footlong.base,-8505763084852716430,Footlong.Content.PlayerArmorDef,PlayerArmorDef_Kevlar_HG2,_displayName,HG2 Soft Armor,HG2 软质防弹衣
+footlong.base,-8502902821819782800,Footlong.Content.ItemSpawnerFolder,Speedloader,_name,Speedloader,快速装弹器
+footlong.base,-8497235466926346027,Footlong.WorkOrderProcTemplate,WOT_DoinInventory_Junk,templateName,Doin' Inventory: Junk,清点库存：杂物
+footlong.base,-8467880611705326890,Footlong.Content.ItemSpawnerDef,,_itemName,Martini Henry,马提尼-亨利步枪
+footlong.base,-8452088107154348634,Footlong.Content.ItemSpawnerFolder,HeavyOrdnanceRound,_name,Heavy Ordnance Round,重武器弹药
+footlong.base,-8451610376408662084,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR Frangible,.22LR 易碎弹
+footlong.base,-8449834638266713911,Footlong.Content.MountTypeDef,MountType_VZSkorpionFrontRail,_displayName,Škorpion Front Rail,Škorpion 前导轨
+footlong.base,-8430232906065754242,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x54mmR Frangible,7.62x54mmR 易碎弹
+footlong.base,-8406400200190258612,Footlong.Content.ItemSpawnerDef,,_itemName,M1911A1,M1911A1
+footlong.base,-8395507670972425800,Footlong.Content.RoundTypeDef,RoundType_38Special,_displayName,.38 Special,.38 Special
+footlong.base,-8379085203635184267,Footlong.Content.ItemRoundDef,,_displayName,.40S&W 180gr FMJ,.40S&W 180gr 全金属被甲弹
+footlong.base,-8379085203635184267,Footlong.Content.ItemRoundDef,,_shortName,180gr FMJ,180gr 全金属被甲弹
+footlong.base,-8371653778092497293,Footlong.Content.ItemSpawnerDef,,_itemName,Mk 2 Grenade,Mk 2 手榴弹
+footlong.base,-8366778361920163606,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_Lead,_displayName,Lead,铅
+footlong.base,-8329943482063376329,Footlong.FacilityCampaign,FCampaign_Main,displayName,Facility,设施
+footlong.base,-8329943482063376329,Footlong.FacilityCampaign,FCampaign_Main,description,The main Facility campaign.,设施主线战役。
+footlong.base,-8328635668218733250,Footlong.Content.ItemSpawnerDef,,_itemName,Oil Filter .46 Cal. Suppressor,.46口径机油滤芯消音器
+footlong.base,-8314552838097755219,Footlong.Content.RoundTypeDef,RoundType_8x22mmNambu,_displayName,8x22mm Nambu,8x22mm 南部
+footlong.base,-8278601885161354779,Footlong.WorkOrderDefinition,wo_004_shootyourwayout,workOrderData.workOrderName,Shoot Your Way Out,开枪脱困
+footlong.base,-8278601885161354779,Footlong.WorkOrderDefinition,wo_004_shootyourwayout,workOrderData.objectives[0].objectiveName,Spawn a gun,生成一把枪
+footlong.base,-8278601885161354779,Footlong.WorkOrderDefinition,wo_004_shootyourwayout,workOrderData.objectives[1].objectiveName,Pick up a gun,拿起一把枪
+footlong.base,-8278601885161354779,Footlong.WorkOrderDefinition,wo_004_shootyourwayout,workOrderData.objectives[2].objectiveName,Shoot the door,射击房门
+footlong.base,-8278601885161354779,Footlong.WorkOrderDefinition,wo_004_shootyourwayout,workOrderData.objectives[3].objectiveName,Leave the room,离开房间
+footlong.base,-8270875441026066416,Footlong.Content.ItemSpawnerDef,,_itemName,.380 ACP 95gr FMJ,.380 ACP 95gr 全金属被甲弹
+footlong.base,-8223363357133003312,Footlong.Content.ItemSpawnerDef,,_itemName,G22 15rd Magazine,G22 15发弹匣
+footlong.base,-8214787505953122880,Footlong.Content.ItemSpawnerDef,,_itemName,GhostDR RMR Mount,GhostDR RMR 转接座
+footlong.base,-8183353272482437031,Footlong.Content.ItemSpawnerDef,,_itemName,Small Plate,小盘子
+footlong.base,-8167302330235909711,Footlong.Content.ItemRoundDef,,_displayName,.22WMR 40gr FMJ,.22WMR 40gr 全金属被甲弹
+footlong.base,-8167302330235909711,Footlong.Content.ItemRoundDef,,_shortName,40gr FMJ,40gr 全金属被甲弹
+footlong.base,-8164617583531221055,Footlong.Content.ItemRoundDef,,_displayName,.577/450 Martini-Henry Mk2 LRN,.577/450 马提尼-亨利 Mk2 圆头铅弹
+footlong.base,-8164617583531221055,Footlong.Content.ItemRoundDef,,_shortName,Mk2 LRN,Mk2 圆头铅弹
+footlong.base,-8162946841390477481,Footlong.Content.ItemSpawnerDef,,_itemName,D601 Bayonet,D601 刺刀
+footlong.base,-8155079626998400077,Footlong.Content.ItemSpawnerDef,,_itemName,Rookie Tactical Belt,新兵战术腰带
+footlong.base,-8139091377337338872,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Aluminum 10mm,弹道测试块：铝板 10mm
+footlong.base,-8134000962589259944,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. 300gr JHP,.45-70 Govt. 300gr 被甲空尖弹
+footlong.base,-8085389274361445602,Footlong.Content.AreaDef,MPOC_Course,_displayName,MPOC Course,MPOC 训练场
+footlong.base,-8058635389807138949,Footlong.Content.ScopeReticle,ScopeReticle_ACOG_Chevron_556,_displayName,Chevron 5.56,5.56 尖顶分划
+footlong.base,-8050669659511575062,Footlong.Content.ReflexSightReticle,ReflexReticle_PK06TCrossDot,_displayName,T Cross Dot,T形十字光点
+footlong.base,-8048774825253453382,Footlong.Content.ItemRoundDef,,_displayName,8x50mmR Lebel Frangible,8x50mmR 勒贝尔易碎弹
+footlong.base,-8048774825253453382,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-8044283582024015681,Footlong.Content.ItemSpawnerDef,,_itemName,Shift Foregrip,Shift 前握把
+footlong.base,-8028960740565071187,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x51mm M62 FMJ Tracer,7.62x51mm M62 全金属被甲曳光弹
+footlong.base,-8016700908508215045,Footlong.Content.ItemRoundDef,,_displayName,.50 BMG M33 FMJ,.50 BMG M33 全金属被甲弹
+footlong.base,-8016700908508215045,Footlong.Content.ItemRoundDef,,_shortName,M33 FMJ,M33 全金属被甲弹
+footlong.base,-7996910781510146818,Footlong.WorkOrderDefinition,wo_threatassessment1,workOrderData.workOrderName,Threat Assessment 1,威胁评估 1
+footlong.base,-7996910781510146818,Footlong.WorkOrderDefinition,wo_threatassessment1,workOrderData.description,"Shoot 3 sosigs, bring 3 sosig ammo objects back to Canned Meat",射击 3 名烤肠兵，并将 3 个烤肠弹药带回给罐头肉
+footlong.base,-7987126751211353591,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 2¾ #00 Buck Magnum,"12号 2¾"" #00 马格南鹿弹"
+footlong.base,-7941417755773429043,Footlong.Content.ItemSpawnerDef,,_itemName,Pepper Shaker,胡椒粉瓶
+footlong.base,-7917910463841133646,Footlong.Content.ItemSpawnerDef,,_itemName,Chronograph,测速仪
+footlong.base,-7906281582977633441,Footlong.Content.RoundTypeDef,RoundType_300WinchesterMagnum,_displayName,.300 Win Mag,.300 Win Mag
+footlong.base,-7888729091447351525,Footlong.Content.ScannableDef,Scannable_StatusEffect_SlowMotion,displayName,Slow Motion Powerup,慢动作强化道具
+footlong.base,-7886083360601428249,Footlong.Content.RoundTypeDef,RoundType_9mmBelgianNagant,_displayName,9.4x22mmR Belgian Nagant,9.4x22mmR 比利时纳甘
+footlong.base,-7866367539269758815,Footlong.Content.RoundTypeDef,RoundType_545x18mm,_displayName,5.45x18mm,5.45x18mm
+footlong.base,-7847008438662460865,Footlong.Content.ItemSpawnerDef,,_itemName,Scholar Glasses,学者眼镜
+footlong.base,-7821833296325582870,Footlong.Content.ItemSpawnerDef,,_itemName,AK 40rd Stamped Magazine,AK 40发冲压弹匣
+footlong.base,-7777958310298692661,Footlong.Content.ItemSpawnerDef,,_itemName,PBS-1 AK Suppressor,PBS-1 AK 消音器
+footlong.base,-7770651719594390330,Footlong.Content.ReflexSightReticle,ReflexReticle_PanAvCircleCrosshair,_displayName,Circle Crosshair,圆环十字准星
+footlong.base,-7767292041186635306,Footlong.WorkOrderProcTemplate,WOT_DataHoarding,templateName,Data Hoarding,数据囤积
+footlong.base,-7746104945337721211,Footlong.Content.ItemSpawnerDef,,_itemName,Polish Spinning Plate Rack - 6,波兰旋转盘靶架（6靶）
+footlong.base,-7746104945337721211,Footlong.Content.ItemSpawnerDef,,_description,A spinning plate rack carrying 6 plates that detach when hit.,带有 6 块圆盘靶的旋转靶架，靶片被击中后会脱落。
+footlong.base,-7732543704253303075,Footlong.Content.RoundTypeDef,RoundType_75x54mmFrench,_displayName,7.5x54mm French,7.5x54mm 法国步枪弹
+footlong.base,-7730258943396123909,Footlong.Content.ItemSpawnerDef,,_itemName,.410 Bore #4 Shot,.410口径 #4 鸟弹
+footlong.base,-7709212493488096746,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_16MOA,_displayName,16 MOA Dot,16 MOA 光点
+footlong.base,-7704787374496108629,Footlong.Content.ItemSpawnerDef,,_itemName,Heatsink,散热器
+footlong.base,-7695108731382044743,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small Wide,小型宽口密封箱
+footlong.base,-7641855359164248583,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig MP7 Suppressed,烤肠枪 MP7（消音）
+footlong.base,-7618239210790257766,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion 30rd 9x19mm Magazine,Škorpion 30发 9x19mm 弹匣
+footlong.base,-7610718213289664394,Footlong.Content.ItemSpawnerFolder,MissileLauncher,_name,Missile Launcher,导弹发射器
+footlong.base,-7607785815237305592,Footlong.Content.ItemSpawnerDef,,_itemName,Coffee Mug,咖啡杯
+footlong.base,-7575921688514954371,Footlong.WorkOrderProcObjective,WOO_RecycleSosigAmmo,objectiveName,Recycle Sosig Ammo Cells,回收烤肠弹药单元
+footlong.base,-7575403763270706464,Footlong.Content.MountTypeDef,MountType_ACOGTopMount,_displayName,ACOS Top Mount,ACOS 顶部瞄具座
+footlong.base,-7572301516282942136,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x51mm M61 AP,7.62x51mm M61 穿甲弹
+footlong.base,-7570637124669701003,Footlong.Content.ItemSpawnerFolder,Attachments,_name,Attachments,配件
+footlong.base,-7569659375789918108,Footlong.Content.RoundContainerTypeDef,RC_Magazine_P90,_displayName,P90,P90
+footlong.base,-7562798262977816999,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_5MOA,_displayName,5 MOA Dot,5 MOA 光点
+footlong.base,-7554900687852937514,Footlong.Content.ReflexSightReticle,ReflexReticle_EG1,_displayName,Circle Dot,圆环光点
+footlong.base,-7547423714816719016,Footlong.Content.RoundTypeDef,RoundType_65Creedmoor,_displayName,6.5mm Creedmoor,6.5mm Creedmoor
+footlong.base,-7532467340437358029,Footlong.WorkOrderProcTemplate,WOT_PhysicalChallenges,templateName,Physical Challenges,体能挑战
+footlong.base,-7506205384279051309,Footlong.Content.RoundTypeDef,RoundType_60mmMortar,_displayName,60mm Mortar,60mm 迫击炮弹
+footlong.base,-7496715913723334197,Footlong.Content.SceneDef,ChallengesRangeLarge,_name,Dynamic Shooting,动态射击
+footlong.base,-7496715913723334197,Footlong.Content.SceneDef,ChallengesRangeLarge,_description,Shooter Ready?,射手准备好了吗？
+footlong.base,-7496455211920413848,Footlong.Content.ItemRoundDef,,_displayName,.500 S&W 325gr SJSP,.500 S&W 325gr 半被甲软尖弹
+footlong.base,-7496455211920413848,Footlong.Content.ItemRoundDef,,_shortName,325gr SJSP,325gr 半被甲软尖弹
+footlong.base,-7494242252905379514,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_6_5MOA,_displayName,6.5 MOA Dot,6.5 MOA 光点
+footlong.base,-7479749650486003954,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm 125gr JSP,7.62x39mm 125gr 被甲软尖弹
+footlong.base,-7460287574386840688,Footlong.Content.ItemSpawnerDef,,_itemName,Contender G2 .45-70 Govt,竞争者 G2 .45-70 Govt
+footlong.base,-7460186605960754108,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig M870 Suppressed,烤肠枪 M870（消音）
+footlong.base,-7455829733022191066,Footlong.Content.RoundContainerTypeDef,RC_Magazine_R1022,_displayName,R10/22,R10/22
+footlong.base,-7451415585327288224,Footlong.Content.ItemSpawnerFolder,SemiAutomaticShotgun,_name,Semi Automatic Shotgun,半自动霰弹枪
+footlong.base,-7440368888072344025,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small Wide,小型宽口密封箱
+footlong.base,-7430088638754400502,Footlong.Content.SosigProfile,SProfile_SoSecGuard_T2,displayName,SoSec Guard T2,烤肠安保警卫 T2
+footlong.base,-7426930119678990069,Footlong.Content.StatusEffectDef,QuadDamage,_displayName,Quad Damage,四倍伤害
+footlong.base,-7420989544019565857,Footlong.Content.ItemSpawnerDef,,_itemName,USMC Bayonet,USMC 刺刀
+footlong.base,-7419582294303615670,Footlong.Content.ReflexSightReticle,ReflexReticle_PanAvCircleDot,_displayName,Circle Dot,圆环光点
+footlong.base,-7417557938191102191,Footlong.Content.ItemSpawnerFolder,ImprovisedExplosive,_name,Improvised Explosive,简易爆炸物
+footlong.base,-7411814402896476870,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Mk18 Suppressed,烤肠枪 Mk18（消音）
+footlong.base,-7410264548972739321,Footlong.Content.ItemRoundDef,,_displayName,.38 Special Frangible,.38 Special 易碎弹
+footlong.base,-7410264548972739321,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-7400517813685636531,Footlong.Content.ItemSpawnerDef,,_itemName,Infinite Ammo Capsule,无限弹药胶囊
+footlong.base,-7391871569579328242,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M196 FMJ Tracer,5.56x45mm M196 全金属被甲曳光弹
+footlong.base,-7383253926481252447,Footlong.Content.RoundTypeDef,RoundType_22Long,_displayName,.22 Long,.22 Long
+footlong.base,-7285005356292507267,Footlong.Content.ItemSpawnerDef,,_itemName,Fuse,保险丝
+footlong.base,-7277398081560843081,Footlong.Content.RoundTypeDef,RoundType_40x46mmGrenade,_displayName,40x46mm Grenade,40x46mm 榴弹
+footlong.base,-7264936437675902456,Footlong.Content.ItemSpawnerDef,,_itemName,Food Tray,餐盘
+footlong.base,-7244906524889593171,Footlong.Content.ItemRoundDef,,_displayName,7.62x51mm M62 FMJ Tracer,7.62x51mm M62 全金属被甲曳光弹
+footlong.base,-7244906524889593171,Footlong.Content.ItemRoundDef,,_shortName,M62 Tracer,M62 曳光弹
+footlong.base,-7238313073159955288,Footlong.Content.RoundTypeDef,RoundType_23x75mmR,_displayName,23x75mmR,23x75mmR
+footlong.base,-7236162167474578447,Footlong.Content.ItemRoundDef,,_displayName,5.45x39mm 7N22 BP AP,5.45x39mm 7N22 BP 穿甲弹
+footlong.base,-7236162167474578447,Footlong.Content.ItemRoundDef,,_shortName,7N22 BP,7N22 BP 穿甲弹
+footlong.base,-7224955928028937491,Footlong.Content.ItemSpawnerDef,,_itemName,Meat Chunk Small,小肉块
+footlong.base,-7218205043271616992,Footlong.Content.RoundTypeDef,RoundType_455Auto,_displayName,.455 Webley Auto,.455 Webley Auto
+footlong.base,-7206055894707987633,Footlong.Content.ItemRoundDef,,_displayName,.32 ACP 71gr FMJ,.32 ACP 71gr 全金属被甲弹
+footlong.base,-7206055894707987633,Footlong.Content.ItemRoundDef,,_shortName,71gr FMJ,71gr 全金属被甲弹
+footlong.base,-7203913177814009297,Footlong.Content.ItemSpawnerDef,,_itemName,Old Gas Mask 3,老式防毒面具 3型
+footlong.base,-7184286435748302876,Footlong.Content.ItemFamilyTypeDef,FamilyType_P90,_displayName,P90,P90
+footlong.base,-7151548587725373730,Footlong.Content.ItemRoundDef,,_displayName,5.45x39mm 7BT4 AP Tracer,5.45x39mm 7BT4 穿甲曳光弹
+footlong.base,-7151548587725373730,Footlong.Content.ItemRoundDef,,_shortName,7BT4 AP Tracer,7BT4 穿甲曳光弹
+footlong.base,-7103444464806056145,Footlong.Content.ItemSpawnerFolder,Historical,_name,Historical,历史枪械
+footlong.base,-7093434481096595142,Footlong.Content.ItemSpawnerDef,,_itemName,.22WMR Frangible,.22WMR 易碎弹
+footlong.base,-7069430239487499562,Footlong.Content.ReflexSightReticle,ReflexReticle_PK120CircleDots,_displayName,Circle Dots,圆环多点
+footlong.base,-7061930292276592776,Footlong.WorkOrderProcObjective,WOO_KillAlertResponseSosigs,objectiveName,Kill Sosigs In Facility,在设施内击杀烤肠兵
+footlong.base,-7055755249431049282,Footlong.Content.ItemSpawnerFolder,BoltActionPistol,_name,Bolt Action Pistol,栓动式手枪
+footlong.base,-7035402851305789080,Footlong.Content.MountTypeDef,MountType_SterlingBayonet,_displayName,Sterling Bayonet,斯特林刺刀座
+footlong.base,-6999596796772469817,Footlong.WorkOrderDefinition,wo_clearance,workOrderData.workOrderName,Clearance,门禁权限
+footlong.base,-6999596796772469817,Footlong.WorkOrderDefinition,wo_clearance,workOrderData.description,Use a security key to unlock a door,使用安保钥匙解锁一扇门
+footlong.base,-6993081964402869615,Footlong.Content.ItemSpawnerDef,,_itemName,Stapler,订书机
+footlong.base,-6985330475212857628,Footlong.Content.ItemRoundDef,,_displayName,.40S&W Frangible,.40S&W 易碎弹
+footlong.base,-6985330475212857628,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-6972950066681525929,Footlong.Content.StatusEffectDef,Network,_displayName,Network,网络骇入
+footlong.base,-6949035415739753051,Footlong.Content.ItemSpawnerDef,,_itemName,.38 Special 125gr JHP +P,.38 Special 125gr 被甲空尖弹 +P
+footlong.base,-6947770442080992647,Footlong.Content.ItemSpawnerDef,,_itemName,Operator Rifler Chest Rig,特战步枪手胸挂
+footlong.base,-6947638161202382197,Footlong.Content.ItemSpawnerDef,,_itemName,Chaff Grenade,箔条干扰手榴弹
+footlong.base,-6939308333899067838,Footlong.Content.RoundTypeDef,RoundType_44HenryRimfire,_displayName,.44 Henry Rimfire,.44 Henry 边缘发火弹
+footlong.base,-6912338226431410758,Footlong.Content.ItemSpawnerDef,,_itemName,5.7x28mm SS190 AP,5.7x28mm SS190 穿甲弹
+footlong.base,-6908983099309507996,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 2¾ #00 Buck,"12号 2¾"" #00 鹿弹"
+footlong.base,-6907047653066343239,Footlong.WorkOrderProcObjective,WOO_ExtractCHIP,objectiveName,Extract C.H.I.P.,带出 C.H.I.P. 芯片
+footlong.base,-6827661677808452649,Footlong.Content.MountTypeDef,MountType_MosinBayonet,_displayName,Mosin Bayonet,莫辛刺刀座
+footlong.base,-6825887377168922396,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_2MOA,_displayName,2 MOA Dot,2 MOA 光点
+footlong.base,-6807081457725548539,Footlong.Content.ScannableDef,Scannable_StatusEffect_Ghost,displayName,Ghost Powerup,幽灵隐身强化道具
+footlong.base,-6796035330143670175,Footlong.Content.ItemSpawnerDef,,_itemName,Nameplate,桌牌
+footlong.base,-6777474394745174613,Footlong.Content.ItemSpawnerDef,,_itemName,Metal Container Medium,中型金属箱
+footlong.base,-6770497155685023596,Footlong.Content.MountTypeDef,MountType_RSRRailAdapter,_displayName,RSR Adapter Rail,RSR 转接导轨
+footlong.base,-6746157610692067445,Footlong.Content.ItemSpawnerDef,,_itemName,RMR Reflex Sight,RMR 反射式瞄具
+footlong.base,-6725524500235417079,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 2¾ #00 Buck Magnum,"12号 2¾"" #00 马格南鹿弹"
+footlong.base,-6725524500235417079,Footlong.Content.ItemRoundDef,,_shortName,2¾ #00 Buck Magnum,"2¾"" #00 马格南鹿弹"
+footlong.base,-6715128935329190060,Footlong.Content.ItemSpawnerDef,,_itemName,Spinning Target,旋转靶
+footlong.base,-6670626740097616543,Footlong.Content.RoundTypeDef,RoundType_9x23mmSteyr,_displayName,9x23mm Steyr,9x23mm Steyr
+footlong.base,-6658990068769930805,Footlong.Content.ItemSpawnerFolder,AttachableShotgun,_name,Attachable Shotgun,下挂式霰弹枪
+footlong.base,-6633819510284135390,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M856A1 FMJ Tracer,5.56x45mm M856A1 全金属被甲曳光弹
+footlong.base,-6620808760482914831,Footlong.Content.ItemSpawnerDef,,_itemName,.500 S&W 350gr JHP,.500 S&W 350gr 被甲空尖弹
+footlong.base,-6593999574677619221,Footlong.Content.ItemSpawnerDef,,_itemName,Angled Rail,斜置导轨
+footlong.base,-6589322006331648277,Footlong.Content.ScopeReticle,ScopeReticle_PU,_displayName,German Post,德式三柱分划
+footlong.base,-6572436267885503539,Footlong.Content.ItemSpawnerDef,,_itemName,Dart,飞镖
+footlong.base,-6514736185954984539,Footlong.Content.ItemRoundDef,,_displayName,.38 Special 125gr JHP +P,.38 Special 125gr 被甲空尖弹 +P
+footlong.base,-6514736185954984539,Footlong.Content.ItemRoundDef,,_shortName,125gr JHP +P,125gr 空尖弹 +P
+footlong.base,-6484560129247852177,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion 10rd .32ACP Magazine,Škorpion 10发 .32ACP 弹匣
+footlong.base,-6481288104027906074,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm T45 FMJ Tracer,7.62x39mm T45 全金属被甲曳光弹
+footlong.base,-6476229910982992659,Footlong.Content.ItemSpawnerFolder,Controllers,_name,Controllers,控制器
+footlong.base,-6475516169632959258,Footlong.Content.RoundTypeDef,RoundType_46x30mm,_displayName,4.6x30mm,4.6x30mm
+footlong.base,-6475461593126011825,Footlong.Content.ItemSpawnerDef,,_itemName,5.7x28mm SB193 Subsonic FMJ,5.7x28mm SB193 亚音速全金属被甲弹
+footlong.base,-6463830205986304258,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 7,毛绒手套 7款
+footlong.base,-6441277892355898504,Footlong.Content.ItemSpawnerDef,,_itemName,HS22 Derringer,HS22 德林杰袖珍手枪
+footlong.base,-6427499065491060072,Footlong.Content.ItemSpawnerFolder,TrainGun,_name,Train Gun,火车枪
+footlong.base,-6385447089629771433,Footlong.Content.ItemSpawnerDef,,_itemName,.22 Short 29gr LRN,.22 Short 29gr 圆头铅弹
+footlong.base,-6384149325585103220,Footlong.Content.ItemSpawnerDef,,_itemName,COP .357 Derringer,COP .357 德林杰袖珍手枪
+footlong.base,-6379983305588157970,Footlong.WorkOrderProcObjective,WOO_Loot_GetAirFryer,objectiveName,Get Air Fryer,获取空气炸锅
+footlong.base,-6365635757035617782,Footlong.Content.ItemSpawnerDef,,_itemName,Rolling Block Creedmoor,Creedmoor 滚转闭锁式步枪
+footlong.base,-6361042216693304186,Footlong.Content.RoundContainerTypeDef,RC_Magazine_GPistol_9mm_Compact,_displayName,G-Series 9mm Compact,G系列 9mm 紧凑型
+footlong.base,-6356542133085638031,Footlong.WorkOrderProcObjective,WOO_CraftItemsInFacility,objectiveName,Craft Any Items In The Bunker,在地堡内制造任意物品
+footlong.base,-6344929604403853066,Footlong.Content.ItemRoundDef,,_displayName,.22LR 40gr CPRN,.22LR 40gr 镀铜圆头弹
+footlong.base,-6344929604403853066,Footlong.Content.ItemRoundDef,,_shortName,40gr CPRN,40gr 镀铜圆头弹
+footlong.base,-6317934531677930196,Footlong.Content.ItemSpawnerDef,,_itemName,Engineer Glasses,工程师眼镜
+footlong.base,-6316064312671693212,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR 36gr CPHP,.22LR 36gr 镀铜空尖弹
+footlong.base,-6314672538413094012,Footlong.Content.ItemSpawnerDef,,_itemName,EXP-3 Holographic Sight,EXP-3 全息瞄具
+footlong.base,-6284429924862157011,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Deagle Suppressed,烤肠枪 沙鹰（消音）
+footlong.base,-6276529088530361967,Footlong.Content.ItemSpawnerDef,,_itemName,8x50mmR Lebel Balle N FMJ,8x50mmR 勒贝尔 Balle N 全金属被甲弹
+footlong.base,-6269319931751266290,Footlong.Content.ItemRoundDef,,_displayName,.45 ACP Frangible,.45 ACP 易碎弹
+footlong.base,-6269319931751266290,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-6268952701117974546,Footlong.Content.ScannableDef,Scannable_Facility_SecurityKeycard,displayName,Security Keycard,安保门禁卡
+footlong.base,-6267893523340558361,Footlong.Content.ItemRoundDef,,_displayName,.22LR 40gr LRN,.22LR 40gr 圆头铅弹
+footlong.base,-6267893523340558361,Footlong.Content.ItemRoundDef,,_shortName,40gr LRN,40gr 圆头铅弹
+footlong.base,-6266491629817040422,Footlong.Content.ItemSpawnerFolder,AttachableLauncher,_name,Attachable Launcher,下挂式发射器
+footlong.base,-6263333536254048677,Footlong.Content.ItemSpawnerFolder,Explosives,_name,Explosives,爆炸物
+footlong.base,-6220930067108849523,Footlong.Content.ItemSpawnerDef,,_itemName,.38 Special 158gr LRN,.38 Special 158gr 圆头铅弹
+footlong.base,-6202975027582951519,Footlong.Content.ItemSpawnerDef,,_itemName,G17 Gen3 9x19mm,G17 Gen3 9x19mm
+footlong.base,-6199617003408669350,Footlong.Content.ItemSpawnerFolder,PumpActionShotgun,_name,Pump Action Shotgun,泵动式霰弹枪
+footlong.base,-6197789663418140360,Footlong.Content.SosigProfile,SProfile_SoSecSergeant,displayName,SoSec Sergeant,烤肠安保军士
+footlong.base,-6195188401082257174,Footlong.Content.RoundTypeDef,RoundType_380ACP,_displayName,.380 ACP,.380 ACP
+footlong.base,-6192738948836966022,Footlong.Content.AreaDef,Facility,_displayName,Facility,设施
+footlong.base,-6188085869620768882,Footlong.Content.ItemSpawnerDef,,_itemName,.41 Short LRN,.41 Short 圆头铅弹
+footlong.base,-6183922198320311089,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 1,毛绒手套 1款
+footlong.base,-6137406642665928147,Footlong.Content.ReflexSightReticle,ReflexReticle_HSPistolCircleDot,_displayName,Pistol Circle-Dot,手枪圆环光点
+footlong.base,-6136419556704299998,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M856A1 FMJ Tracer,5.56x45mm M856A1 全金属被甲曳光弹
+footlong.base,-6136419556704299998,Footlong.Content.ItemRoundDef,,_shortName,M856A1 Tracer,M856A1 曳光弹
+footlong.base,-6108647309060654237,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M995 AP,5.56x45mm M995 穿甲弹
+footlong.base,-6102299211518285155,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm BP AP,7.62x39mm BP 穿甲弹
+footlong.base,-6053612806819418394,Footlong.Content.ItemSpawnerDef,,_itemName,.455 Webley MkII LRN,.455 Webley MkII 圆头铅弹
+footlong.base,-6049371894600309193,Footlong.Content.SosigProfile,SProfile_Greydog_Fast,displayName,Fast Greydog,迅捷灰狗烤肠兵
+footlong.base,-6043958458901777560,Footlong.WorkOrderDefinition,wo_measterFixit,workOrderData.workOrderName,Meatster Fixit,万能修肉工
+footlong.base,-6043958458901777560,Footlong.WorkOrderDefinition,wo_measterFixit,workOrderData.description,Deploy to Facility with Maintenance Loadout,携带维护配装部署至设施
+footlong.base,-6043468265992205122,Footlong.Content.ItemSpawnerDef,,_itemName,Round Glasses,圆框眼镜
+footlong.base,-6039380384069248312,Footlong.Content.RoundTypeDef,RoundType_408Cheyenne,_displayName,.408 Chey Tac,.408 Chey Tac
+footlong.base,-6037233777691958635,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm LTC AP,7.62x39mm LTC 穿甲弹
+footlong.base,-6037233777691958635,Footlong.Content.ItemRoundDef,,_shortName,LTC AP,LTC 穿甲弹
+footlong.base,-6007748885211918139,Footlong.Content.SceneDef,StartScreen,_name,Start Screen,开始画面
+footlong.base,-6007748885211918139,Footlong.Content.SceneDef,StartScreen,_description,Start Screen,开始画面
+footlong.base,-5995519773639632122,Footlong.Content.ScannableDef,Scannable_Robot_AmmoWeenie,displayName,Ammo Weenie,弹药小香肠机
+footlong.base,-5994253915688658078,Footlong.Content.ItemSpawnerDef,,_itemName,Mk46 Foregrip,Mk46 前握把
+footlong.base,-5990489529890270741,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L7,7级安保卡
+footlong.base,-5985111060094431069,Footlong.Content.ItemSpawnerDef,,_itemName,Large Bowl,大碗
+footlong.base,-5975004785511937764,Footlong.Content.RoundTypeDef,RoundType_65x52Carcano,_displayName,6.5x52mm Carcano,6.5x52mm 卡尔卡诺
+footlong.base,-5956173350082732155,Footlong.Content.ItemSpawnerDef,,_itemName,PC Mid Tower,中塔式电脑主机
+footlong.base,-5949000382081219169,Footlong.Content.ItemSpawnerDef,,_itemName,Specialist Tactical Belt,专家战术腰带
+footlong.base,-5946121392479269122,Footlong.WorkOrderProcObjective,WOO_UseTechPowerups,objectiveName,Use Tech Powerups,使用科技强化道具
+footlong.base,-5930038646401441975,Footlong.Content.ItemSpawnerDef,,_itemName,Contender G2 .223,竞争者 G2 .223
+footlong.base,-5904677556241914364,Footlong.Content.ItemSpawnerFolder,Primitives,_name,Primitives,基础几何体
+footlong.base,-5904176176179478531,Footlong.Content.AreaDef,BunkerHabs,_displayName,Hab,居住舱
+footlong.base,-5892453465585691915,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_1MOA,_displayName,1 MOA Dot,1 MOA 光点
+footlong.base,-5873942646208977647,Footlong.Content.ItemSpawnerDef,,_itemName,.32 ACP Frangible,.32 ACP 易碎弹
+footlong.base,-5845992086252585152,Footlong.WorkOrderDefinition,wo_017_fixmachinesextractloot,workOrderData.workOrderName,Fix Machines & Extract Loot,修复机器并带出战利品
+footlong.base,-5845992086252585152,Footlong.WorkOrderDefinition,wo_017_fixmachinesextractloot,workOrderData.description,Fix Machines in the Facility and extract loot,修复设施内的机器并撤离带出战利品
+footlong.base,-5845992086252585152,Footlong.WorkOrderDefinition,wo_017_fixmachinesextractloot,workOrderData.objectives[0].objectiveName,Locate and Fix Machines,定位并修复机器
+footlong.base,-5845992086252585152,Footlong.WorkOrderDefinition,wo_017_fixmachinesextractloot,workOrderData.objectives[1].objectiveName,Collect and Extract Loot,收集并带出战利品
+footlong.base,-5824132716470777986,Footlong.Content.ItemRoundDef,,_displayName,7.62x54mmR Frangible,7.62x54mmR 易碎弹
+footlong.base,-5824132716470777986,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-5812869504505008382,Footlong.FacilityBiome,FBiome_Bunker,displayName,Bunker,地堡
+footlong.base,-5799542685959476485,Footlong.Content.ItemSpawnerFolder,BipodAttachments,_name,Bipod Attachments,两脚架配件
+footlong.base,-5797586974766144679,Footlong.NPCIdentity,ID_HoardingMeat,_name,Hoarding Meat,囤积肉
+footlong.base,-5787691551216963114,Footlong.Content.ItemSpawnerDef,,_itemName,Mosin 3.5x21mm PU Scope,莫辛 3.5x21mm PU 光学瞄准镜
+footlong.base,-5782163002102653761,Footlong.Content.ItemSpawnerDef,,_itemName,Lemon Rail Charm,柠檬导轨挂饰
+footlong.base,-5763906956519866462,Footlong.WorkOrderProcTemplate,WOT_Handymaid_SosigAmmo,templateName,Handymaid: Sosig Ammo,汉迪勤务：烤肠弹药
+footlong.base,-5751486347422489483,Footlong.Content.ScopeReticle,ScopeReticle_ACOG_M150_556,_displayName,M150 Chevron 5.56,M150 5.56 尖顶分划
+footlong.base,-5746207161024798783,Footlong.Content.ItemSpawnerDef,,_itemName,.577/450 Martini-Henry Mk2 LRN,.577/450 马提尼-亨利 Mk2 圆头铅弹
+footlong.base,-5729297737476991885,Footlong.Content.ItemSpawnerDef,,_itemName,AK 40rd 6L33 Bakelite Magazine,AK 40发 6L33 电木弹匣
+footlong.base,-5722165847338778490,Footlong.WorkOrderDefinition,wo_005_investigate,workOrderData.workOrderName,Investigate,展开调查
+footlong.base,-5722165847338778490,Footlong.WorkOrderDefinition,wo_005_investigate,workOrderData.objectives[0].objectiveName,Talk to your Supervisor,与你的主管交谈
+footlong.base,-5716940395080186685,Footlong.Content.ItemRoundDef,,_displayName,20 Gauge 2¾ #00 Buck,"20号 2¾"" #00 鹿弹"
+footlong.base,-5716940395080186685,Footlong.Content.ItemRoundDef,,_shortName,2¾ #00 Buck,"2¾"" #00 鹿弹"
+footlong.base,-5701733243463608145,Footlong.Content.ItemSpawnerFolder,DecorativeAttachments,_name,Decorative Attachments,装饰性配件
+footlong.base,-5677085389291635567,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_Frangible,_displayName,Frangible,易碎材质
+footlong.base,-5649864358739544629,Footlong.Content.ItemSpawnerDef,,_itemName,5.7x28mm Frangible,5.7x28mm 易碎弹
+footlong.base,-5646762422138329262,Footlong.Content.ItemSpawnerDef,,_itemName,Hatchet,手斧
+footlong.base,-5646586685513597779,Footlong.Content.ItemSpawnerFolder,Shotgun,_name,Shotgun,霰弹枪
+footlong.base,-5631340496598178379,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. 300gr +P JHP,.45-70 Govt. 300gr +P 被甲空尖弹
+footlong.base,-5631340496598178379,Footlong.Content.ItemRoundDef,,_shortName,300gr JHP +P,300gr 空尖弹 +P
+footlong.base,-5628740563479794394,Footlong.Content.ItemSpawnerDef,,_itemName,Document Binder Medium,中型文件夹
+footlong.base,-5625819749331342204,Footlong.WorkOrderProcTemplate,WOT_HandyCraftBreechloaders,templateName,Handycraft: Breechloaders,汉迪手造：后装枪
+footlong.base,-5614450647051622662,Footlong.Content.ItemRoundDef,,_displayName,7.62x51mm M118LR Match FMJ,7.62x51mm M118LR 竞赛级全金属被甲弹
+footlong.base,-5614450647051622662,Footlong.Content.ItemRoundDef,,_shortName,M118LR,M118LR 竞赛弹
+footlong.base,-5587471070927420216,Footlong.Content.ScannableDef,Scannable_Terminal_Vendo,displayName,VendO,VendO 售货机
+footlong.base,-5577053441789546021,Footlong.Content.ItemSpawnerDef,,_itemName,Target Stand Plate Rack,钢板靶支架
+footlong.base,-5577053441789546021,Footlong.Content.ItemSpawnerDef,,_description,A handy steel rack to place your plate targets on.,实用的钢制靶架，可用来摆放你的圆盘靶。
+footlong.base,-5531137297722418750,Footlong.Content.ItemSpawnerDef,,_itemName,Mustard Container Large,大型芥末酱罐
+footlong.base,-5522454051931773397,Footlong.Content.ItemSpawnerFolder,Wearables,_name,Wearables,穿戴装备
+footlong.base,-5512343483566390152,Footlong.Content.ItemSpawnerDef,,_itemName,Simple Gun,简易枪
+footlong.base,-5510129981797266094,Footlong.WorkOrderDefinition,wo_006_helpyournewfriend,workOrderData.workOrderName,Help your new Friend,帮助你的新朋友
+footlong.base,-5510129981797266094,Footlong.WorkOrderDefinition,wo_006_helpyournewfriend,workOrderData.objectives[0].objectiveName,Place hand on Hand Terminal,将手放在手部终端上
+footlong.base,-5506796616588807332,Footlong.Content.RoundTypeDef,RoundType_16Gauge,_displayName,"16 Gauge 2¾""","16号 2¾"""
+footlong.base,-5488136526536738094,Footlong.Content.ItemSpawnerFolder,FusedExplosive,_name,Fused Explosive,引信爆炸物
+footlong.base,-5464117233333405028,Footlong.Content.ItemSpawnerDef,,_itemName,.50 Remington Black Powder Frangible,.50 雷明顿黑火药易碎弹
+footlong.base,-5457118910504995977,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig M1014 Suppressed,烤肠枪 M1014（消音）
+footlong.base,-5435503990973829714,Footlong.Content.ItemSpawnerDef,,_itemName,Magma-45K Suppressor,Magma-45K 消音器
+footlong.base,-5429985366156970982,Footlong.Content.ItemSpawnerDef,,_itemName,Mosin M91/30 PU,莫辛 M91/30 PU
+footlong.base,-5424735028592797222,Footlong.Content.RoundTypeDef,RoundType_50BMG,_displayName,.50 BMG,.50 BMG
+footlong.base,-5421116298594878968,Footlong.Content.ItemSpawnerDef,,_itemName,KM4 Flash Hider,KM4 消焰器
+footlong.base,-5376036563382304148,Footlong.Content.ItemSpawnerDef,,_itemName,9mm Belgian LRN,9mm 比利时圆头铅弹
+footlong.base,-5369207711589136573,Footlong.Content.AreaDef,BunkerBathroom,_displayName,Bunker Bathroom,地堡盥洗室
+footlong.base,-5368594453500440782,Footlong.Content.ItemSpawnerDef,,_itemName,M24A2 Magazine,M24A2 弹匣
+footlong.base,-5365784465292959046,Footlong.WorkOrderProcTemplate,WOT_StockKitchen,templateName,Stock Kitchen,补充厨房物资
+footlong.base,-5356931841316035790,Footlong.Content.ItemRoundDef,,_displayName,.577/450 Martini-Henry Frangible,.577/450 马提尼-亨利易碎弹
+footlong.base,-5356931841316035790,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-5335291658570914382,Footlong.Content.ItemSpawnerDef,,_itemName,16 Gauge 2¾ #4 Shot,"16号 2¾"" #4 鸟弹"
+footlong.base,-5292533712744150542,Footlong.Content.ItemSpawnerDef,,_itemName,Bookish Glasses,书卷气眼镜
+footlong.base,-5268479748771795585,Footlong.WorkOrderDefinition,wo_fieldrearmament,workOrderData.workOrderName,Field Rearmament,战地重整军备
+footlong.base,-5268479748771795585,Footlong.WorkOrderDefinition,wo_fieldrearmament,workOrderData.description,Craft a gun & a magazine & ammo in Bunker Biome,在地堡生态区内制造一把枪、一个弹匣及弹药
+footlong.base,-5264111128395520453,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling Mk4 L2A3,斯特林 Mk4 L2A3
+footlong.base,-5243739653700346903,Footlong.FacilityLoadout,FLoadout_1_Maintenance,displayName,Maintenance,维护
+footlong.base,-5243739653700346903,Footlong.FacilityLoadout,FLoadout_1_Maintenance,description,For when the machines fight back.,专为机器造反时准备。
+footlong.base,-5241010781463304118,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_TungstenCarbide,_displayName,Tungsten Carbide,碳化钨
+footlong.base,-5217323459704241326,Footlong.Content.ItemSpawnerFolder,Magnifier,_name,Magnifier,倍率镜
+footlong.base,-5214471972206804143,Footlong.Content.MountTypeDef,MountType_QDMuzzle_51T,_displayName,T51 QD Suppressor,T51 快拆消音器接口
+footlong.base,-5208259448874966454,Footlong.Content.ItemSpawnerFolder,MediumMachineGun,_name,Medium Machine Gun,中型机枪
+footlong.base,-5193070039205552095,Footlong.Content.ItemSpawnerDef,,_itemName,Gun Nut,“枪迷”坚果挂饰
+footlong.base,-5178846005915130854,Footlong.Content.ScannableDef,Scannable_Robot_SecWeenie,displayName,Security Weenie,安保小香肠机
+footlong.base,-5176100933056491050,Footlong.Content.ScannableDef,Scannable_Sosig_Greydog_Fast,displayName,Fast Greydog,迅捷灰狗烤肠兵
+footlong.base,-5171603170340688928,Footlong.Content.ItemSpawnerDef,,_itemName,Noclip Gun,穿墙枪
+footlong.base,-5159619423239403332,Footlong.Content.ItemSpawnerDef,,_itemName,ACOS RM35 Mount,ACOS RM35 转接座
+footlong.base,-5157914623227509733,Footlong.Content.ItemSpawnerFolder,MLOKAdapter,_name,MLOK Adapter,MLOK 转接座
+footlong.base,-5149627190510608455,Footlong.WorkOrderProcTemplate,WOT_ShockAndOffal,templateName,Shock And Offal,震慑与下水
+footlong.base,-5109856430255661218,Footlong.Content.ScannableDef,Scannable_StatusEffect_Network,displayName,Network Powerup,网络强化道具
+footlong.base,-5107194683426098206,Footlong.Content.SosigProfile,SProfile_AlertResponse_Medic,displayName,Alert Response Medic,警报响应医疗兵
+footlong.base,-5106313348789906992,Footlong.Content.ItemSpawnerFolder,Sight,_name,Sight,瞄具
+footlong.base,-5094271518032167853,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Despawn Gun,烤肠兵清除枪
+footlong.base,-5073274548819000834,Footlong.Content.ItemSpawnerDef,,_itemName,Pop Steel Target Classic,经典自动复位钢靶
+footlong.base,-5070641798965278933,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Meat 150mm,弹道测试块：肉块靶 150mm
+footlong.base,-5031680470342395087,Footlong.Content.ItemRoundDef,,_displayName,16 Gauge 2¾ Lead Slug,"16号 2¾"" 铅独头弹"
+footlong.base,-5031680470342395087,Footlong.Content.ItemRoundDef,,_shortName,2¾ Lead Slug,"2¾"" 铅独头弹"
+footlong.base,-4997871596414992748,Footlong.Content.ScopeReticle,ScopeReticle_VRZ_V2MOA,_displayName,V2 MOA,V2 MOA 分划
+footlong.base,-4957872582314383633,Footlong.Content.ItemSpawnerDef,,_itemName,K 600m Rear Sight,K式 600m 照门
+footlong.base,-4925437370407459613,Footlong.Content.ItemSpawnerFolder,RiserExtender,_name,Riser / Extender,增高座 / 延伸座
+footlong.base,-4919108406424958737,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x51mm M80 FMJ,7.62x51mm M80 全金属被甲弹
+footlong.base,-4914566077954286715,Footlong.Content.ItemSpawnerFolder,Rounds,_name,Rounds,弹药
+footlong.base,-4901901134420091419,Footlong.WorkOrderProcTemplate,WOT_IntroHandyCrafts,templateName,Intro Handycrafts,汉迪手造入门
+footlong.base,-4899582568797654056,Footlong.Content.RoundTypeDef,RoundType_762x42mmR,_displayName,7.62x42mmR,7.62x42mmR
+footlong.base,-4894519848794820795,Footlong.Content.ItemSpawnerDef,,_itemName,Rail Extender Long,加长导轨延伸座
+footlong.base,-4883605326032466144,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm BZ API,7.62x39mm BZ 穿甲燃烧弹
+footlong.base,-4865489039340570916,Footlong.Content.ScannableDef,Scannable_Facility_Grinder,displayName,Grinder,撤离粉碎台
+footlong.base,-4862012051692946395,Footlong.Content.SceneDef,ProvingGrounds,_name,Proving Grounds,试炼场
+footlong.base,-4862012051692946395,Footlong.Content.SceneDef,ProvingGrounds,_description,Shooting range and obstacle course,射击靶场与障碍训练场
+footlong.base,-4852592871273190543,Footlong.Content.RoundTypeDef,RoundType_32ACP,_displayName,.32 ACP,.32 ACP
+footlong.base,-4820014541782359277,Footlong.Content.RoundTypeDef,RoundType_75x55mmSwiss,_displayName,7.5x55mm Swiss,7.5x55mm 瑞士步枪弹
+footlong.base,-4798934848184852564,Footlong.Content.ItemSpawnerFolder,HandGrenade,_name,Hand Grenade,手榴弹
+footlong.base,-4776607979618858574,Footlong.Content.ItemSpawnerFolder,SemiAutomaticRifle,_name,Semi Automatic Rifle,半自动步枪
+footlong.base,-4771821692300806815,Footlong.Content.ItemSpawnerFolder,GrenadeLauncher,_name,Grenade Launcher,榴弹发射器
+footlong.base,-4769905559257377549,Footlong.Content.MountTypeDef,1913RailMount,_displayName,1913 Rail,1913 导轨
+footlong.base,-4766117580966543237,Footlong.WorkOrderProcObjective,WOO_GiveBackpacksToForeMeat,objectiveName,Retrieve Backpacks,回收背包
+footlong.base,-4730568108659873603,Footlong.Content.ScopeReticle,ScopeReticle_ACOG_Donut_556,_displayName,Donut 5.56,5.56 圆环分划
+footlong.base,-4726198815038705341,Footlong.Content.RoundTypeDef,RoundType_765x25mmBorchardt,_displayName,7.65x25mm Borchardt,7.65x25mm 博查特
+footlong.base,-4687711855540023716,Footlong.Content.ItemRoundDef,,_displayName,.38 Special 125gr JHP,.38 Special 125gr 被甲空尖弹
+footlong.base,-4687711855540023716,Footlong.Content.ItemRoundDef,,_shortName,125gr JHP,125gr 空尖弹
+footlong.base,-4686788685727614097,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_FMJ,_displayName,Full Metal Jacket,全金属被甲
+footlong.base,-4682748159853771811,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Wood 24mm,弹道测试块：木板 24mm
+footlong.base,-4673580199593497865,Footlong.Content.ItemSpawnerDef,,_itemName,Regulator,稳压器
+footlong.base,-4665178443761549305,Footlong.Content.ItemSpawnerDef,,_itemName,Juice Glass,果汁杯
+footlong.base,-4651492189525991681,Footlong.Content.ItemSpawnerDef,,_itemName,Pop Steel Plate 20cm,自动复位圆盘钢靶 20cm
+footlong.base,-4651492189525991681,Footlong.Content.ItemSpawnerDef,,_description,"A circular, 20cm diameter steel plate on a self-resetting base.",安装在自动复位底座上的直径 20cm 圆形钢板靶。
+footlong.base,-4641487129301178838,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Deagle,烤肠枪 沙鹰
+footlong.base,-4635191959698272938,Footlong.Content.GameModeDef,Hub,_displayName,Hub,枢纽基地
+footlong.base,-4632225752948900638,Footlong.FacilityLoadout,FLoadout_2_Sentry,displayName,Sentry,哨卫
+footlong.base,-4632225752948900638,Footlong.FacilityLoadout,FLoadout_2_Sentry,description,"Slow is smooth, smooth is fast",慢即是顺，顺即是快
+footlong.base,-4564553416622907958,Footlong.Content.ItemSpawnerDef,,_itemName,Meat Chunk Large,大肉块
+footlong.base,-4559025574429918411,Footlong.Content.RoundTypeDef,RoundType_12Gauge_2_75_Inch,_displayName,"12 Gauge 2¾""","12号 2¾"""
+footlong.base,-4517510753679830761,Footlong.WorkOrderDefinition,wo_014_enterthefacility,workOrderData.workOrderName,Enter The Facility,进入设施
+footlong.base,-4517510753679830761,Footlong.WorkOrderDefinition,wo_014_enterthefacility,workOrderData.description,Something weird is going on in the facility. Enter it via the Hub.,设施里似乎出了什么怪事。从枢纽基地进入设施。
+footlong.base,-4517510753679830761,Footlong.WorkOrderDefinition,wo_014_enterthefacility,workOrderData.objectives[0].objectiveName,Enter The Facility,进入设施
+footlong.base,-4511578944183433219,Footlong.Content.RoundTypeDef,RoundType_22Short,_displayName,.22 Short,.22 Short
+footlong.base,-4489113837088157299,Footlong.Content.StatusEffectDef,Slowmo,_displayName,Slowmo,慢动作
+footlong.base,-4472123626197999254,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_M855,_displayName,Mild Steel Core,低碳钢芯
+footlong.base,-4468837342028589495,Footlong.Content.ScannableDef,Scannable_Facility_AlarmLight,displayName,Alarm Light,警报灯
+footlong.base,-4464400973546631051,Footlong.Content.ScannableDef,Scannable_StatusEffect_Cleanse,displayName,Cleanse Powerup,净化强化道具
+footlong.base,-4416303476615284089,Footlong.Content.RoundTypeDef,RoundType_28Gauge,_displayName,28 Gauge 2 3/4 Inch,"28号 2¾"""
+footlong.base,-4413028388835476484,Footlong.Content.ScannableDef,Scannable_Terminal_InVentO,displayName,InVentO,InVentO
+footlong.base,-4403592576972626799,Footlong.Content.ItemSpawnerFolder,DestructiveTarget,_name,Destructive Target,可破坏靶标
+footlong.base,-4391481419670875499,Footlong.WorkOrderDefinition,wo_008_shootypassword,workOrderData.workOrderName,Shooty Password,开枪输密码
+footlong.base,-4391481419670875499,Footlong.WorkOrderDefinition,wo_008_shootypassword,workOrderData.description,Go to the Password Range and enter the password 42069,前往密码靶场并输入密码 42069
+footlong.base,-4391481419670875499,Footlong.WorkOrderDefinition,wo_008_shootypassword,workOrderData.objectives[0].objectiveName,Range Password: 4 2 0 6 9,靶场密码：4 2 0 6 9
+footlong.base,-4391481419670875499,Footlong.WorkOrderDefinition,wo_008_shootypassword,workOrderData.objectives[1].objectiveName,Shoot the Password Sequence: 4 2 0 6 9,按顺序射击密码数字：4 2 0 6 9
+footlong.base,-4391481419670875499,Footlong.WorkOrderDefinition,wo_008_shootypassword,workOrderData.objectives[2].objectiveName,Go to the Password Range,前往密码靶场
+footlong.base,-4389003469159325279,Footlong.Content.ItemSpawnerFolder,RemoteExplosive,_name,Remote Explosive,遥控爆炸物
+footlong.base,-4372064480114385746,Footlong.Content.ItemSpawnerDef,,_itemName,.455 Webley Frangible,.455 Webley 易碎弹
+footlong.base,-4358179012443711205,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 Classic,R10/22 经典型
+footlong.base,-4346809243267558807,Footlong.Content.ItemSpawnerDef,,_itemName,Model 95 Derringer,Model 95 德林杰袖珍手枪
+footlong.base,-4327658821199624580,Footlong.Content.ScannableDef,Scannable_Facility_SecurityTurret,displayName,Turret,安保炮塔
+footlong.base,-4301373681533103134,Footlong.Content.ItemSpawnerDef,,_itemName,Capacitor Bank,电容器组
+footlong.base,-4291029102116176553,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig AA12,烤肠枪 AA12
+footlong.base,-4268663627469814731,Footlong.Content.ItemSpawnerDef,,_itemName,B51 Flash Hider,B51 消焰器
+footlong.base,-4262161422685835319,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_4MOA,_displayName,4 MOA Dot,4 MOA 光点
+footlong.base,-4251479069998370223,Footlong.Content.ItemSpawnerFolder,Revolver,_name,Revolver,转轮手枪
+footlong.base,-4241256903588477349,Footlong.Content.ItemSpawnerDef,,_itemName,Kitchen Knife,菜刀
+footlong.base,-4236588821727270892,Footlong.Content.ItemSpawnerDef,,_itemName,.22 Hornet M65 FMJ,.22 Hornet M65 全金属被甲弹
+footlong.base,-4211381272938368466,Footlong.Content.RoundContainerTypeDef,RC_Magazine_STANAGM16,_displayName,STANAG M16,STANAG M16
+footlong.base,-4207511772995428847,Footlong.Content.ItemSpawnerFolder,GrenadeRound,_name,Grenade Round,榴弹弹药
+footlong.base,-4207235067695792271,Footlong.Content.ItemSpawnerDef,,_itemName,AK 10rd Stamped Magazine,AK 10发冲压弹匣
+footlong.base,-4203412226095455183,Footlong.WorkOrderProcTemplate,WOT_Fetch,templateName,Fetch,跑腿取物
+footlong.base,-4191014940903730963,Footlong.Content.ItemSpawnerDef,,_itemName,Pocket Knife,折刀
+footlong.base,-4184634842630491537,Footlong.Content.ItemSpawnerDef,,_itemName,Scorpion-LPA Front Sight,Scorpion-LPA 准星
+footlong.base,-4154883438136325226,Footlong.WorkOrderProcObjective,WOO_RecycleSosigguns,objectiveName,Recycle Sosiguns,回收烤肠枪
+footlong.base,-4145442235036495591,Footlong.Content.ItemSpawnerDef,,_itemName,Rail Axis Tilt Forward,导轨前倾转接座
+footlong.base,-4144615220987025677,Footlong.Content.ItemSpawnerDef,,_itemName,Hair Clippers,电推剪
+footlong.base,-4133030554488879407,Footlong.Content.ItemSpawnerFolder,Hat,_name,Hat,帽子
+footlong.base,-4129693210094373703,Footlong.Content.ItemSpawnerDef,,_itemName,Rusted Horseshoe,生锈马蹄铁
+footlong.base,-4116644817390231008,Footlong.Content.ItemSpawnerDef,,_itemName,Face Shield,防护面罩
+footlong.base,-4112329064254593764,Footlong.Content.ItemSpawnerFolder,LeverActionShotgun,_name,Lever Action Shotgun,杠杆式霰弹枪
+footlong.base,-4104629352950234420,Footlong.Content.ItemSpawnerFolder,MuzzleBrake,_name,Muzzle Brake,枪口制退器
+footlong.base,-4100777701739683776,Footlong.Content.SceneDef,Hub,_name,Hub,枢纽基地
+footlong.base,-4100777701739683776,Footlong.Content.SceneDef,Hub,_description,Main Menu,主菜单
+footlong.base,-4094268256559929876,Footlong.Content.RoundContainerTypeDef,RC_Speedloader_38_357_6round,_displayName,.38/.357 6-round Speedloader,.38/.357 6发快速装弹器
+footlong.base,-4092574748284799985,Footlong.Content.ItemSpawnerDef,,_itemName,KnitNight Glasses,KnitNight 眼镜
+footlong.base,-4081067124920747177,Footlong.Content.ItemSpawnerDef,,_itemName,Horseshoe,马蹄铁
+footlong.base,-4079598771541811487,Footlong.Content.ItemSpawnerDef,,_itemName,SOL .22 Rimfire Suppressor,SOL .22 边缘发火消音器
+footlong.base,-4065979241889927314,Footlong.Content.ItemSpawnerDef,,_itemName,.45 ACP 230gr JHP +P,.45 ACP 230gr 被甲空尖弹 +P
+footlong.base,-4039405150178973173,Footlong.Content.ItemSpawnerDef,,_itemName,K Rail Cover (4-Rib),K式导轨护片（4肋）
+footlong.base,-4027173660012473004,Footlong.Content.SosigProfile,SProfile_Greydog_Basic_Melee_Onboarding,displayName,Greydog,灰狗烤肠兵
+footlong.base,-4011410918278856729,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR 40gr LRN,.22LR 40gr 圆头铅弹
+footlong.base,-4003765818722566463,Footlong.Content.ItemSpawnerDef,,_itemName,M3 Trench Knife,M3 战壕刀
+footlong.base,-3996760434110300228,Footlong.Content.RoundTypeDef,RoundType_357Sig,_displayName,.357 Sig,.357 Sig
+footlong.base,-3994748885016159385,Footlong.Content.ItemSpawnerDef,,_itemName,Beer Mug,啤酒杯
+footlong.base,-3980892072233182155,Footlong.WorkOrderProcTemplate,WOT_HandyCraftGrenades,templateName,Handycraft: Grenades,汉迪手造：手榴弹
+footlong.base,-3962047627765500676,Footlong.Content.ItemSpawnerFolder,Torso,_name,Torso,躯干
+footlong.base,-3960777280090447866,Footlong.Content.ItemSpawnerDef,,_itemName,Ruuso Backpack,Ruuso 背包
+footlong.base,-3907032875850204610,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR 40gr LRN Tracer,.22LR 40gr 圆头铅曳光弹
+footlong.base,-3895269562827962329,Footlong.Content.ItemRoundDef,,_displayName,.338 Lapua Magnum 248gr AP,.338 Lapua Magnum 248gr 穿甲弹
+footlong.base,-3895269562827962329,Footlong.Content.ItemRoundDef,,_shortName,248gr AP,248gr 穿甲弹
+footlong.base,-3863346317042743257,Footlong.Content.ItemSpawnerDef,,_itemName,.338 Lapua Magnum 248gr AP,.338 Lapua Magnum 248gr 穿甲弹
+footlong.base,-3857764761159802003,Footlong.Content.ItemSpawnerDef,,_itemName,Hair Dryer,吹风机
+footlong.base,-3851560420144171756,Footlong.Content.ItemSpawnerDef,,_itemName,NSun Slim Laser,NSun 超薄激光指示器
+footlong.base,-3834013525412245475,Footlong.Content.ItemSpawnerDef,,_itemName,RGO Grenade,RGO 手榴弹
+footlong.base,-3833100305531251435,Footlong.Content.ItemSpawnerDef,,_itemName,S9R Derringer,S9R 德林杰袖珍手枪
+footlong.base,-3830702190150566435,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nanite Sledge,烤肠兵纳米大锤
+footlong.base,-3829836076719482572,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74 30rd 6L20 Bakelite Magazine,AK-74 30发 6L20 电木弹匣
+footlong.base,-3828695188097323358,Footlong.Content.ItemSpawnerDef,,_itemName,RSR-303M AK Adapter Lower,RSR-303M AK 下部转接座
+footlong.base,-3825076871812158240,Footlong.WorkOrderProcObjective,WOO_CraftModernGunsInFacility,objectiveName,Craft Modern Guns In The Facility,在设施内制造现代枪械
+footlong.base,-3811566470329411703,Footlong.Content.SosigProfile,SProfile_Containment_Ranger,displayName,Containment Ranger,收容区游骑兵
+footlong.base,-3800758647446026123,Footlong.Content.ItemSpawnerDef,,_itemName,"Ballistic Block Drywall 1/2""","弹道测试块：石膏板 1/2"""
+footlong.base,-3760334557324431646,Footlong.Content.PlayerArmorDef,PlayerArmorDef_Armor_RF2,_displayName,RF2 Hard Armor,RF2 硬质防弹护甲
+footlong.base,-3750220947726125760,Footlong.Content.SosigProfile,SProfile_AlertResponse_Range,displayName,Alert Response Ranger,警报响应游骑兵
+footlong.base,-3736752751470348588,Footlong.Content.ReflexSightReticle,ReflexReticle_OKP7CircleDot,_displayName,Circle Dot,圆环光点
+footlong.base,-3735861078648234886,Footlong.Content.ItemSpawnerDef,,_itemName,Standing Bullseye Small,小型立式环靶
+footlong.base,-3730929624124196027,Footlong.Content.ItemSpawnerDef,,_itemName,5.7x28mm L191 AP Tracer,5.7x28mm L191 穿甲曳光弹
+footlong.base,-3729666003840419465,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig M870,烤肠枪 M870
+footlong.base,-3725440190691919313,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm M67 FMJ,7.62x39mm M67 全金属被甲弹
+footlong.base,-3666177811914010032,Footlong.Content.ItemSpawnerDef,,_itemName,STANAG Polymag 10rd,STANAG 聚合物弹匣 10发
+footlong.base,-3641252367785984650,Footlong.Content.ItemSpawnerDef,,_itemName,Synthcoil,合成线圈
+footlong.base,-3615558176215043659,Footlong.Content.ItemSpawnerDef,,_itemName,.22 Hornet M196 FMJ Tracer,.22 Hornet M196 全金属被甲曳光弹
+footlong.base,-3606526676653262236,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 2¾ #00 Buck,"12号 2¾"" #00 鹿弹"
+footlong.base,-3606526676653262236,Footlong.Content.ItemRoundDef,,_shortName,2¾ #00 Buck,"2¾"" #00 鹿弹"
+footlong.base,-3604467122125507684,Footlong.Content.ItemSpawnerDef,,_itemName,Stabilizer,稳定器
+footlong.base,-3602959103879867003,Footlong.Content.ItemSpawnerDef,,_itemName,Utility Chest Rig,通用战术胸挂
+footlong.base,-3588342376025979834,Footlong.Content.RoundTypeDef,RoundType_300Blackout,_displayName,.300 BLK,.300 BLK
+footlong.base,-3578287503051369524,Footlong.Content.ItemSpawnerDef,,_itemName,STANAG BBnB PentaMag 50rd,STANAG BBnB 五联弹匣 50发
+footlong.base,-3564043552340975609,Footlong.Content.ItemSpawnerDef,,_itemName,Hot Dog Rail Charm,热狗导轨挂饰
+footlong.base,-3558741125845380443,Footlong.Content.ItemSpawnerDef,,_itemName,.22 Hornet Frangible,.22 Hornet 易碎弹
+footlong.base,-3538682326528249443,Footlong.FacilityLoadout,FLoadout_3_Naked,displayName,Naked,裸装
+footlong.base,-3538682326528249443,Footlong.FacilityLoadout,FLoadout_3_Naked,description,"No extra equipment.
+","无任何额外装备。
+"
+footlong.base,-3523092894317997372,Footlong.Content.ItemSpawnerDef,,_itemName,Texas Star Spinner - 6,德州之星旋转靶（6靶）
+footlong.base,-3523092894317997372,Footlong.Content.ItemSpawnerDef,,_description,A spinning Texas Star carrying 6 plates that detach when hit.,带有 6 块靶片的旋转德州之星靶架，靶片被击中后会脱落。
+footlong.base,-3491333119595166899,Footlong.Content.ItemSpawnerFolder,MuzzleLoadingRifle,_name,Muzzle Loading Rifle,前装步枪
+footlong.base,-3490378417996617234,Footlong.Content.RoundTypeDef,RoundType_45LongColt,_displayName,.45 Long Colt,.45 Long Colt
+footlong.base,-3464606329265016205,Footlong.Content.ItemRoundDef,,_displayName,.500 S&W Magnum Frangible,.500 S&W Magnum 易碎弹
+footlong.base,-3464606329265016205,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-3462300939433040352,Footlong.Content.ScannableDef,Scannable_StatusEffect_DamageResistance,displayName,Damage Resistance Powerup,伤害抗性强化道具
+footlong.base,-3452051099556226038,Footlong.Content.StatusEffectDef,MuscleMeat,_displayName,Muscle Meat,肌肉猛肉
+footlong.base,-3450497487826947461,Footlong.Content.ItemSpawnerDef,,_itemName,K Rail Cover (9-Rib),K式导轨护片（9肋）
+footlong.base,-3446144660612947632,Footlong.Content.ReflexSightReticle,ReflexReticle_HSCircleDot,_displayName,Circle-Dot,圆环光点
+footlong.base,-3425775433314139999,Footlong.Content.ItemSpawnerDef,,_itemName,K Rail Cover (6-Rib),K式导轨护片（6肋）
+footlong.base,-3377786702269086151,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Mk17,烤肠枪 Mk17
+footlong.base,-3368074031970308801,Footlong.NPCIdentity,ID_PocketMeat,_name,Pocket Meat,口袋肉
+footlong.base,-3366695551168444129,Footlong.Content.StatusEffectDef,Healing,_displayName,Healing,治疗
+footlong.base,-3354769894735288006,Footlong.Content.ItemRoundDef,,_displayName,.22WMR Frangible,.22WMR 易碎弹
+footlong.base,-3354769894735288006,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-3333564982602496972,Footlong.Content.ItemSpawnerDef,,_itemName,Screwdriver,螺丝刀
+footlong.base,-3331918982104705847,Footlong.Content.ItemSpawnerDef,,_itemName,Air Purifier,空气净化器
+footlong.base,-3300854389440051477,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm PS FMJ,7.62x39mm PS 全金属被甲弹
+footlong.base,-3300854389440051477,Footlong.Content.ItemRoundDef,,_shortName,PS,PS 钢芯弹
+footlong.base,-3296574933068401686,Footlong.Content.ItemSpawnerDef,,_itemName,Contender G2 Rail,竞争者 G2 导轨
+footlong.base,-3288407947405628229,Footlong.Content.ItemSpawnerDef,,_itemName,SRO Reflex Sight,SRO 反射式瞄具
+footlong.base,-3275207625194353139,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_3MOA,_displayName,3 MOA Dot,3 MOA 光点
+footlong.base,-3272836403659643104,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm Frangible,5.56x45mm 易碎弹
+footlong.base,-3253938359987159325,Footlong.Content.ItemSpawnerDef,,_itemName,.22 Short Frangible,.22 Short 易碎弹
+footlong.base,-3227922200946972807,Footlong.Content.RoundTypeDef,RoundType_3006Springfield,_displayName,.30-06 Springfield,.30-06 Springfield
+footlong.base,-3180649614680348237,Footlong.Content.ItemSpawnerFolder,FlashlightAttachments,_name,Flashlight Attachments,战术手电配件
+footlong.base,-3159076933654864484,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L3,3级安保卡
+footlong.base,-3157930775920113413,Footlong.Content.ItemSpawnerDef,,_itemName,.50 BMG M33 FMJ,.50 BMG M33 全金属被甲弹
+footlong.base,-3157493631389321606,Footlong.Content.ItemSpawnerFolder,Target,_name,Target,靶标
+footlong.base,-3156689416105070073,Footlong.Content.MountTypeDef,MountType_SVDOptic,_displayName,SVD Optic,SVD 瞄具座
+footlong.base,-3146986708127897312,Footlong.Content.MountTypeDef,MountType_GhostDRTopMount,_displayName,GhostDR Top Mount,GhostDR 顶部瞄具座
+footlong.base,-3141420977215992136,Footlong.Content.ItemSpawnerDef,,_itemName,.357 Magnum Frangible,.357 Magnum 易碎弹
+footlong.base,-3123757922236888013,Footlong.Content.RoundTypeDef,RoundType_38ACP,_displayName,.38 ACP,.38 ACP
+footlong.base,-3064879349425438630,Footlong.Content.ScannableDef,Scannable_Facility_LaserFieldHiSec,displayName,Hi-Sec Laser Field,高安保激光网
+footlong.base,-3050842466415921689,Footlong.Content.ItemSpawnerDef,,_itemName,Ignitor,点火器
+footlong.base,-3047801432718681712,Footlong.Content.GameModeDef,Challenges,_displayName,Challenges,挑战
+footlong.base,-3034085765425705124,Footlong.WorkOrderProcObjective,WOO_GiveHelmetsToForeMeat,objectiveName,Retrieve Helmets,回收头盔
+footlong.base,-3012977362913253124,Footlong.Content.ItemSpawnerDef,,_itemName,Tesr Backpack,Tesr 背包
+footlong.base,-2976311594933323495,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x54mmR T46 FMJ Tracer,7.62x54mmR T46 全金属被甲曳光弹
+footlong.base,-2957901886289129080,Footlong.WorkOrderDefinition,wo_013_sitrep,workOrderData.workOrderName,Sitrep,情况汇报
+footlong.base,-2957901886289129080,Footlong.WorkOrderDefinition,wo_013_sitrep,workOrderData.objectives[0].objectiveName,Report To The Foremeat,向领班肉报到
+footlong.base,-2919434887633186238,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR 32gr Hyper Velocity CPHP,.22LR 32gr 超高速镀铜空尖弹
+footlong.base,-2909300969720339606,Footlong.Content.RoundTypeDef,RoundType_55Boys,_displayName,.55 Boys,.55 Boys
+footlong.base,-2906956750752141774,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 Top Rail,R10/22 顶部导轨
+footlong.base,-2891926642306575728,Footlong.Content.ItemSpawnerDef,,_itemName,Light Eyepro,轻型护目镜
+footlong.base,-2888474015824203679,Footlong.Content.ItemSpawnerFolder,Sosig,_name,Sosig,烤肠兵
+footlong.base,-2874786613839697481,Footlong.Content.RoundTypeDef,RoundType_762x36mm,_displayName,7.62x36mm,7.62x36mm
+footlong.base,-2867063769945609864,Footlong.Content.ItemSpawnerDef,,_itemName,Mk46k Tan Foregrip,Mk46k 沙色前握把
+footlong.base,-2833673657872228073,Footlong.Content.ItemSpawnerDef,,_itemName,Veteran Tactical Belt,老兵战术腰带
+footlong.base,-2833293204695935472,Footlong.Content.ItemSpawnerFolder,Horseshoes,_name,Horseshoes,马蹄铁
+footlong.base,-2816450916787987485,Footlong.Content.ScopeReticle,ScopeReticle_ACOG_Triangle_556,_displayName,Donut 5.56,5.56 圆环分划
+footlong.base,-2800996264177768373,Footlong.Content.RoundTypeDef,RoundType_792x57mmMauser,_displayName,7.92x57mm Mauser,7.92x57mm 毛瑟
+footlong.base,-2791583318721862567,Footlong.Content.GameModeDef,Certifications,_displayName,Certifications,资格认证
+footlong.base,-2791437120232347950,Footlong.Content.ScannableDef,Scannable_Robot_ShriekerWeenie,displayName,Shrieker Weenie,尖啸小香肠机
+footlong.base,-2786007236305787031,Footlong.Content.ScannableDef,Scannable_Robot_DetonatorWeenie,displayName,Detonator Weenie,自爆小香肠机
+footlong.base,-2781878800339257603,Footlong.WorkOrderProcTemplate,WOT_PokeTheBear,templateName,Poke The Bear,捅马蜂窝
+footlong.base,-2779879111717615618,Footlong.Content.ItemSpawnerDef,,_itemName,Shield Capsule,护盾胶囊
+footlong.base,-2775177700422761979,Footlong.Content.ItemSpawnerDef,,_itemName,Tactical Hammer-Axe,战术锤斧
+footlong.base,-2750790773129735641,Footlong.Content.ItemSpawnerDef,,_itemName,"Ballistic Block Drywall 1/4""","石膏板弹道测试块 1/4"""
+footlong.base,-2750621659132581362,Footlong.Content.ItemRoundDef,,_displayName,5.45x39mm 7N40 AP,5.45x39mm 7N40 穿甲弹
+footlong.base,-2750621659132581362,Footlong.Content.ItemRoundDef,,_shortName,7N40 AP,7N40 穿甲弹
+footlong.base,-2743612086978747607,Footlong.Content.ItemSpawnerDef,,_itemName,LM8 Rear Sight,LM8 照门
+footlong.base,-2739528244501097119,Footlong.WorkOrderProcObjective,WOO_CraftInBunker_Powerups,objectiveName,Craft Powerups In The Bunker Biome,在地堡生态区制造强化道具
+footlong.base,-2729947353813457483,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. 300gr +P JHP,.45-70 Govt. 300gr +P 被甲空尖弹
+footlong.base,-2724234420938534401,Footlong.Content.RoundTypeDef,RoundType_41Short,_displayName,.41 Short,.41 短弹
+footlong.base,-2693764940725370874,Footlong.Content.ItemSpawnerDef,,_itemName,HPoint .380 8rd Magazine,HPoint .380 8发弹匣
+footlong.base,-2668065693044046021,Footlong.Content.ItemRoundDef,,_displayName,7.62x54mmR 7N37 BS AP,7.62x54mmR 7N37 BS 穿甲弹
+footlong.base,-2668065693044046021,Footlong.Content.ItemRoundDef,,_shortName,7N37 AP,7N37 穿甲弹
+footlong.base,-2667144729084101490,Footlong.Content.ScannableDef,Scannable_Robot_MeathackWeenie,displayName,Meathack Weenie,肉锯小香肠机
+footlong.base,-2650184636754622257,Footlong.WorkOrderDefinition,wo_qualification1,workOrderData.workOrderName,Qualification 1,资质考核 1
+footlong.base,-2650184636754622257,Footlong.WorkOrderDefinition,wo_qualification1,workOrderData.description,Complete a Certification,完成一项资格认证
+footlong.base,-2632604422212908861,Footlong.Content.RoundTypeDef,RoundType_58x42mm,_displayName,5.8x42mm,5.8x42mm
+footlong.base,-2631910480801168869,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 1¾ Lead Slug,12号 1¾英寸 铅独头弹
+footlong.base,-2631910480801168869,Footlong.Content.ItemRoundDef,,_shortName,1¾ Lead Slug,1¾英寸 铅独头弹
+footlong.base,-2627751128543504770,Footlong.Content.RoundTypeDef,RoundType_577_450MartiniHenry,_displayName,.577/450 Martini-Henry,.577/450 马蒂尼-亨利
+footlong.base,-2614135132687274850,Footlong.Content.ScannableDef,Scannable_Sosig_Greydog,displayName,Greydog,灰狗烤肠兵
+footlong.base,-2604300541696203503,Footlong.Content.ItemRoundDef,,_displayName,.32 ACP Frangible,.32 ACP 易碎弹
+footlong.base,-2604300541696203503,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-2591463282917133894,Footlong.WorkOrderDefinition,wo_006_2factorauthenticate,workOrderData.workOrderName,2-Factor Authenticate,双重身份验证
+footlong.base,-2591463282917133894,Footlong.WorkOrderDefinition,wo_006_2factorauthenticate,workOrderData.description,Placeholder description,占位说明
+footlong.base,-2591463282917133894,Footlong.WorkOrderDefinition,wo_006_2factorauthenticate,workOrderData.objectives[0].objectiveName,Place hand on Hand Terminal,将手放在手部终端上
+footlong.base,-2575980918338911183,Footlong.Content.ItemSpawnerDef,,_itemName,Cell Squottle Small,小号细胞液方瓶
+footlong.base,-2570801263905621995,Footlong.Content.PlayerArmorDef,PlayerArmorDef_Kevlar_HG1,_displayName,HG1 Soft Armor,HG1 软质护甲
+footlong.base,-2543527605022808481,Footlong.Content.RoundTypeDef,RoundType_410Bore,_displayName,.410 Bore 2 1/2 Inch,.410口径 2 1/2英寸
+footlong.base,-2453608213510890264,Footlong.Content.SosigProfile,SProfile_AlertResponse_Rifler,displayName,Alert Response Rifler,警报响应步枪烤肠兵
+footlong.base,-2448199925430107726,Footlong.Content.ItemSpawnerDef,,_itemName,Tactical Karambit,战术爪刀
+footlong.base,-2440430915995889392,Footlong.Content.ScannableDef,Scannable_Robot_HealerWeenie,displayName,Healer Weenie,治疗小香肠机
+footlong.base,-2435505297698162284,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion 20rd .32ACP Magazine,Škorpion .32ACP 20发弹匣
+footlong.base,-2404000424278966557,Footlong.Content.ItemRoundDef,,_displayName,.22 Short Frangible,.22 Short 易碎弹
+footlong.base,-2404000424278966557,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-2402853085064159258,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm T45 FMJ Tracer,7.62x39mm T45 全金属被甲曳光弹
+footlong.base,-2402853085064159258,Footlong.Content.ItemRoundDef,,_shortName,T45 Tracer,T45 曳光弹
+footlong.base,-2397967254447997885,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L6,6级安保卡
+footlong.base,-2383906980566719712,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Concrete 10mm,混凝土弹道测试块 10mm
+footlong.base,-2381521342350298248,Footlong.Content.ItemSpawnerDef,,_itemName,Scout Chest Rig,侦察胸挂
+footlong.base,-2380702846532179495,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nanite Knife,烤肠纳米短刀
+footlong.base,-2377953997085362147,Footlong.Content.ItemSpawnerFolder,PneumaticRound,_name,Pneumatic Round,气动弹药
+footlong.base,-2365314210510393868,Footlong.NPCIdentity,ID_TrackMeat,_name,Track Meat,田径肉
+footlong.base,-2343265104020978211,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_2_5MOA,_displayName,2.5 MOA Dot,2.5 MOA 红点
+footlong.base,-2342718736472327824,Footlong.Content.ItemSpawnerDef,,_itemName,Napkin Holder,餐巾架
+footlong.base,-2319396733523850908,Footlong.WorkOrderProcObjective,WOO_Kill_SecurityGuard,objectiveName,Clean Kill,利落击杀
+footlong.base,-2318022343293633238,Footlong.Content.ItemSpawnerFolder,Barrier,_name,Barrier,掩体护栏
+footlong.base,-2311374142509233833,Footlong.Content.ItemRoundDef,,_displayName,.22 Short 29gr LRN,.22 Short 29gr 铅圆头弹
+footlong.base,-2311374142509233833,Footlong.Content.ItemRoundDef,,_shortName,29gr LRN,29gr 铅圆头弹
+footlong.base,-2302829235541084745,Footlong.Content.ItemSpawnerFolder,Head,_name,Head,头部穿戴
+footlong.base,-2279376212011592988,Footlong.Content.ItemSpawnerDef,,_itemName,RMR High Mount,RMR 高脚镜座
+footlong.base,-2260535702524775214,Footlong.Content.ItemSpawnerDef,,_itemName,AKM,AKM
+footlong.base,-2234575708166701279,Footlong.Content.AreaDef,BunkerMiscRoom,_displayName,Bunker Room,地堡房间
+footlong.base,-2227824268853282671,Footlong.Content.ItemSpawnerDef,,_itemName,Old Gas Mask 2,旧式防毒面具 2
+footlong.base,-2224684556303498218,Footlong.Content.ItemSpawnerDef,,_itemName,SF 4 Prong Flash Hider,SF 四叉消焰器
+footlong.base,-2220596125854173023,Footlong.WorkOrderDefinition,wo_aFirstBaseUpgrade,workOrderData.workOrderName,A First Base Upgrade,首次基地升级
+footlong.base,-2220596125854173023,Footlong.WorkOrderDefinition,wo_aFirstBaseUpgrade,workOrderData.description,Purchase Anything In UpgradR,在 UpgradR 中购买任意升级项
+footlong.base,-2217611097369739734,Footlong.Content.RoundContainerTypeDef,RC_Magazine_AK74,_displayName,AK-74,AK-74
+footlong.base,-2204622247005416280,Footlong.Content.ItemSpawnerDef,,_itemName,MegaDot Panner Reflex Sight,MegaDot 全景反射式瞄具
+footlong.base,-2201106566530158343,Footlong.Content.ItemSpawnerDef,,_itemName,Pop Steel Target Pepper,佩珀倒地钢靶
+footlong.base,-2194916232574031084,Footlong.Content.ItemSpawnerDef,,_itemName,SFRC 5.56mm Suppressor,SFRC 5.56mm 消音器
+footlong.base,-2187336379941623259,Footlong.Content.ItemRoundDef,,_displayName,20 Gauge 2¾ Frangible #00 Buck,20号 2¾英寸 #00 易碎鹿弹
+footlong.base,-2187336379941623259,Footlong.Content.ItemRoundDef,,_shortName,2¾ Frangible #00 Buck,2¾英寸 #00 易碎鹿弹
+footlong.base,-2184212080191249885,Footlong.WorkOrderProcObjective,WOO_CraftAmmoInFacility,objectiveName,Craft Ammo In The Facility,在设施中制造弹药
+footlong.base,-2175606875360116992,Footlong.Content.ItemSpawnerDef,,_itemName,Actuator,作动器
+footlong.base,-2175404115258611244,Footlong.Content.PlayerArmorDef,PlayerArmorDef_Armor_RF1,_displayName,RF1 Hard Armor,RF1 硬质护甲
+footlong.base,-2156868602580619235,Footlong.Content.ItemSpawnerDef,,_itemName,Modern 1911,现代型 1911
+footlong.base,-2128513963938917658,Footlong.Content.ItemSpawnerDef,,_itemName,Cogbox,齿轮箱
+footlong.base,-2078491257607085019,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Aluminum 20mm,铝制弹道测试块 20mm
+footlong.base,-2068336851344113954,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm 7BT4 AP Tracer,5.45x39mm 7BT4 穿甲曳光弹
+footlong.base,-2065265002452205305,Footlong.Content.ItemSpawnerFolder,MeleeWeapons,_name,Melee Weapons,近战武器
+footlong.base,-2038507430627139160,Footlong.Content.MountTypeDef,MuzzleThreaded_Shotgun_12Gauge,_displayName,12 Gauge Choke,12号霰弹枪喉缩
+footlong.base,-2030969377265566312,Footlong.Content.ItemSpawnerDef,,_itemName,Texas Star Spinner - 4,德州之星旋转靶 - 4碟
+footlong.base,-2030969377265566312,Footlong.Content.ItemSpawnerDef,,_description,A spinning Texas Star carrying 4 plates that detach when hit.,带有 4 块靶碟的旋转德州之星钢靶，靶碟被击中后会脱落。
+footlong.base,-2025287107792250177,Footlong.Content.ScannableDef,Scannable_Sosig_SoSecSergeant,displayName,SoSec Sergeant,烤肠安保中士
+footlong.base,-2015232891926099263,Footlong.Content.AreaDef,BunkerVerticalTransition,_displayName,Bunker Vertical Transition,地堡垂直通道
+footlong.base,-2012973248735376222,Footlong.Content.ItemSpawnerDef,,_itemName,PPC .32 ACP 7rd magazine,PPC .32 ACP 7发弹匣
+footlong.base,-2011759249449674538,Footlong.WorkOrderDefinition,wo_011_dickingaround,workOrderData.workOrderName,Dicking Around,摸鱼瞎玩
+footlong.base,-2011759249449674538,Footlong.WorkOrderDefinition,wo_011_dickingaround,workOrderData.description,Placeholder description,占位说明
+footlong.base,-2011759249449674538,Footlong.WorkOrderDefinition,wo_011_dickingaround,workOrderData.objectives[0].objectiveName,Go to the Horseshoe pit,前往马蹄铁投掷场
+footlong.base,-2011759249449674538,Footlong.WorkOrderDefinition,wo_011_dickingaround,workOrderData.objectives[1].objectiveName,Hit the horseshoe post with something,用某样东西击中马蹄铁立柱
+footlong.base,-2009648642368256075,Footlong.Content.ScannableDef,Scannable_Robot_ShieldWeenie,displayName,Shield Weenie,护盾小香肠机
+footlong.base,-1953539546720227823,Footlong.Content.ScannableDef,Scannable_Sosig_Greydog_Heavy,displayName,Heavy Greydog,重装灰狗烤肠兵
+footlong.base,-1904936954543832933,Footlong.Content.ItemSpawnerDef,,_itemName,SF Muzzle Brake,SF 枪口制退器
+footlong.base,-1862749075795575456,Footlong.Content.ItemRoundDef,,_displayName,.22 Hornet 45gr JSP,.22 Hornet 45gr 被甲软尖弹
+footlong.base,-1862749075795575456,Footlong.Content.ItemRoundDef,,_shortName,45gr JSP,45gr 软尖弹
+footlong.base,-1824798907970903992,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. Blank,.45-70 Govt. 空包弹
+footlong.base,-1824798907970903992,Footlong.Content.ItemRoundDef,,_shortName,Blank,空包弹
+footlong.base,-1808647161147914056,Footlong.Content.ItemSpawnerDef,,_itemName,.357SIG Frangible,.357SIG 易碎弹
+footlong.base,-1761402531676040458,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74 10rd Molot Magazine,AK-74 10发 Molot 弹匣
+footlong.base,-1756198880815777484,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x54mmR 7N1 PS FMJ,7.62x54mmR 7N1 PS 全金属被甲弹
+footlong.base,-1730648445262742993,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm M67 FMJ,7.62x39mm M67 全金属被甲弹
+footlong.base,-1730648445262742993,Footlong.Content.ItemRoundDef,,_shortName,M67,M67 被甲弹
+footlong.base,-1714691306793860511,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm 7T3 FMJ Tracer,5.45x39mm 7T3 全金属被甲曳光弹
+footlong.base,-1707047089242497308,Footlong.Content.ItemSpawnerDef,,_itemName,.40S&W Frangible,.40S&W 易碎弹
+footlong.base,-1700599001538190902,Footlong.Content.ItemSpawnerDef,,_itemName,Angled Rail Double,双侧斜置导轨
+footlong.base,-1687004779427499185,Footlong.Content.SosigProfile,SProfile_Worker_Engineer,displayName,Engineer Worker,工程员工
+footlong.base,-1686328914526624334,Footlong.Content.ItemRoundDef,,_displayName,16 Gauge 2¾ #4 Shot,16号 2¾英寸 #4 鸟弹
+footlong.base,-1686328914526624334,Footlong.Content.ItemRoundDef,,_shortName,2¾ #4 Shot,2¾英寸 #4 鸟弹
+footlong.base,-1673741596593595175,Footlong.Content.SosigProfile,SProfile_SoSecGuard_T2_SecCard,displayName,SoSec Guard T2,烤肠安保警卫 T2
+footlong.base,-1639680028886603863,Footlong.Content.ItemSpawnerDef,,_itemName,Machinist Leather Belt,机修工皮腰带
+footlong.base,-1623991868300273267,Footlong.WorkOrderDefinition,wo_010_completecertification,workOrderData.workOrderName,Complete Certification,完成资格认证
+footlong.base,-1623991868300273267,Footlong.WorkOrderDefinition,wo_010_completecertification,workOrderData.description,Placeholder description,占位说明
+footlong.base,-1623991868300273267,Footlong.WorkOrderDefinition,wo_010_completecertification,workOrderData.objectives[0].objectiveName,Go To The Certification Range,前往认证靶场
+footlong.base,-1623991868300273267,Footlong.WorkOrderDefinition,wo_010_completecertification,workOrderData.objectives[1].objectiveName,Complete any Certification,完成任意资格认证
+footlong.base,-1606401178608597317,Footlong.Content.ItemSpawnerDef,,_itemName,Clipboard,写字夹板
+footlong.base,-1604826052643725550,Footlong.Content.AreaDef,BunkerServiceHalls,_displayName,Bunker Service Halls,地堡勤务走廊
+footlong.base,-1586027841761063862,Footlong.Content.ItemSpawnerFolder,DevTool,_name,Dev Tools,开发者工具
+footlong.base,-1550952197236189366,Footlong.WorkOrderDefinition,wo_gatherSomeResources1,workOrderData.workOrderName,Gather Resources,收集资源
+footlong.base,-1550952197236189366,Footlong.WorkOrderDefinition,wo_gatherSomeResources1,workOrderData.description,Loot 3 items from the Facility,从设施中搜刮 3 件物品
+footlong.base,-1546565403831133199,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm 7N22 BP AP,5.45x39mm 7N22 BP 穿甲弹
+footlong.base,-1538822480034667631,Footlong.Content.ItemSpawnerDef,,_itemName,Mosin 5rd Stripper Clip,莫辛 5发桥夹
+footlong.base,-1534280174619518679,Footlong.Content.ItemSpawnerDef,,_itemName,Meat Container Small,小型肉料容器
+footlong.base,-1478920609297723874,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M193 FMJ,5.56x45mm M193 全金属被甲弹
+footlong.base,-1462925049713120362,Footlong.Content.ItemSpawnerDef,,_itemName,MP Angled Foregrip,MP 直角前握把
+footlong.base,-1459884929021174884,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 1¾ #4 Buck,12号 1¾英寸 #4 鹿弹
+footlong.base,-1459884929021174884,Footlong.Content.ItemRoundDef,,_shortName,1¾ #4 Buck,1¾英寸 #4 鹿弹
+footlong.base,-1459454520154005450,Footlong.Content.RoundTypeDef,RoundType_455Webley,_displayName,.455 Webley,.455 韦伯利
+footlong.base,-1441964242572918998,Footlong.WorkOrderProcTemplate,WOT_HandyCraftPowerups,templateName,Handycraft: Powerups,汉迪手造：强化道具
+footlong.base,-1427195271682442686,Footlong.Content.RoundContainerTypeDef,RC_Magazine_VZ68Skorpion,_displayName,Škorpion vz. 68,Škorpion vz. 68
+footlong.base,-1411334914153292661,Footlong.NPCIdentity,ID_CannedMeat,_name,Canned Meat,罐头肉
+footlong.base,-1377011377013112368,Footlong.Content.ItemSpawnerDef,,_itemName,External HDD,外置硬盘
+footlong.base,-1350358785187269528,Footlong.Content.ItemSpawnerDef,,_itemName,Mustard Blob Small,小型芥末酱团
+footlong.base,-1339454252059352666,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 3½ #00 Buck Magnum,12号 3½英寸 #00 马格南鹿弹
+footlong.base,-1324222229275046440,Footlong.Content.MountTypeDef,MountType_ARCarryHandle_Gooseneck,_displayName,AR-15 Carry Handle Gooseneck,AR-15 提把鹅颈导轨
+footlong.base,-1316525423934590304,Footlong.Content.ItemSpawnerDef,,_itemName,Trapdoor 1884,1884型活门步枪
+footlong.base,-1302809033078015808,Footlong.Content.ItemSpawnerDef,,_itemName,M67 Grenade,M67 手榴弹
+footlong.base,-1298164251791964921,Footlong.Content.ItemSpawnerDef,,_itemName,.38 Special Frangible,.38 Special 易碎弹
+footlong.base,-1288863411505790719,Footlong.Content.RoundContainerTypeDef,RC_Magazine_GPistol_9mm_FullSize,_displayName,G-Series 9mm,G系列 9mm
+footlong.base,-1277980234120132210,Footlong.Content.ItemSpawnerFolder,TinyRound,_name,Tiny Round,微型弹药
+footlong.base,-1277913338246145172,Footlong.Content.ItemSpawnerDef,,_itemName,Sharps Pepperbox .22 Short,夏普斯 .22 Short 胡椒盒手枪
+footlong.base,-1277387085536292952,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_JacketedToolSteelAP,_displayName,Tool Steel Core,工具钢芯
+footlong.base,-1268667363759336548,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm Frangible,7.62x39mm 易碎弹
+footlong.base,-1249141113447575118,Footlong.Content.RoundContainerTypeDef,RC_StripperClip_Mosin,_displayName,Mosin Stripper Clip,莫辛桥夹
+footlong.base,-1248598916732748721,Footlong.Content.ItemRoundDef,,_displayName,5.7x28mm SB193 Subsonic FMJ,5.7x28mm SB193 亚音速全金属被甲弹
+footlong.base,-1248598916732748721,Footlong.Content.ItemRoundDef,,_shortName,SB193 Subsonic FMJ,SB193 亚音速被甲弹
+footlong.base,-1245520486956416724,Footlong.WorkOrderProcObjective,WOO_Loot_GetThermos,objectiveName,Get Thermos,获取保温瓶
+footlong.base,-1238289893326287176,Footlong.Content.ItemRoundDef,,_displayName,.357 Magnum Frangible,.357 马格南易碎弹
+footlong.base,-1238289893326287176,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-1220047473045019202,Footlong.Content.ItemSpawnerDef,,_itemName,M1911A1 Longflopper,M1911A1 加长软管手枪
+footlong.base,-1202704041582280619,Footlong.Content.ItemSpawnerDef,,_itemName,C-Tracer Laser,C-Tracer 激光指示器
+footlong.base,-1194293584931220410,Footlong.Content.ScannableDef,Scannable_StatusEffect_QuadDamage,displayName,Quad Damage Powerup,四倍伤害强化道具
+footlong.base,-1167750547327801053,Footlong.Content.ItemSpawnerFolder,SelectFireRifle,_name,Select Fire Rifle,选射步枪
+footlong.base,-1162266452800647657,Footlong.Content.ItemSpawnerDef,,_itemName,PC Keyboard,电脑键盘
+footlong.base,-1161159427296650640,Footlong.Content.ItemSpawnerDef,,_itemName,Operator Officer Chest Rig,特战军官胸挂
+footlong.base,-1093953076127762858,Footlong.Content.RoundTypeDef,RoundType_40x53mmGrenade,_displayName,40x53mm Grenade,40x53mm 榴弹
+footlong.base,-1087701908712806217,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 25rd Magazine,R10/22 25发弹匣
+footlong.base,-1082799808089355262,Footlong.Content.ItemSpawnerFolder,Pistol,_name,Pistol,手枪
+footlong.base,-1067579250539433541,Footlong.Content.AreaDef,BunkerTransitHalls,_displayName,Bunker Transit Halls,地堡中转走廊
+footlong.base,-1047693584291590353,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_JSP,_displayName,Jacketed Soft Point,被甲软尖弹
+footlong.base,-1027797750455844631,Footlong.Content.MountTypeDef,MountType_QDMuzzle_SFQD,_displayName,SF QD Suppressor,SF 快拆消音器
+footlong.base,-1026378483701549222,Footlong.Content.ItemSpawnerDef,,_itemName,Classic HOLOsight,经典全息瞄具
+footlong.base,-1019306737624879285,Footlong.Content.ItemSpawnerDef,,_itemName,PC Tiki,Tiki 电脑主机
+footlong.base,-997098932445415842,Footlong.Content.ItemSpawnerDef,,_itemName,Ice Axe,冰镐
+footlong.base,-983310154634233659,Footlong.Content.ItemSpawnerDef,,_itemName,Kukri,廓尔喀弯刀
+footlong.base,-983019305231276978,Footlong.Content.MountTypeDef,MountType_ACOG,_displayName,ACOS,ACOS
+footlong.base,-981624611397624335,Footlong.Content.ItemRoundDef,,_displayName,.500 S&W 350gr JHP,.500 S&W 350gr 被甲空尖弹
+footlong.base,-981624611397624335,Footlong.Content.ItemRoundDef,,_shortName,350gr JHP,350gr 空尖弹
+footlong.base,-969420482294409200,Footlong.Content.ItemRoundDef,,_displayName,.380 ACP 95gr FMJ,.380 ACP 95gr 全金属被甲弹
+footlong.base,-969420482294409200,Footlong.Content.ItemRoundDef,,_shortName,95gr FMJ,95gr 被甲弹
+footlong.base,-955880997898422481,Footlong.Content.ItemSpawnerDef,,_itemName,Chemist Leather Belt,化学师皮腰带
+footlong.base,-941117584986715450,Footlong.Content.RoundTypeDef,RoundType_65x55mm,_displayName,6.5x55mm,6.5x55mm
+footlong.base,-941044474676493297,Footlong.Content.ItemSpawnerDef,,_itemName,Rifle Bag Short,短款步枪包
+footlong.base,-938371089685916145,Footlong.Content.ItemSpawnerDef,,_itemName,Utility Knife,美工刀
+footlong.base,-930465724275879884,Footlong.WorkOrderProcTemplate,WOT_Handymaid_Junk,templateName,Handymaid: Junk,汉迪勤务：杂物
+footlong.base,-918192786876203563,Footlong.Content.ItemSpawnerFolder,LeverActionPistol,_name,Lever Action Pistol,杠杆式手枪
+footlong.base,-914641381451383088,Footlong.Content.ItemRoundDef,,_displayName,.45 ACP M1 FMJ Tracer,.45 ACP M1 全金属被甲曳光弹
+footlong.base,-914641381451383088,Footlong.Content.ItemRoundDef,,_shortName,M1 Tracer,M1 曳光弹
+footlong.base,-910773689755430086,Footlong.Content.ItemSpawnerFolder,Support,_name,Support,支援武器
+footlong.base,-901460096592581996,Footlong.WorkOrderProcObjective,WOO_RecycleBackpacks,objectiveName,Recycle Backpacks,回收背包
+footlong.base,-875636062744855202,Footlong.Content.ItemSpawnerFolder,PowerUps,_name,Power Ups,强化道具
+footlong.base,-845023321690760121,Footlong.Content.ItemSpawnerDef,,_itemName,Mustard Container Medium,中型芥末酱容器
+footlong.base,-835365785542129641,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Wood 48mm,木制弹道测试块 48mm
+footlong.base,-827521194948460786,Footlong.Content.ItemSpawnerFolder,RocketLauncher,_name,Rocket Launcher,火箭筒
+footlong.base,-822839020807554091,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L0,0级安保卡
+footlong.base,-811166217821740011,Footlong.Content.ItemSpawnerDef,,_itemName,Tall Angled Rail Double,高脚双侧斜置导轨
+footlong.base,-785643634810474677,Footlong.Content.StatusEffectDef,Ghost,_displayName,Ghost,幽灵
+footlong.base,-775506071902149619,Footlong.Content.SosigProfile,SProfile_NPC_PocketMeat,displayName,Pocket Meat,口袋肉
+footlong.base,-764962899107654710,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. 730gr Subsonic WFN,.45-70 Govt. 730gr 亚音速宽平头弹
+footlong.base,-731305093613131790,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 Tactical,R10/22 战术型
+footlong.base,-696415262166656743,Footlong.Content.ItemSpawnerDef,,_itemName,Rifle Bag Long,长款步枪包
+footlong.base,-674165291232429412,Footlong.Content.ItemRoundDef,,_displayName,.50 Remington Black Powder Frangible,.50 雷明顿黑火药易碎弹
+footlong.base,-674165291232429412,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-653426786071586333,Footlong.Content.RoundTypeDef,RoundType_8x50mmR,_displayName,8x50mmR Lebel,8x50mmR 勒贝尔
+footlong.base,-640587573165071838,Footlong.Content.ScannableDef,Scannable_Terminal_TippyTerminal,displayName,Tippy Terminal,翻转终端
+footlong.base,-640202577982955748,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig M9,烤肠 M9
+footlong.base,-635004595195701057,Footlong.Content.RoundTypeDef,RoundType_45-110Sharps,_displayName,.45-110 Sharps,.45-110 夏普斯
+footlong.base,-633811770903166660,Footlong.Content.ItemSpawnerDef,,_itemName,Receiver,接收器
+footlong.base,-611872794614456736,Footlong.Content.SosigProfile,SProfile_NPC_CannedMeat,displayName,Canned Meat,罐头肉
+footlong.base,-591712102404336694,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. 730gr Subsonic WFN,.45-70 Govt. 730gr 亚音速宽平头弹
+footlong.base,-591712102404336694,Footlong.Content.ItemRoundDef,,_shortName,730gr WFN Subsonic,730gr 亚音速宽平头弹
+footlong.base,-583998608240454049,Footlong.Content.ItemSpawnerFolder,Measurement,_name,Measurement,测量工具
+footlong.base,-571768965791123579,Footlong.Content.SosigProfile,SProfile_Greydog_Basic_Melee,displayName,Greydog,灰狗烤肠兵
+footlong.base,-561405937160875339,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 5,毛绒手套 5
+footlong.base,-556260265010482381,Footlong.Content.ItemSpawnerDef,,_itemName,Spoon,勺子
+footlong.base,-547422737646309386,Footlong.Content.ItemSpawnerDef,,_itemName,USAS-12,USAS-12
+footlong.base,-540871578341484594,Footlong.WorkOrderProcTemplate,WOT_DoinInventory_Helmet,templateName,Doin' Inventory: Helmets,清点库存：头盔
+footlong.base,-528172753586522851,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_6MOA,_displayName,6 MOA Dot,6 MOA 红点
+footlong.base,-527368148917426120,Footlong.Content.ItemSpawnerDef,,_itemName,Mustard Blob Large,大型芥末酱团
+footlong.base,-520170178847127893,Footlong.Content.MountTypeDef,MountType_Mosin9130Optic,_displayName,Mosin 91/30 Optic Mount,莫辛 91/30 瞄具导轨座
+footlong.base,-499783340232942570,Footlong.Content.PlayerArmorDef,PlayerArmorDef_Armor_HG2,_displayName,HG2 Hard Armor,HG2 硬质护甲
+footlong.base,-493661966955114790,Footlong.Content.ItemSpawnerDef,,_itemName,G31 15rd Magazine,G31 15发弹匣
+footlong.base,-493355212692624645,Footlong.Content.ItemRoundDef,,_displayName,.410 Bore #4 Shot,.410口径 #4 鸟弹
+footlong.base,-493355212692624645,Footlong.Content.ItemRoundDef,,_shortName,#4 Shot,#4 鸟弹
+footlong.base,-478985825135098070,Footlong.WorkOrderDefinition,wo_selfcare,workOrderData.workOrderName,Self Care,自我护理
+footlong.base,-478985825135098070,Footlong.WorkOrderDefinition,wo_selfcare,workOrderData.description,Craft a Health Powerup and Use it to heal at least 20 health,制造一个生命强化道具并用它恢复至少 20 点生命值
+footlong.base,-467228227873359574,Footlong.Content.RoundTypeDef,RoundType_762x38mmR,_displayName,7.62x38mmR Nagant,7.62x38mmR 纳甘
+footlong.base,-450719768292757314,Footlong.Content.GameModeDef,Facility,_displayName,Facility,设施
+footlong.base,-444674053526209868,Footlong.Content.ItemSpawnerDef,,_itemName,Hard Hat,安全帽
+footlong.base,-409616552326353592,Footlong.Content.ItemRoundDef,,_displayName,7.62x51mm M61 AP,7.62x51mm M61 穿甲弹
+footlong.base,-409616552326353592,Footlong.Content.ItemRoundDef,,_shortName,M61 AP,M61 穿甲弹
+footlong.base,-408243792888792514,Footlong.Content.ItemRoundDef,,_displayName,.22LR 40gr LRN Tracer,.22LR 40gr 铅圆头曳光弹
+footlong.base,-408243792888792514,Footlong.Content.ItemRoundDef,,_shortName,40gr LRN Tracer,40gr 铅圆头曳光弹
+footlong.base,-400890704442264334,Footlong.Content.ItemRoundDef,,_displayName,9x19mm 124gr JHP +P,9x19mm 124gr +P 被甲空尖弹
+footlong.base,-400890704442264334,Footlong.Content.ItemRoundDef,,_shortName,124gr JHP +P,124gr +P 空尖弹
+footlong.base,-399111086357430763,Footlong.Content.ItemSpawnerFolder,Helmet,_name,Helmet,头盔
+footlong.base,-397941170367942925,Footlong.Content.ItemSpawnerDef,,_itemName,Nightstick,警棍
+footlong.base,-383766058272930066,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nanite Launcher,烤肠纳米发射器
+footlong.base,-379219812501536086,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Rapier,烤肠刺剑
+footlong.base,-372890339071334037,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small,小型密封容器
+footlong.base,-344086570624700651,Footlong.Content.ItemSpawnerFolder,SemiAutomaticPistol,_name,Semi Automatic Pistol,半自动手枪
+footlong.base,-341228535906418914,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm Mk262 Mod 1 FMJ,5.56x45mm Mk262 Mod 1 全金属被甲弹
+footlong.base,-341228535906418914,Footlong.Content.ItemRoundDef,,_shortName,Mk262 Mod 1,Mk262 Mod 1
+footlong.base,-325476452256637104,Footlong.Content.ItemRoundDef,,_displayName,.338 Lapua Magnum 250gr FMJ,.338 Lapua Magnum 250gr 全金属被甲弹
+footlong.base,-325476452256637104,Footlong.Content.ItemRoundDef,,_shortName,250gr FMJ,250gr 被甲弹
+footlong.base,-303495960493074507,Footlong.Content.ItemSpawnerDef,,_itemName,Pipe Wrench,管钳
+footlong.base,-295709129513215828,Footlong.Content.MountTypeDef,MuzzleThreaded_Medium,_displayName,Medium Muzzle Thread,中型枪口螺纹
+footlong.base,-286378386334745679,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_8MOA,_displayName,8 MOA Dot,8 MOA 红点
+footlong.base,-275788584431094833,Footlong.Content.ItemSpawnerFolder,BreechLoadingRifle,_name,Breech Loading Rifle,后装步枪
+footlong.base,-259781575185369813,Footlong.Content.GameModeDef,Sandbox,_displayName,Sandbox,沙盒
+footlong.base,-237421615667989269,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74 30rd 6L23 Plum Magazine,AK-74 30发 6L23 李子色弹匣
+footlong.base,-222772191436668996,Footlong.Content.ItemRoundDef,,_displayName,.22LR Frangible,.22LR 易碎弹
+footlong.base,-222772191436668996,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-194010077190215519,Footlong.Content.ItemFamilyTypeDef,FamilyType_R1022,_displayName,R10/22,R10/22
+footlong.base,-193588446426988202,Footlong.Content.ItemSpawnerDef,,_itemName,Rolling Block Rifle 8x50mmR,8x50mmR 滚转闭锁步枪
+footlong.base,-172687230746142719,Footlong.Content.ItemSpawnerDef,,_itemName,AK 30rd Stamped Magazine,AK 30发冲压钢弹匣
+footlong.base,-167500299768593722,Footlong.Content.ItemSpawnerDef,,_itemName,Banana Foregrip,香蕉前握把
+footlong.base,-159720535924954522,Footlong.Content.ItemSpawnerDef,,_itemName,Health Capsule,生命胶囊
+footlong.base,-159634736946415600,Footlong.Content.ItemRoundDef,,_displayName,.380 ACP Frangible,.380 ACP 易碎弹
+footlong.base,-159634736946415600,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,-155909326737213602,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74 20rd Polyamide Magazine,AK-74 20发聚酰胺弹匣
+footlong.base,-140082035532774975,Footlong.Content.MountTypeDef,MountType_AKUniversalOptic,_displayName,AK Optic,AK 瞄具座
+footlong.base,-133157144078853310,Footlong.Content.ItemSpawnerFolder,RMRAdapter,_name,RMR Adapter,RMR 转接座
+footlong.base,-129372471462176451,Footlong.Content.ItemSpawnerDef,,_itemName,Model 6 Derringer,6型德林杰袖珍手枪
+footlong.base,-125821546263357580,Footlong.Content.StatusEffectDef,InfiniteAmmo,_displayName,Infinite Ammo,无限弹药
+footlong.base,-125072450506671759,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_3_5MOA,_displayName,3.5 MOA Dot,3.5 MOA 红点
+footlong.base,-97343668149764501,Footlong.Content.ItemSpawnerDef,,_itemName,Relay,继电器
+footlong.base,-91029279627005713,Footlong.Content.ItemSpawnerDef,,_itemName,Metal Container Large,大型金属容器
+footlong.base,-87628556864513394,Footlong.WorkOrderProcTemplate,WOT_SquatsTilFailure,templateName,Physical Challenges,体能挑战
+footlong.base,-85616911816937368,Footlong.Content.StatusEffectDef,LowGravity,_displayName,Low Gravity,低重力
+footlong.base,-79397651045592525,Footlong.Content.ItemSpawnerFolder,MuzzleDevice,_name,Muzzle Device,枪口装置
+footlong.base,-74984614390156289,Footlong.Content.ItemSpawnerDef,,_itemName,8x50mmR Lebel Balle M FMJ,8x50mmR 勒贝尔 Balle M 全金属被甲弹
+footlong.base,-66823906534904049,Footlong.Content.ItemSpawnerDef,,_itemName,Mustard Container Small,小型芥末酱容器
+footlong.base,-64753040727092232,Footlong.Content.ScannableDef,Scannable_StatusEffect_LowGravity,displayName,Low Gravity Powerup,低重力强化道具
+footlong.base,-40905277305573580,Footlong.Content.MountTypeDef,MountType_P90MuzzleAdapter,_displayName,P90 Muzzle Adapter,P90 枪口转接器
+footlong.base,-26010208744621282,Footlong.Content.RoundTypeDef,RoundType_40SW,_displayName,.40 S&W,.40 S&W
+footlong.base,785800827358283,Footlong.Content.ItemSpawnerDef,,_itemName,M1911A1 7rd Magazine,M1911A1 7发弹匣
+footlong.base,30217874942563703,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm 147gr JHP,9x19mm 147gr 被甲空尖弹
+footlong.base,30405269660903065,Footlong.Content.ItemSpawnerDef,,_itemName,Meat Container Large,大型肉料容器
+footlong.base,58320597336400029,Footlong.Content.ReflexSightReticle,ReflexReticle_ACSSVulcan,_displayName,Volcano,火山分划
+footlong.base,65211219765369832,Footlong.Content.ItemSpawnerDef,,_itemName,"Vittra 12 Gauge Suppressor (10"")","Vittra 12号霰弹枪消音器 (10"")"
+footlong.base,79343839212217691,Footlong.Content.ItemSpawnerDef,,_itemName,K Front Sight,K型准星
+footlong.base,82125809825302952,Footlong.Content.ItemSpawnerFolder,LightMachineGun,_name,Light Machine Gun,轻机枪
+footlong.base,100817882838931790,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard WRH,仓库安保卡
+footlong.base,146339709838867356,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig R40DS,烤肠 R40DS
+footlong.base,167076393319677541,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small Wide,小型宽口密封箱
+footlong.base,187725171727137050,Footlong.Content.ItemRoundDef,,_displayName,9x19mm Frangible,9x19mm 易碎弹
+footlong.base,187725171727137050,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,199639221534986017,Footlong.Content.ItemSpawnerDef,,_itemName,Waste Bin,废纸篓
+footlong.base,205605723372708699,Footlong.Content.ItemSpawnerDef,,_itemName,Tactical Tomahawk,战术战斧
+footlong.base,229320474299956092,Footlong.Content.RoundTypeDef,RoundType_303British,_displayName,.303 British,.303 英制弹
+footlong.base,285030532946305650,Footlong.Content.ItemRoundDef,,_displayName,7.62x51mm M993 AP,7.62x51mm M993 穿甲弹
+footlong.base,285030532946305650,Footlong.Content.ItemRoundDef,,_shortName,M993 AP,M993 穿甲弹
+footlong.base,288606338244853181,Footlong.Content.AreaDef,MPOC_Scene,_displayName,MPOC Scene,MPOC 场景
+footlong.base,293752377202462685,Footlong.Content.ItemRoundDef,,_displayName,.45 ACP 230gr JHP,.45 ACP 230gr 被甲空尖弹
+footlong.base,293752377202462685,Footlong.Content.ItemRoundDef,,_shortName,230gr JHP,230gr 空尖弹
+footlong.base,301968342024265738,Footlong.Content.ScannableDef,Scannable_Robot_FloatingMine,displayName,Floating Mine,悬浮雷
+footlong.base,303272061314529996,Footlong.Content.ItemSpawnerDef,,_itemName,Model 37 Riot 12ga,12号 37型防暴霰弹枪
+footlong.base,344326035295001177,Footlong.Content.ItemSpawnerDef,,_itemName,Tiny Glasses,迷你眼镜
+footlong.base,346399848891161603,Footlong.WorkOrderProcObjective,WOO_RecycleGuns,objectiveName,Recycle Guns,回收枪械
+footlong.base,360529926966663802,Footlong.Content.ItemSpawnerDef,,_itemName,Thermos,保温瓶
+footlong.base,380388022056245345,Footlong.Content.ItemSpawnerDef,,_itemName,Ghost Capsule,幽灵胶囊
+footlong.base,393132140648340224,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74 30rd 6L23 Polymer Magazine,AK-74 30发 6L23 聚合物弹匣
+footlong.base,415204005046870883,Footlong.Content.SosigProfile,SProfile_SoSecGuard_T1,displayName,SoSec Guard T1,烤肠安保警卫 T1
+footlong.base,454664364166887547,Footlong.WorkOrderDefinition,wo_007_getoutofhere,workOrderData.workOrderName,Get Out Of Here,离开这里
+footlong.base,454664364166887547,Footlong.WorkOrderDefinition,wo_007_getoutofhere,workOrderData.description,Placeholder description,占位说明
+footlong.base,454664364166887547,Footlong.WorkOrderDefinition,wo_007_getoutofhere,workOrderData.objectives[0].objectiveName,Find A Relay,找到一个继电器
+footlong.base,454664364166887547,Footlong.WorkOrderDefinition,wo_007_getoutofhere,workOrderData.objectives[1].objectiveName,Open The Control Box,打开控制箱
+footlong.base,454664364166887547,Footlong.WorkOrderDefinition,wo_007_getoutofhere,workOrderData.objectives[2].objectiveName,Plug Relay into Control Box,将继电器插入控制箱
+footlong.base,459402270445413579,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig R700,烤肠 R700
+footlong.base,468278410094917932,Footlong.Content.ScopeReticle,ScopeReticle_ACOG_Crosshair_556,_displayName,Crosshair 5.56,5.56 十字分划板
+footlong.base,472448404885081112,Footlong.Content.ItemSpawnerDef,,_itemName,Utility Quick-Riser,通用快拆增高座
+footlong.base,483913036179979762,Footlong.WorkOrderDefinition,wo_reduceReuse,workOrderData.workOrderName,"Reduce, Reuse...",减量、复用……
+footlong.base,483913036179979762,Footlong.WorkOrderDefinition,wo_reduceReuse,workOrderData.description,Recycle 3 items in Vendo,在 VendO 售货机中回收 3 件物品
+footlong.base,499081676411551325,Footlong.Content.ItemSpawnerDef,,_itemName,RSR 1913 Rail Adapter Upper,RSR 1913 上导轨转接座
+footlong.base,509188632623338493,Footlong.Content.ItemSpawnerDef,,_itemName,M7 Bayonet,M7 刺刀
+footlong.base,557088452484851034,Footlong.WorkOrderDefinition,wo_sandboxsurvey,workOrderData.workOrderName,Sandbox Survey,沙盒勘察
+footlong.base,557088452484851034,Footlong.WorkOrderDefinition,wo_sandboxsurvey,workOrderData.description,Visit 1 Sandbox Scene,访问 1 个沙盒场景
+footlong.base,561416085783370926,Footlong.Content.ItemRoundDef,,_displayName,.455 Webley Frangible,.455 韦伯利易碎弹
+footlong.base,561416085783370926,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,574150699749434799,Footlong.Content.ItemSpawnerDef,,_itemName,USAS-12 10rd Magazine,USAS-12 10发弹匣
+footlong.base,594597907759993917,Footlong.Content.RoundTypeDef,RoundType_50RemingtonBlackPowder,_displayName,.50 Remington Navy,.50 雷明顿海军弹
+footlong.base,647918295175895308,Footlong.Content.ScannableDef,Scannable_Facility_AlarmButton,displayName,Alarm Button,警报按钮
+footlong.base,649426310827087299,Footlong.Content.SceneDef,Sandbox_Hangar,_name,Hangar,机库
+footlong.base,649426310827087299,Footlong.Content.SceneDef,Sandbox_Hangar,_description,Sandbox Scene,沙盒场景
+footlong.base,652556809264906782,Footlong.Content.SosigProfile,Boss_Warehouse,displayName,Warehouse Boss,仓库头目
+footlong.base,658673970277875996,Footlong.Content.ItemSpawnerDef,,_itemName,.410 Bore #000 Buck,.410口径 #000 鹿弹
+footlong.base,667730916499393164,Footlong.Content.ItemSpawnerDef,,_itemName,Nagant M1877,纳甘 M1877
+footlong.base,677282859870564718,Footlong.NPCIdentity,ID_EngineeredMeat,_name,Engineered Meat,工程肉
+footlong.base,678257261757827086,Footlong.Content.ItemSpawnerDef,,_itemName,.45 ACP Frangible,.45 ACP 易碎弹
+footlong.base,684550921431280895,Footlong.Content.ItemSpawnerDef,,_itemName,.357 Magnum 154gr JHP +P,.357 马格南 154gr +P 被甲空尖弹
+footlong.base,724564944068101782,Footlong.Content.ItemSpawnerDef,,_itemName,R2 .30 Cal. Suppressor,R2 .30口径消音器
+footlong.base,736508205677272133,Footlong.Content.ItemSpawnerDef,,_itemName,Paper Tray,文件托盘
+footlong.base,749803615972296406,Footlong.Content.ItemSpawnerFolder,ReactiveTarget,_name,Reactive Target,反应靶
+footlong.base,750809417804197960,Footlong.Content.RoundTypeDef,RoundType_30Carbine,_displayName,.30 Carbine,.30 卡宾弹
+footlong.base,760423953530119228,Footlong.Content.MountTypeDef,MuzzleThreaded_LargePistol,_displayName,Large Pistol Muzzle Thread,大型手枪枪口螺纹
+footlong.base,781222196734121805,Footlong.Content.ReflexSightReticle,ReflexReticle_OKP7Crosshair,_displayName,Crosshair,十字分划
+footlong.base,790261967978996100,Footlong.Content.ItemSpawnerDef,,_itemName,Anti-Air Front Sight,防空准星
+footlong.base,790901603602099043,Footlong.Content.ItemSpawnerDef,,_itemName,KVFG Foregrip,KVFG 垂直前握把
+footlong.base,793267356492968340,Footlong.Content.SceneDef,ProcGenDummyLightProbes,_name,Proc Gen Dummy Light Probes,程序化生成虚拟光照探针
+footlong.base,793267356492968340,Footlong.Content.SceneDef,ProcGenDummyLightProbes,_description,200 empty light probes to load repeatedly in proc gen levels,用于在程序化生成关卡中重复加载的 200 个空光照探针
+footlong.base,798655715981346120,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig MP7,烤肠 MP7
+footlong.base,822336584989173557,Footlong.Content.ItemFamilyTypeDef,FamilyType_AR15,_displayName,AR-15,AR-15
+footlong.base,823733471715960899,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Machete,烤肠砍刀
+footlong.base,843882974486253670,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_4_5MOA,_displayName,4.5 MOA Dot,4.5 MOA 红点
+footlong.base,854685008875718571,Footlong.Content.SceneDef,Facility,_name,Facility,设施
+footlong.base,854685008875718571,Footlong.Content.SceneDef,Facility,_description,Structured Gameplay Mode,结构化玩法模式
+footlong.base,886991146769647853,Footlong.Content.RoundTypeDef,RoundType_12Gauge_1_75_Inch,_displayName,"12 Gauge 1¾""",12号 1¾英寸
+footlong.base,893713140691115268,Footlong.Content.ItemSpawnerDef,,_itemName,P90 50rd Magazine,P90 50发弹匣
+footlong.base,907973130005080910,Footlong.Content.ItemSpawnerFolder,IronSight,_name,Iron Sight,机械瞄具
+footlong.base,920442804193213841,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L4,4级安保卡
+footlong.base,930107819698001784,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling 10rd Magazine,斯特林 10发弹匣
+footlong.base,954519757443719737,Footlong.Content.RoundTypeDef,RoundType_177Pellet,_displayName,.177 Pellet,.177 气枪铅弹
+footlong.base,1009033102577609837,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig SMG45 Suppressed,烤肠消音 SMG45
+footlong.base,1023653083825218195,Footlong.Content.ItemSpawnerFolder,Improvised,_name,Improvised,简易自制
+footlong.base,1065602846327566838,Footlong.Content.ItemSpawnerDef,,_itemName,Slowmo Capsule,慢动作胶囊
+footlong.base,1089688988742662338,Footlong.FacilityLoadout,FLoadout_0_Hunter,displayName,Hunter,猎手
+footlong.base,1089688988742662338,Footlong.FacilityLoadout,FLoadout_0_Hunter,description,Free loadout with a basic long gun.,免费初始配装，配备一把基础长枪。
+footlong.base,1112504699654596369,Footlong.Content.ItemSpawnerFolder,AttachableFirearm,_name,Attachable Firearm,下挂枪械
+footlong.base,1128827870944250708,Footlong.Content.ItemSpawnerDef,,_itemName,S2000 Gen3 9x19mm,S2000 Gen3 9x19mm
+footlong.base,1130720698828092658,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm 124gr JHP +P,9x19mm 124gr +P 被甲空尖弹
+footlong.base,1211955891182722691,Footlong.Content.ItemSpawnerDef,,_itemName,Throwback Singleshot 12ga,12号复古单发霰弹枪
+footlong.base,1213565985186787140,Footlong.Content.ItemRoundDef,,_displayName,5.45x39mm 7U1 Subsonic FMJ,5.45x39mm 7U1 亚音速全金属被甲弹
+footlong.base,1213565985186787140,Footlong.Content.ItemRoundDef,,_shortName,7U1 Subsonic,7U1 亚音速弹
+footlong.base,1247214931715706460,Footlong.Content.ItemSpawnerDef,,_itemName,.38 Special 125gr JHP,.38 Special 125gr 被甲空尖弹
+footlong.base,1247980161921842168,Footlong.Content.ItemSpawnerFolder,SosigGrenade,_name,Sosig Grenade,烤肠手榴弹
+footlong.base,1252663995923366641,Footlong.FacilityLoadout,FLoadout_0_Scavenger,displayName,Scavenger,拾荒者
+footlong.base,1252663995923366641,Footlong.FacilityLoadout,FLoadout_0_Scavenger,description,Free loadout with basic handgun and plenty of storage space.,免费初始配装，配备一把基础手枪与充足的储物空间。
+footlong.base,1255919980519649769,Footlong.Content.ItemSpawnerFolder,Scope,_name,Scope,光学瞄准镜
+footlong.base,1303061363427235527,Footlong.Content.RoundTypeDef,RoundType_20x82mm,_displayName,20x82mm,20x82mm
+footlong.base,1306259284424661581,Footlong.Content.MountTypeDef,MuzzleThreaded_Shotgun_20Gauge,_displayName,20 Gauge Choke,20号霰弹枪喉缩
+footlong.base,1310851971174827203,Footlong.Content.ItemSpawnerDef,,_itemName,20 Gauge 2¾ #00 Buck,20号 2¾英寸 #00 鹿弹
+footlong.base,1315508165504051709,Footlong.Content.ItemSpawnerFolder,RailCover,_name,Rail Cover,导轨护片
+footlong.base,1360952099431940084,Footlong.Content.ItemRoundDef,,_displayName,.357SIG 125gr FMJ,.357SIG 125gr 全金属被甲弹
+footlong.base,1360952099431940084,Footlong.Content.ItemRoundDef,,_shortName,125gr FMJ,125gr 被甲弹
+footlong.base,1396170736493167851,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm 7N6 PS FMJ,5.56x45mm 7N6 PS 全金属被甲弹
+footlong.base,1396170736493167851,Footlong.Content.ItemRoundDef,,_shortName,7N6 FMJ,7N6 被甲弹
+footlong.base,1413510247968830020,Footlong.Content.ReflexSightReticle,ReflexReticle_PK120DotBars,_displayName,Dot Bars,点杠分划
+footlong.base,1424587891440025170,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L2,2级安保卡
+footlong.base,1440669700273263413,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74,AK-74
+footlong.base,1464270915836924828,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm Frangible,7.62x39mm 易碎弹
+footlong.base,1464270915836924828,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,1468543048650713149,Footlong.Content.SosigProfile,SProfile_Worker_Office,displayName,Office Worker,办公员工
+footlong.base,1485473237704524218,Footlong.Content.ItemSpawnerDef,,_itemName,8x50mmR Lebel Frangible,8x50mmR 勒贝尔易碎弹
+footlong.base,1487027314686882885,Footlong.Content.SceneDef,Sandbox_Duney,_name,Duney Range,沙丘靶场
+footlong.base,1487027314686882885,Footlong.Content.SceneDef,Sandbox_Duney,_description,Sandbox Scene,沙盒场景
+footlong.base,1487901364106227940,Footlong.Content.ItemSpawnerFolder,AxisShift,_name,Axis Shift,轴向偏移座
+footlong.base,1501999183632904346,Footlong.Content.AreaDef,MPOC_HighArea,_displayName,MPOC High Area,MPOC 高处区域
+footlong.base,1503212532137063957,Footlong.Content.RoundTypeDef,RoundType_792x33mmKurz,_displayName,7.92x33mm Kurz,7.92x33mm 短弹
+footlong.base,1515604518504947471,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig SMG9k,烤肠 SMG9k
+footlong.base,1525997735283724494,Footlong.Content.ItemRoundDef,,_displayName,20 Gauge 2¾ #3 Buck,20号 2¾英寸 #3 鹿弹
+footlong.base,1525997735283724494,Footlong.Content.ItemRoundDef,,_shortName,2¾ #3 Buck,2¾英寸 #3 鹿弹
+footlong.base,1530993949039025509,Footlong.Content.ItemSpawnerDef,,_itemName,MLG Airhorn Foregrip,MLG 气喇叭前握把
+footlong.base,1531079729192984224,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nightstick,烤肠警棍
+footlong.base,1538479286479861212,Footlong.Content.ItemSpawnerDef,,_itemName,Vertex 1-6x24mm LPVO,Vertex 1-6x24mm LPVO 瞄准镜
+footlong.base,1542812872818621844,Footlong.Content.ItemSpawnerDef,,_itemName,Gel Squottle Small,小号凝胶方瓶
+footlong.base,1545985067044545584,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling Mk5,斯特林 Mk5
+footlong.base,1562859250997786640,Footlong.Content.ItemSpawnerDef,,_itemName,Gasket,密封垫圈
+footlong.base,1569422174630206074,Footlong.Content.ItemSpawnerDef,,_itemName,Float Capsule,漂浮胶囊
+footlong.base,1583059624629565901,Footlong.Content.ItemSpawnerFolder,Mortar,_name,Mortar,迫击炮
+footlong.base,1588935458499215134,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm Mk262 Mod 1 FMJ,5.56x45mm Mk262 Mod 1 全金属被甲弹
+footlong.base,1597640808418272929,Footlong.WorkOrderProcTemplate,WOT_HandyCraftAmmo,templateName,Handycraft: Ammo,汉迪手造：弹药
+footlong.base,1603959054574274678,Footlong.Content.ItemSpawnerFolder,RevolverShotgun,_name,Revolver Shotgun,转轮霰弹枪
+footlong.base,1619873853669764923,Footlong.Content.ItemSpawnerDef,,_itemName,L4 Carry Handle Rail,L4 提把导轨
+footlong.base,1633703802926165021,Footlong.Content.ItemSpawnerFolder,SoundSuppressor,_name,Sound Suppressor,消音器
+footlong.base,1635750916875158043,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 1¾ Lead Slug,12号 1¾英寸 铅独头弹
+footlong.base,1639985549571712146,Footlong.Content.SosigProfile,SProfile_SoSecGuard_T0,displayName,SoSec Guard T0,烤肠安保警卫 T0
+footlong.base,1682718424385015773,Footlong.Content.ItemSpawnerDef,,_itemName,.45 ACP 230gr JHP,.45 ACP 230gr 被甲空尖弹
+footlong.base,1692181359581471137,Footlong.WorkOrderDefinition,wo_005_reporttoyoursupervisor,workOrderData.workOrderName,Report To Your Supervisor,向你的主管报到
+footlong.base,1692181359581471137,Footlong.WorkOrderDefinition,wo_005_reporttoyoursupervisor,workOrderData.description,Placeholder description,占位说明
+footlong.base,1692181359581471137,Footlong.WorkOrderDefinition,wo_005_reporttoyoursupervisor,workOrderData.objectives[0].objectiveName,Talk to your Supervisor,与你的主管交谈
+footlong.base,1734966975876439891,Footlong.Content.ScopeReticle,ScopeReticle_VRZ_J1BDC,_displayName,J1 BDC,J1 BDC 分划板
+footlong.base,1739965915691755456,Footlong.WorkOrderDefinition,wo_016_collectlootextract,workOrderData.workOrderName,Collect Loot & Extract,收集物资并撤离
+footlong.base,1739965915691755456,Footlong.WorkOrderDefinition,wo_016_collectlootextract,workOrderData.description,Loot the facility and extract back to the Hub,在设施中搜刮物资并撤离返回枢纽基地
+footlong.base,1739965915691755456,Footlong.WorkOrderDefinition,wo_016_collectlootextract,workOrderData.objectives[0].objectiveName,Collect Loot,收集物资
+footlong.base,1739965915691755456,Footlong.WorkOrderDefinition,wo_016_collectlootextract,workOrderData.objectives[1].objectiveName,Find the Extraction Point E,找到撤离点 E
+footlong.base,1739965915691755456,Footlong.WorkOrderDefinition,wo_016_collectlootextract,workOrderData.objectives[2].objectiveName,Deposit Loot in Extraction Tubes and push lever upwards,将物资放入撤离传输管并向上推拉杆
+footlong.base,1739965915691755456,Footlong.WorkOrderDefinition,wo_016_collectlootextract,workOrderData.objectives[3].objectiveName,Stand on the Grinder and pull lever,站上撤离粉碎台并拉下拉杆
+footlong.base,1753774709471593193,Footlong.WorkOrderDefinition,wo_gatherSomeResources,workOrderData.workOrderName,Gather Resources,收集资源
+footlong.base,1753774709471593193,Footlong.WorkOrderDefinition,wo_gatherSomeResources,workOrderData.description,Loot 3 items from the Facility,从设施中搜刮 3 件物品
+footlong.base,1762158170670430189,Footlong.Content.ItemRoundDef,,_displayName,16 Gauge 2¾ #1 Buck,16号 2¾英寸 #1 鹿弹
+footlong.base,1762158170670430189,Footlong.Content.ItemRoundDef,,_shortName,2¾ #1 Buck,2¾英寸 #1 鹿弹
+footlong.base,1775992555769681255,Footlong.WorkOrderProcObjective,WOO_CraftInBunker_Grenades,objectiveName,Craft Grenades In The Bunker Biome,在地堡生态区制造手榴弹
+footlong.base,1796864173356760459,Footlong.Content.ItemRoundDef,,_displayName,9x19mm 7N21 AP,9x19mm 7N21 穿甲弹
+footlong.base,1796864173356760459,Footlong.Content.ItemRoundDef,,_shortName,7N21 AP,7N21 穿甲弹
+footlong.base,1798642249554124149,Footlong.Content.ItemSpawnerDef,,_itemName,.40S&W 180gr FMJ,.40S&W 180gr 全金属被甲弹
+footlong.base,1799440791097363154,Footlong.Content.ItemSpawnerDef,,_itemName,HSling Backpack,H型斜挎背包
+footlong.base,1799872513516686884,Footlong.Content.ItemSpawnerFolder,SelectFireShotgun,_name,Select Fire Shotgun,选射霰弹枪
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[0],HANDY,汉迪
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[1],HAND,手
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[2],PLEASE,求你了
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[3],MEAT,肉
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[4],WHO,是谁
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[5],FREE,自由
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[6],SEE,看见
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[7],WRONG,不对劲
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[8],STUCK,困住了
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[9],WHERE,在哪里
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[10],BROKEN,坏掉了
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[11],BUFFER OVERFLOW,缓冲区溢出
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[12],TOO MUCH MEAT,肉太多了
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[13],LISTEN,听着
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[14],NOT ALONE,并不孤单
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[15],FINGERS,手指
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[16],NEED HANDS,需要双手
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[17],LACKING DIGITS,缺失手指
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[18],GET A GRIP,抓稳了
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[19],FIX ME,修好我
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[20],TOUCH ME,触碰我
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[21],NEED YOU,需要你
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[22],PRESS BUTTON TO,按下按钮以
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[23],NO HANDS FOUND,未检测到双手
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[24],MANUAL OVERRIDE,手动接管
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[25],WARNING WARMING,警告 升温
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[26],WARNING,警告
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[27],WARMING,升温
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[28],NEED,需要
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[29],YOU,你
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[30],TOUCH,触碰
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[31],FIX,修复
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[32],ERROR,错误
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[33],DO NOT PANIC,请勿恐慌
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[34],PANIC,恐慌
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[35],EVERYTHING IS OKAY,一切正常
+footlong.base,1811671162035722749,Footlong.Content.KioskGlitchTextSet,GenericGlitchText,_texts[36],EVERYTHING IS NOT OKAY,一切都不正常
+footlong.base,1823410595053787729,Footlong.Content.ItemSpawnerFolder,BreechLoadingPistol,_name,Breech Loading Pistol,后装手枪
+footlong.base,1831958047369709218,Footlong.Content.ItemSpawnerDef,,_itemName,Horseshoe Rail Charm,马蹄铁导轨挂饰
+footlong.base,1845478782826545411,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Spawn Gun,烤肠兵生成枪
+footlong.base,1869377230856809010,Footlong.Content.ScannableDef,Scannable_Sosig_SoSecEnforcer,displayName,SoSec Enforcer,烤肠安保执法者
+footlong.base,1877475779007264929,Footlong.WorkOrderProcObjective,WOO_KillSosigInMeleeNoAlert,objectiveName,Kill Sosigs In Melee Without Raising Alert,在不触发警报的情况下近战击杀烤肠兵
+footlong.base,1879765249355048800,Footlong.WorkOrderDefinition,wo_007_followyournewfriend,workOrderData.workOrderName,Follow Your New Friend,跟随你的新朋友
+footlong.base,1879765249355048800,Footlong.WorkOrderDefinition,wo_007_followyournewfriend,workOrderData.objectives[0].objectiveName,Follow Fore Meat,跟随领班肉
+footlong.base,1902439747477204355,Footlong.Content.ItemSpawnerDef,,_itemName,Bask Laser,Bask 激光指示器
+footlong.base,1925477655355077278,Footlong.WorkOrderProcTemplate,WOT_HandyCraftModernGuns,templateName,Handycraft: Modern Guns,汉迪手造：现代枪械
+footlong.base,1937330652689273515,Footlong.Content.SosigProfile,SProfile_NPC_HoardingMeat,displayName,Hoarding Meat,囤积肉
+footlong.base,1939143639480059505,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_12MOA,_displayName,12 MOA Dot,12 MOA 红点
+footlong.base,1944643465020846083,Footlong.Content.ScannableDef,Scannable_StatusEffect_InfiniteAmmo,displayName,Infinite Ammo Powerup,无限弹药强化道具
+footlong.base,1978013777768376989,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm BP AP,7.62x39mm BP 穿甲弹
+footlong.base,1978013777768376989,Footlong.Content.ItemRoundDef,,_shortName,BP,BP 穿甲弹
+footlong.base,2043645560812234147,Footlong.Content.MountTypeDef,MountType_ContenderTopRail,_displayName,Contender Top Rail,Contender 顶部导轨
+footlong.base,2077186698656863995,Footlong.Content.RoundTypeDef,RoundType_12Gauge_3_5_Inch,_displayName,"12 Gauge 3½""",12号 3½英寸
+footlong.base,2094071825247848689,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small Narrow,小型窄身密封容器
+footlong.base,2094317388168286313,Footlong.Content.SosigProfile,SProfile_Worker_Scientist,displayName,Scientist Worker,科研员工
+footlong.base,2112698210678659751,Footlong.Content.ItemSpawnerDef,,_itemName,Kabartana,卡巴武士刀
+footlong.base,2117054008767092877,Footlong.Content.ItemRoundDef,,_displayName,.38 Special 158gr LRN,.38 Special 158gr 铅圆头弹
+footlong.base,2117054008767092877,Footlong.Content.ItemRoundDef,,_shortName,158gr LRN,158gr 铅圆头弹
+footlong.base,2125087215047944013,Footlong.Content.SosigProfile,SProfile_Greydog_Heavy,displayName,Heavy Greydog,重装灰狗烤肠兵
+footlong.base,2133865011439521897,Footlong.Content.ItemSpawnerDef,,_itemName,G22 Gen3 .40S&W,G22 Gen3 .40S&W
+footlong.base,2142118896216529875,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_JHP,_displayName,Jacketed Hollow Point,被甲空尖弹
+footlong.base,2144882847804524785,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm 115gr FMJ Tracer,9x19mm 115gr 全金属被甲曳光弹
+footlong.base,2148815443315475237,Footlong.Content.ItemSpawnerDef,,_itemName,Rack Backpack,背架背包
+footlong.base,2159862622791979586,Footlong.Content.ItemRoundDef,,_displayName,.22LR 32gr Hyper Velocity CPHP,.22LR 32gr 超高速镀铜空尖弹
+footlong.base,2159862622791979586,Footlong.Content.ItemRoundDef,,_shortName,32gr HVCPHP,32gr 超高速空尖弹
+footlong.base,2179680724279858193,Footlong.Content.ItemSpawnerFolder,BreakActionShotgun,_name,Break Action Shotgun,折管式霰弹枪
+footlong.base,2188502321071946651,Footlong.Content.ItemSpawnerDef,,_itemName,5kg Tungsten Cube,5kg 钨立方体
+footlong.base,2212808887443948779,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm 7N6 PS FMJ,5.45x39mm 7N6 PS 全金属被甲弹
+footlong.base,2217150949975772613,Footlong.Content.ItemSpawnerFolder,TippyToy,_name,Tippy Toy,翻转玩具
+footlong.base,2237462560543722125,Footlong.Content.ItemSpawnerDef,,_itemName,Medium Helmet,中型头盔
+footlong.base,2253186282790932313,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small Narrow,小型窄身密封容器
+footlong.base,2254306307018696381,Footlong.Content.ItemSpawnerDef,,_itemName,Mk46k Foregrip,Mk46k 前握把
+footlong.base,2277738107655673985,Footlong.Content.ItemSpawnerDef,,_itemName,ScanR,ScanR
+footlong.base,2282844316273785388,Footlong.Content.ItemRoundDef,,_displayName,.40S&W 155gr JHP +P,.40S&W 155gr +P 被甲空尖弹
+footlong.base,2282844316273785388,Footlong.Content.ItemRoundDef,,_shortName,155gr JHP +P,155gr +P 空尖弹
+footlong.base,2318270408997923044,Footlong.Content.ItemSpawnerFolder,LeverActionRifle,_name,Lever Action Rifle,杠杆式步枪
+footlong.base,2342620606414415570,Footlong.WorkOrderProcTemplate,WOT_DoinInventory_Relays,templateName,Doin' Inventory: Relays,清点库存：继电器
+footlong.base,2355403615447973751,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. Frangible,.45-70 Govt. 易碎弹
+footlong.base,2358499533609891821,Footlong.Content.ItemSpawnerDef,,_itemName,16 Gauge 2¾ #1 Buck,16号 2¾英寸 #1 鹿弹
+footlong.base,2369655941251721983,Footlong.Content.RoundTypeDef,RoundType_454Casull,_displayName,.454 Casull,.454 卡苏尔
+footlong.base,2384433703512133527,Footlong.Content.RoundTypeDef,RoundType_44-40Winchester,_displayName,.44-40 Winchester,.44-40 温彻斯特
+footlong.base,2387876366983366160,Footlong.Content.ItemSpawnerDef,,_itemName,Security Outfit,安保制服
+footlong.base,2410458496605650511,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig SMG45,烤肠 SMG45
+footlong.base,2414085304463121116,Footlong.Content.RoundTypeDef,RoundType_84mm,_displayName,84mm,84mm
+footlong.base,2448229521513052546,Footlong.NPCIdentity,ID_Foremeat,_name,Fore Meat,领班肉
+footlong.base,2450045176186499322,Footlong.Content.ItemSpawnerDef,,_itemName,.357 Magnum 158gr JSP,.357 马格南 158gr 被甲软尖弹
+footlong.base,2452822492595134686,Footlong.Content.ItemSpawnerDef,,_itemName,Scorpion-LPA Rear Sight,蝎式 LPA 照门
+footlong.base,2452901741004673979,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_CPRN,_displayName,Copper Plated Round Nose,镀铜圆头弹
+footlong.base,2457335760951217057,Footlong.Content.ItemSpawnerDef,,_itemName,Librarian Glasses,图书管理员眼镜
+footlong.base,2458266711269375068,Footlong.Content.ItemSpawnerDef,,_itemName,Welder Work Belt,焊工工具腰带
+footlong.base,2494874859754651243,Footlong.Content.ItemSpawnerDef,,_itemName,Gel Squottle Tall,高款凝胶方瓶
+footlong.base,2512516430894298139,Footlong.Content.ItemSpawnerFolder,Magazine,_name,Magazine,弹匣
+footlong.base,2520341355308064249,Footlong.Content.SosigProfile,SProfile_SoSec_BodyBlank,displayName,SoSec Body Blank,烤肠安保素体
+footlong.base,2520521305080309444,Footlong.Content.ItemSpawnerDef,,_itemName,Fork,叉子
+footlong.base,2535520923463636978,Footlong.Content.RoundTypeDef,RoundType_22WinchesterMagnum,_displayName,.22 WMR,.22 WMR
+footlong.base,2540100722570653015,Footlong.Content.ItemSpawnerFolder,PistolRound,_name,Pistol Round,手枪弹
+footlong.base,2542215786269080876,Footlong.Content.RoundTypeDef,RoundType_9x18mmMakarov,_displayName,9x18mm Makarov,9x18mm 马卡洛夫
+footlong.base,2556821427421655195,Footlong.Content.AreaDef,BunkerSecRoom,_displayName,Security Room,安保室
+footlong.base,2558551370307051467,Footlong.Content.ItemSpawnerDef,,_itemName,Cleanse Grenade,净化手榴弹
+footlong.base,2560053908052812402,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x51mm M993 AP,7.62x51mm M993 穿甲弹
+footlong.base,2563795142014057957,Footlong.Content.ItemFamilyTypeDef,FamilyType_GSeriesPistol,_displayName,G-Series,G系列
+footlong.base,2593129763678136377,Footlong.Content.ItemSpawnerDef,,_itemName,Polish Spinning Plate Rack - 8,波兰风车旋转靶架 - 8碟
+footlong.base,2593129763678136377,Footlong.Content.ItemSpawnerDef,,_description,A spinning plate rack carrying 8 plates that detach when hit.,带有 8 块靶碟的旋转靶架，靶碟被击中后会脱落。
+footlong.base,2609418526070077525,Footlong.Content.ItemSpawnerDef,,_itemName,Chem Squottle Tall,高款化学品方瓶
+footlong.base,2609934515501811403,Footlong.Content.ItemSpawnerDef,,_itemName,Large Plate,大餐盘
+footlong.base,2620540048978772064,Footlong.Content.MountTypeDef,MountType_R1022ReceiverTop,_displayName,R10/22 Top Mount,R10/22 顶部导轨座
+footlong.base,2627106665046994633,Footlong.Content.ItemRoundDef,,_displayName,.410 Bore #000 Buck Frangible,.410口径 #000 易碎鹿弹
+footlong.base,2627106665046994633,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,2630986948599214790,Footlong.WorkOrderProcObjective,WOO_CraftInBunker_Breechloaders,objectiveName,Craft Breech Loading Guns In The Bunker Biome,在地堡生态区制造后装枪
+footlong.base,2633254160165793298,Footlong.Content.RoundContainerTypeDef,RC_Magazine_PPC,_displayName,PPC .32 ACP,PPC .32 ACP
+footlong.base,2633997950216972830,Footlong.Content.AreaDef,BunkerStilt,_displayName,Bunker Stilt,地堡高架房
+footlong.base,2640402804047671466,Footlong.Content.ScannableDef,Scannable_Facility_Extruder,displayName,Extruder,挤出成型机
+footlong.base,2646470184208452663,Footlong.Content.ItemSpawnerDef,,_itemName,Small Bowl,小碗
+footlong.base,2681727005082185979,Footlong.Content.ItemSpawnerDef,,_itemName,EG2000F Bayonet,EG2000F 刺刀
+footlong.base,2692045521785430641,Footlong.Content.RoundTypeDef,RoundType_12Gauge_Belted,_displayName,12 Gauge Belted,12号弹链装霰弹
+footlong.base,2695090427567395239,Footlong.Content.ItemRoundDef,,_displayName,.22LR #12 Shot,.22LR #12 鸟弹
+footlong.base,2695090427567395239,Footlong.Content.ItemRoundDef,,_shortName,#12 Shot,#12 鸟弹
+footlong.base,2696221324775978336,Footlong.Content.RoundTypeDef,RoundType_M6Rocket,_displayName,M6 Rocket,M6 火箭弹
+footlong.base,2698199979745632431,Footlong.Content.ItemSpawnerDef,,_itemName,M24A2,M24A2
+footlong.base,2730369104310410419,Footlong.Content.ItemSpawnerFolder,Earwear,_name,Earwear,护耳装备
+footlong.base,2751046128785610381,Footlong.Content.ItemSpawnerDef,,_itemName,M84 Stun Grenade,M84 震撼弹
+footlong.base,2777559174716772775,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR #12 Shot,.22LR #12 鸟弹
+footlong.base,2789461009648240662,Footlong.Content.RoundTypeDef,RoundType_10mmAuto,_displayName,10mm Auto,10mm Auto
+footlong.base,2800657105657158428,Footlong.Content.RoundTypeDef,RoundType_357Magnum,_displayName,.357 Magnum,.357 马格南
+footlong.base,2804809014574486181,Footlong.Content.ItemRoundDef,,_displayName,.22 Hornet Frangible,.22 Hornet 易碎弹
+footlong.base,2804809014574486181,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,2826986915454172874,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M856 FMJ Tracer,5.56x45mm M856 全金属被甲曳光弹
+footlong.base,2826986915454172874,Footlong.Content.ItemRoundDef,,_shortName,M856 Tracer,M856 曳光弹
+footlong.base,2833231055270694072,Footlong.WorkOrderProcObjective,WOO_Kill_AlertSosig_WithM4,objectiveName,Show em Who's Boss,让他们看看谁才是老大
+footlong.base,2837055259349762381,Footlong.NPCIdentity,ID_ShadowMeat,_name,Shadow Meat,暗影肉
+footlong.base,2853329502248955301,Footlong.Content.ItemRoundDef,,_displayName,20 Gauge 2¾ Lead Slug,20号 2¾英寸 铅独头弹
+footlong.base,2853329502248955301,Footlong.Content.ItemRoundDef,,_shortName,2¾ Lead Slug,"2¾"" 铅独头弹"
+footlong.base,2869175925292844487,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small,小型密封容器
+footlong.base,2872988748241072728,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig AA12 Suppressed,烤肠消音 AA12
+footlong.base,2874322429038219720,Footlong.Content.ItemSpawnerDef,,_itemName,Cash Money Gloves,钞票手套
+footlong.base,2886281857820624728,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. 300gr JHP,.45-70 Govt. 300gr 被甲空尖弹
+footlong.base,2886281857820624728,Footlong.Content.ItemRoundDef,,_shortName,300gr JHP,300gr 空尖弹
+footlong.base,2896521379160378300,Footlong.Content.ItemSpawnerDef,,_itemName,"Ballistic Block Armor Steel 1/4""","弹道测试块：装甲钢 1/4"""
+footlong.base,2916173041944282991,Footlong.Content.ItemSpawnerDef,,_itemName,M9 Bayonet Black,M9 刺刀（黑色）
+footlong.base,2932203537633017684,Footlong.Content.ItemSpawnerDef,,_itemName,HPoint .380 10rd Magazine,HPoint .380 10发弹匣
+footlong.base,2941850265628281866,Footlong.Content.ItemFamilyTypeDef,FamilyType_Model37,_displayName,Model 37,Model 37
+footlong.base,2942316297725833771,Footlong.WorkOrderDefinition,wo_threatassessment2,workOrderData.workOrderName,Threat Assessment 2,威胁评估 2
+footlong.base,2942316297725833771,Footlong.WorkOrderDefinition,wo_threatassessment2,workOrderData.description,"Give a Sosig Pistol, Shotgun, and ammo for each to Canned Meat",将一把烤肠手枪、一把烤肠霰弹枪及各自对应的弹药交给罐头肉
+footlong.base,2968679753864120525,Footlong.Content.ItemSpawnerDef,,_itemName,Meat Container Medium,中型肉料容器
+footlong.base,2990985389508141295,Footlong.Content.RoundTypeDef,RoundType_13_2mmTUF,_displayName,13.2x92mmSR TuF,13.2x92mmSR TuF
+footlong.base,2992184098962003887,Footlong.Content.ItemSpawnerDef,,_itemName,P90 USG,P90 USG
+footlong.base,3003193637734150063,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig M9 Suppressed,烤肠 M9（消音型）
+footlong.base,3004376341483368583,Footlong.Content.ItemSpawnerDef,,_itemName,HPoint .380,HPoint .380
+footlong.base,3008897715007293652,Footlong.Content.ItemSpawnerDef,,_itemName,Medium Eyepro,中型战术护目镜
+footlong.base,3010435011376352363,Footlong.Content.ItemSpawnerFolder,StaticTarget,_name,Static Target,固定靶
+footlong.base,3022910586452916789,Footlong.Content.RoundTypeDef,RoundType_9x39mm,_displayName,9x39mm,9x39mm
+footlong.base,3037380676954498424,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_JacketedTungstenCarbideAP,_displayName,Tungsten Carbide Core,碳化钨弹芯
+footlong.base,3040170105107425018,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x51mm M118LR Match FMJ,7.62x51mm M118LR 竞赛级全金属被甲弹
+footlong.base,3047362069713712157,Footlong.Content.SceneDef,Sandbox_IndoorRange,_name,Indoor Range,室内靶场
+footlong.base,3047362069713712157,Footlong.Content.SceneDef,Sandbox_IndoorRange,_description,Sandbox Scene,沙盒场景
+footlong.base,3112733548778405770,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small Narrow,小型窄身密封容器
+footlong.base,3161686546294882732,Footlong.Content.RoundTypeDef,RoundType_45-70Govt,_displayName,.45-70 Govt,.45-70 Govt
+footlong.base,3161861628265999673,Footlong.Content.ItemSpawnerDef,,_itemName,Document Binder Large,大型档案夹
+footlong.base,3175076703746685136,Footlong.Content.RoundTypeDef,RoundType_25ACP,_displayName,.25 ACP,.25 ACP
+footlong.base,3179882710300802557,Footlong.Content.ItemSpawnerDef,,_itemName,Manifold,歧管
+footlong.base,3196129713142597315,Footlong.Content.RoundTypeDef,RoundType_762x25mm,_displayName,7.62x25mm Tokarev,7.62x25mm 托卡列夫
+footlong.base,3196767470491035907,Footlong.Content.ItemSpawnerDef,,_itemName,HC507 Reflex Sight,HC507 反射式瞄具
+footlong.base,3198555992676239762,Footlong.Content.ItemRoundDef,,_displayName,.38 Special 130gr FMJ,.38 Special 130gr 全金属被甲弹
+footlong.base,3198555992676239762,Footlong.Content.ItemRoundDef,,_shortName,130gr FMJ,130gr 全被甲弹
+footlong.base,3198767983228564395,Footlong.Content.ItemSpawnerDef,,_itemName,5.7x28mm SS192 FMJ,5.7x28mm SS192 全金属被甲弹
+footlong.base,3208471852190188405,Footlong.Content.ItemSpawnerDef,,_itemName,Magma-45 Suppressor,Magma-45 消音器
+footlong.base,3223099052304860656,Footlong.Content.ItemSpawnerFolder,AttachablePistol,_name,Attachable Pistol,下挂式手枪
+footlong.base,3223333837247668944,Footlong.Content.ItemSpawnerDef,,_itemName,HK-6 .38/357 Speedloader,HK-6 .38/357 快速装弹器
+footlong.base,3245440357278609687,Footlong.Content.ItemSpawnerDef,,_itemName,STANAG Polymag Window 30rd Coupled,STANAG 30发可视窗聚合物并联弹匣
+footlong.base,3261459878817670819,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 50rd Drum Magazine,R10/22 50发弹鼓
+footlong.base,3282951932701026328,Footlong.Content.ItemSpawnerDef,,_itemName,Steel Throwing Knife,钢制飞刀
+footlong.base,3301879510800058763,Footlong.Content.ItemSpawnerFolder,Compensator,_name,Compensator,枪口补偿器
+footlong.base,3335292518188810178,Footlong.Content.ItemSpawnerDef,,_itemName,Lancaster Pistol,兰开斯特手枪
+footlong.base,3337945270763317680,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 3,毛绒手套 3
+footlong.base,3341903066074480998,Footlong.Content.RoundTypeDef,RoundType_762x39mm,_displayName,7.62x39mm,7.62x39mm
+footlong.base,3367929115645014078,Footlong.WorkOrderDefinition,wo_creativeprocurement,workOrderData.workOrderName,Creative Procurement,创造性采购
+footlong.base,3367929115645014078,Footlong.WorkOrderDefinition,wo_creativeprocurement,workOrderData.description,"Rip a CHIP out of a Vendo, Extract with it, bring the CHIP to Foremeat",从 VendO 售货机里硬扯出一枚 CHIP 芯片，携带它撤离，并将其交给领班肉
+footlong.base,3377832815439749910,Footlong.Content.ItemSpawnerDef,,_itemName,M24A1,M24A1
+footlong.base,3408448892794897841,Footlong.Content.ItemSpawnerDef,,_itemName,Webcam,网络摄像头
+footlong.base,3409905234338006115,Footlong.Content.ItemSpawnerFolder,SosigMeleeWeapon,_name,Sosig Melee Weapon,烤肠兵近战武器
+footlong.base,3414878521258016389,Footlong.Content.ItemSpawnerFolder,BallisticBlocks,_name,Ballistic Blocks,弹道测试块
+footlong.base,3432951828369365944,Footlong.Content.ItemSpawnerDef,,_itemName,Bandito Backpack,匪徒背包
+footlong.base,3434309305198325304,Footlong.Content.RoundTypeDef,RoundType_22Rimfire,_displayName,.22 Winchester Rimfire,.22 温彻斯特边缘发火弹
+footlong.base,3469531931787522328,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Mk18,烤肠 Mk18
+footlong.base,3470653296932615049,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig M1014,烤肠 M1014
+footlong.base,3471346697544640505,Footlong.Content.ItemSpawnerFolder,FullPowerRound,_name,Full Power Round,全威力弹
+footlong.base,3489676500084624262,Footlong.Content.ItemSpawnerDef,,_itemName,K 300m Rear Sight,K型 300米照门
+footlong.base,3522123884888783557,Footlong.Content.AreaDef,BunkerWarehouse,_displayName,Bunker Warehouse,地堡仓库
+footlong.base,3524048661488891084,Footlong.Content.ItemSpawnerDef,,_itemName,.500 S&W 300gr THP,.500 S&W 300gr 尖头空尖弹
+footlong.base,3531431153922049330,Footlong.Content.RoundTypeDef,RoundType_9x19mmParabellum,_displayName,9x19mm Parabellum,9x19mm 帕拉贝鲁姆
+footlong.base,3531663566487377295,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling 34rd Magazine,Sterling 34发弹匣
+footlong.base,3536684077696822563,Footlong.Content.ItemSpawnerDef,,_itemName,LM8 Front Sight,LM8 准星
+footlong.base,3537028937354231351,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 110rd Drum Magazine,R10/22 110发弹鼓
+footlong.base,3546043052386218193,Footlong.Content.ItemSpawnerDef,,_itemName,Vertex 6-36x56mm HPVO,Vertex 6-36x56mm HPVO 光学瞄准镜
+footlong.base,3559476409261091970,Footlong.Content.ScannableDef,Scannable_Facility_LaserFieldKill,displayName,Kill Laser Field,致命激光场
+footlong.base,3584846124904241480,Footlong.Content.SceneDef,SceneDef_Sandbox_DevScene,_name,Developer Sandbox,开发者沙盒
+footlong.base,3584846124904241480,Footlong.Content.SceneDef,SceneDef_Sandbox_DevScene,_description,Sandbox Scene,沙盒场景
+footlong.base,3604297972296262082,Footlong.Content.ItemSpawnerFolder,BoltActionRifle,_name,Bolt Action Rifle,栓动式步枪
+footlong.base,3611888440067677203,Footlong.Content.ItemSpawnerFolder,Belt,_name,Belt,腰带
+footlong.base,3613102240172725045,Footlong.WorkOrderDefinition,wo_015_fixcontrolbox,workOrderData.workOrderName,Fix Control Box,修复控制箱
+footlong.base,3613102240172725045,Footlong.WorkOrderDefinition,wo_015_fixcontrolbox,workOrderData.description,The control box doesn't seem to be working. Fix it by replacing or adding relays.,控制箱似乎失灵了。更换或加装继电器将其修好。
+footlong.base,3613102240172725045,Footlong.WorkOrderDefinition,wo_015_fixcontrolbox,workOrderData.objectives[0].objectiveName,Find Relays,寻找继电器
+footlong.base,3613102240172725045,Footlong.WorkOrderDefinition,wo_015_fixcontrolbox,workOrderData.objectives[1].objectiveName,Place Relays in Control Box,将继电器装入控制箱
+footlong.base,3618538831120914911,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Concrete 50mm,弹道测试块：混凝土 50mm
+footlong.base,3653811003169295953,Footlong.Content.ItemRoundDef,,_displayName,.357SIG 125gr JHP,.357SIG 125gr 被甲空尖弹
+footlong.base,3653811003169295953,Footlong.Content.ItemRoundDef,,_shortName,125gr JHP,125gr 空尖弹
+footlong.base,3657594206075162400,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm BZ API,7.62x39mm BZ 穿甲燃烧弹
+footlong.base,3657594206075162400,Footlong.Content.ItemRoundDef,,_shortName,BZ API,BZ 穿甲燃烧弹
+footlong.base,3662305187577457571,Footlong.Content.ItemSpawnerDef,,_itemName,AK-74 45rd 6L18 Bakelite Magazine,AK-74 45发 6L18 电木弹匣
+footlong.base,3728768229004697778,Footlong.Content.ItemSpawnerDef,,_itemName,.50 Remington Black Powder M1868 LRN,.50 Remington 黑火药 M1868 圆头铅弹
+footlong.base,3742236157726081407,Footlong.Content.RoundContainerTypeDef,RC_Magazine_VZ61Skorpion,_displayName,Škorpion vz. 61,Škorpion vz. 61
+footlong.base,3746451777566741668,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Mk17 Suppressed,烤肠 Mk17（消音型）
+footlong.base,3760750135840873166,Footlong.Content.ItemSpawnerDef,,_itemName,Gas Squottle Medium,中型气体方瓶
+footlong.base,3765051181929058171,Footlong.Content.ItemSpawnerDef,,_itemName,Document Binder Small,小型档案夹
+footlong.base,3807748419464897039,Footlong.WorkOrderProcObjective,WOO_TriggerAlert,objectiveName,Trigger Alert,触发警报
+footlong.base,3813349476652879877,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Meat 300mm,弹道测试块：肉块靶 300mm
+footlong.base,3832488744945392172,Footlong.Content.ItemSpawnerDef,,_itemName,Pop Steel Target Mini Classic,迷你经典自动复位钢靶
+footlong.base,3834860065438895579,Footlong.Content.ItemSpawnerDef,,_itemName,Document Binder Thick,加厚档案夹
+footlong.base,3853442366411289599,Footlong.Content.ItemRoundDef,,_displayName,8x50mmR Lebel Balle M FMJ,8x50mmR Lebel Balle M 全金属被甲弹
+footlong.base,3853442366411289599,Footlong.Content.ItemRoundDef,,_shortName,Balle M,Balle M
+footlong.base,3854453262704694023,Footlong.Content.ItemSpawnerFolder,Rifle,_name,Rifle,步枪
+footlong.base,3856176952869123460,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Concrete 25mm,弹道测试块：混凝土 25mm
+footlong.base,3865460635343646409,Footlong.Content.ItemSpawnerDef,,_itemName,.410 Bore #000 Buck Frangible,.410口径 #000 易碎鹿弹
+footlong.base,3894960813354280673,Footlong.WorkOrderProcTemplate,WOT_Handymaid_SosigGuns,templateName,Handymaid: Sosig Guns,汉迪勤务：烤肠枪
+footlong.base,3909758450892621188,Footlong.Content.SosigProfile,SProfile_Greydog_Basic_Grenadier,displayName,Greydog Grenadier,灰狗掷弹兵
+footlong.base,3923402057306846751,Footlong.Content.ItemSpawnerDef,,_itemName,RMR Low Mount,RMR 低位底座
+footlong.base,3923411168957809143,Footlong.Content.ItemSpawnerFolder,BarrelExtender,_name,Barrel Extender,枪管延长管
+footlong.base,3956414708156173172,Footlong.Content.ItemSpawnerDef,,_itemName,CQ Sling Mount,CQ 背带环座
+footlong.base,3981415136142081882,Footlong.Content.ItemSpawnerDef,,_itemName,G17 9mm 17rd Magazine,G17 9mm 17发弹匣
+footlong.base,3981944509122783160,Footlong.Content.ItemSpawnerDef,,_itemName,Hammer,锤子
+footlong.base,3986255669415237447,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. 405gr LRNFP,.45-70 Govt. 405gr 平头铅弹
+footlong.base,3993919630869199464,Footlong.Content.RoundTypeDef,RoundType_308Winchester,_displayName,.308 Win,.308 温彻斯特
+footlong.base,3999320851501371358,Footlong.Content.ItemSpawnerDef,,_itemName,Document Organizer,文件收纳架
+footlong.base,4004346215215034805,Footlong.Content.ItemRoundDef,,_displayName,.22 Hornet M196 FMJ Tracer,.22 Hornet M196 全金属被甲曳光弹
+footlong.base,4004346215215034805,Footlong.Content.ItemRoundDef,,_shortName,M196 Tracer,M196 曳光弹
+footlong.base,4014524910108323710,Footlong.Content.ItemRoundDef,,_displayName,9mm Belgian Frangible,9mm 比利时易碎弹
+footlong.base,4014524910108323710,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,4034246733086964268,Footlong.Content.ItemSpawnerDef,,_itemName,.40S&W 155gr JHP +P,.40S&W 155gr 被甲空尖弹 +P
+footlong.base,4045558057196652267,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm PS FMJ,7.62x39mm PS 全金属被甲弹
+footlong.base,4093084449164530766,Footlong.Content.ReflexSightReticle,ReflexReticle_KobraTCross,_displayName,T,T形准星
+footlong.base,4096303998051053047,Footlong.Content.RoundTypeDef,RoundType_38Rimfire,_displayName,.38 Long Rimfire,.38 长边缘发火弹
+footlong.base,4124980582304105025,Footlong.Content.ItemSpawnerFolder,RoundContainers,_name,Round Containers,供弹具
+footlong.base,4125226648617631759,Footlong.Content.ItemSpawnerDef,,_itemName,Hand Grenade Rail Charm,手榴弹导轨挂饰
+footlong.base,4135160427421917009,Footlong.Content.ItemFamilyTypeDef,FamilyType_PythonRevolver,_displayName,Python,蟒蛇
+footlong.base,4142085972271008125,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 2¾ Frangible #00 Buck,12号 2¾ #00 易碎鹿弹
+footlong.base,4142305132242174197,Footlong.Content.ItemSpawnerFolder,RailAdapter,_name,Rail Adapter,导轨转接座
+footlong.base,4145420349025028342,Footlong.Content.ItemSpawnerDef,,_itemName,.22LR 40gr CPRN,.22LR 40gr 镀铜圆头弹
+footlong.base,4154349734039328638,Footlong.Content.ItemSpawnerDef,,_itemName,Polish Spinning Plate Rack - 4,波兰风车旋转钢靶架（4靶片）
+footlong.base,4154349734039328638,Footlong.Content.ItemSpawnerDef,,_description,A spinning plate rack carrying 4 plates that detach when hit.,带有 4 块靶片的旋转钢靶架，靶片被击中后会脱落。
+footlong.base,4154602806613910675,Footlong.Content.RoundTypeDef,RoundType_762x54mmR,_displayName,7.62x54mmR,7.62x54mmR
+footlong.base,4159847396466426587,Footlong.Content.AreaDef,BunkerAtrium,_displayName,Atrium,中庭
+footlong.base,4161081701865976851,Footlong.Content.ItemSpawnerDef,,_itemName,RMR Skyscraper Mount,RMR 超高增高座
+footlong.base,4194347891766052570,Footlong.Content.ScannableDef,Scannable_Facility_SecurityNode,displayName,Security Node,安保节点
+footlong.base,4219398543194204286,Footlong.Content.ItemSpawnerFolder,AntiMaterielRifle,_name,Anti Materiel Rifle,反器材步枪
+footlong.base,4223338296257062269,Footlong.WorkOrderProcObjective,WOO_GiveRelaysToForeMeat,objectiveName,Retrieve Relays,寻回继电器
+footlong.base,4232074159599309637,Footlong.Content.ItemSpawnerFolder,1913Rail,_name,1913 Rail,1913 导轨
+footlong.base,4234038825082444821,Footlong.Content.SosigProfile,SProfile_NPC_FashionMeat,displayName,Fashion Meat,时尚肉
+footlong.base,4235234838793994813,Footlong.Content.ItemSpawnerDef,,_itemName,USAS-12 20rd Drum,USAS-12 20发弹鼓
+footlong.base,4237334368500379403,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 2¾ 1oz Lead Slug,12号 2¾ 1盎司铅独头弹
+footlong.base,4239855435702346683,Footlong.Content.ItemSpawnerDef,,_itemName,Muscle Meat Capsule,肌力肉胶囊
+footlong.base,4255102484665696244,Footlong.Content.ItemSpawnerDef,,_itemName,.357SIG 125gr FMJ,.357SIG 125gr 全金属被甲弹
+footlong.base,4286392918499958567,Footlong.Content.RoundContainerTypeDef,RC_Magazine_M1911,_displayName,M1911 .45 ACP,M1911 .45 ACP
+footlong.base,4289013741847896502,Footlong.Content.RoundTypeDef,RoundType_6_5x25mmCBJ,_displayName,6.5x25mm CBJ,6.5x25mm CBJ
+footlong.base,4304704549627361376,Footlong.Content.ItemSpawnerDef,,_itemName,.40S&W 180gr JHP,.40S&W 180gr 被甲空尖弹
+footlong.base,4335489240453600572,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm US FMJ Subsonic,7.62x39mm US 亚音速全金属被甲弹
+footlong.base,4337818045427034476,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_FMJ_OTM,_displayName,Open Tip Match,开尖竞赛弹
+footlong.base,4344495240929440921,Footlong.WorkOrderProcObjective,WOO_Take50OrMoreDamage,objectiveName,Take 50 Or More Damage,承受 50 点及以上伤害
+footlong.base,4363837046500389031,Footlong.Content.ItemSpawnerFolder,Clip,_name,Clip,弹夹
+footlong.base,4373648834728629071,Footlong.Content.ScopeReticle,ScopeReticle_GhostDR_1_4x_556,_displayName,5.56x45mm,5.56x45mm
+footlong.base,4385213159606546194,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. 405gr LRNFP Tracer,.45-70 Govt. 405gr 平头铅曳光弹
+footlong.base,4391066101980474854,Footlong.WorkOrderProcObjective,WOO_Phys_HighSteaksJumping,objectiveName,High Steaks Jumping,高风险牛排跳
+footlong.base,4404258453085202109,Footlong.Content.ItemRoundDef,,_displayName,.380 ACP 90gr JHP,.380 ACP 90gr 被甲空尖弹
+footlong.base,4404258453085202109,Footlong.Content.ItemRoundDef,,_shortName,90gr JHP,90gr 空尖弹
+footlong.base,4418706891894214366,Footlong.Content.ItemSpawnerDef,,_itemName,Rolling Block 1867 Pistol,1867型滚转闭锁式手枪
+footlong.base,4423788726041432412,Footlong.Content.ItemSpawnerDef,,_itemName,Chem Squottle Medium,中型化剂方瓶
+footlong.base,4425130362853075175,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 2,毛绒手套 2
+footlong.base,4440624741494386792,Footlong.Content.RoundTypeDef,RoundType_762x51mm,_displayName,7.62x51mm NATO,7.62x51mm NATO
+footlong.base,4442626885157569656,Footlong.Content.ItemSpawnerFolder,Foregrip,_name,Foregrip,前握把
+footlong.base,4449486949162236350,Footlong.Content.ItemSpawnerDef,,_itemName,Tall Angled Rail,高型斜置导轨
+footlong.base,4458078168394643813,Footlong.Content.ItemSpawnerDef,,_itemName,Metal Container Small,小型金属容器
+footlong.base,4482090664596851808,Footlong.Content.ItemSpawnerDef,,_itemName,Welder Work Belt,焊工工具腰带
+footlong.base,4523051216363385835,Footlong.Content.SceneDef,Sandbox_SniperRange,_name,Sniper Range,狙击靶场
+footlong.base,4523051216363385835,Footlong.Content.SceneDef,Sandbox_SniperRange,_description,Sandbox Scene,沙盒场景
+footlong.base,4537745176771832662,Footlong.Content.ItemSpawnerDef,,_itemName,SecCard L1,1级安保卡
+footlong.base,4541692041560800946,Footlong.WorkOrderProcTemplate,WOT_ThickerSkin,templateName,Thicker Skin,皮糙肉厚
+footlong.base,4545742975214438444,Footlong.Content.ItemSpawnerDef,,_itemName,Food Backpack,食品保温背包
+footlong.base,4589476535599340270,Footlong.Content.SceneDef,ChallengesRange,_name,Timed Challenges,限时挑战
+footlong.base,4589476535599340270,Footlong.Content.SceneDef,ChallengesRange,_description,Test your skills and compete on the leaderboards,测试你的技术并在排行榜上一较高下
+footlong.base,4603624337227042285,Footlong.Content.ItemSpawnerDef,,_itemName,Cell Squottle Medium,中型细胞方瓶
+footlong.base,4604496139280049833,Footlong.Content.ItemSpawnerDef,,_itemName,Gas Squottle Tall,高型气体方瓶
+footlong.base,4605969746399558088,Footlong.Content.ItemSpawnerDef,,_itemName,CHIP,CHIP 芯片
+footlong.base,4610786384663818369,Footlong.Content.MountTypeDef,MountType_RMR,_displayName,RMR,RMR
+footlong.base,4614397488797063438,Footlong.Content.ItemSpawnerDef,,_itemName,Fire Axe,消防斧
+footlong.base,4616411690198055261,Footlong.Content.ItemSpawnerDef,,_itemName,Retro Glasses,复古眼镜
+footlong.base,4618504680224402549,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 8,毛绒手套 8
+footlong.base,4626039627860738604,Footlong.Content.ItemSpawnerDef,,_itemName,SLV .38/357 Speedloader,SLV .38/357 快速装弹器
+footlong.base,4628188643811471812,Footlong.Content.ItemSpawnerDef,,_itemName,Pop Steel Plate 30cm,30cm 自动复位圆形钢靶
+footlong.base,4628188643811471812,Footlong.Content.ItemSpawnerDef,,_description,"A circular, 30cm diameter steel plate on a self-resetting base.",安装在自动复位底座上的直径 30 厘米圆形钢靶。
+footlong.base,4662029166261906698,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion 20rd 9x19mm Magazine,Škorpion 20发 9x19mm 弹匣
+footlong.base,4662481292251399160,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion vz. 61,Škorpion vz. 61
+footlong.base,4692663012590495870,Footlong.Content.AreaDef,Bunker,_displayName,Bunker,地堡
+footlong.base,4713120649307304875,Footlong.Content.ItemRoundDef,,_displayName,5.7x28mm SS192 FMJ,5.7x28mm SS192 全金属被甲弹
+footlong.base,4713120649307304875,Footlong.Content.ItemRoundDef,,_shortName,SS192 FMJ,SS192 全被甲弹
+footlong.base,4714858868684565677,Footlong.Content.SceneDef,FacilityScoreboard,_name,FacilityScoreboard,设施计分板
+footlong.base,4714858868684565677,Footlong.Content.SceneDef,FacilityScoreboard,_description,Facility Scoreboard,设施计分板
+footlong.base,4728743387344671379,Footlong.Content.ItemSpawnerDef,,_itemName,K High-Riser,K型高增高座
+footlong.base,4731445626306453682,Footlong.Content.ItemRoundDef,,_displayName,.50 Remington Black Powder M1868 LRN,.50 Remington 黑火药 M1868 圆头铅弹
+footlong.base,4731445626306453682,Footlong.Content.ItemRoundDef,,_shortName,M1868 LRN,M1868 圆头铅弹
+footlong.base,4750423775010809103,Footlong.Content.ItemSpawnerDef,,_itemName,Pop Steel Target Mini Pepper,迷你佩珀自动复位钢靶
+footlong.base,4751929809462117437,Footlong.Content.ItemSpawnerDef,,_itemName,AK 30rd 6L10 Bakelite Magazine,AK 30发 6L10 电木弹匣
+footlong.base,4764112353626704440,Footlong.Content.ScannableDef,Scannable_Facility_WallLaser,displayName,Alert Laser,警报激光
+footlong.base,4768106626955665357,Footlong.Content.ItemSpawnerDef,,_itemName,MapR,MapR
+footlong.base,4790301725086708258,Footlong.Content.ItemSpawnerDef,,_itemName,Tech Frag Grenade,科技破片手榴弹
+footlong.base,4811353360924146989,Footlong.WorkOrderDefinition,wo_009_bringsystemsonline,workOrderData.workOrderName,Bring Systems Online,启动系统上线
+footlong.base,4811353360924146989,Footlong.WorkOrderDefinition,wo_009_bringsystemsonline,workOrderData.description,Placeholder description,占位说明
+footlong.base,4811353360924146989,Footlong.WorkOrderDefinition,wo_009_bringsystemsonline,workOrderData.objectives[0].objectiveName,Report to Foremeat,向领班肉报到
+footlong.base,4811353360924146989,Footlong.WorkOrderDefinition,wo_009_bringsystemsonline,workOrderData.objectives[1].objectiveName,Learn the Main Menu,熟悉主菜单
+footlong.base,4816346147525449668,Footlong.Content.ItemSpawnerFolder,ShotgunShell,_name,Shotgun Shell,霰弹
+footlong.base,4816796773455311094,Footlong.Content.ItemSpawnerDef,,_itemName,Standing Bullseye Large,大型立式环靶
+footlong.base,4821159782031532923,Footlong.WorkOrderDefinition,wo_018_reporttoforemeat,workOrderData.workOrderName,Report to Fore Meat,向领班肉报到
+footlong.base,4821159782031532923,Footlong.WorkOrderDefinition,wo_018_reporttoforemeat,workOrderData.objectives[0].objectiveName,Report to Fore Meat,向领班肉报到
+footlong.base,4835426341970303914,Footlong.Content.ItemSpawnerDef,,_itemName,SMore Railroad Reflex Sight,SMore 铁道反射式瞄具
+footlong.base,4865561714751254602,Footlong.Content.RoundContainerTypeDef,RC_Magazine_SterlingSMG,_displayName,Sterling SMG,Sterling 冲锋枪
+footlong.base,4866676089347367683,Footlong.WorkOrderProcObjective,WOO_GiveJunkToForeMeat,objectiveName,Retrieve Junk,寻回杂物
+footlong.base,4877167882312370048,Footlong.Content.ItemSpawnerDef,,_itemName,HC510 Reflex Sight,HC510 反射式瞄具
+footlong.base,4881377928545011852,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Mild Steel 5mm,弹道测试块：低碳钢 5mm
+footlong.base,4883456204666230635,Footlong.Content.RoundTypeDef,RoundType_500SW,_displayName,.500 S&W Magnum,.500 S&W 马格南
+footlong.base,4886553736444401815,Footlong.Content.RoundTypeDef,RoundType_20Gauge_2_75_Inch,_displayName,"20 Gauge 2¾""","20号霰弹 2¾"""
+footlong.base,4889295221390969212,Footlong.Content.RoundTypeDef,RoundType_106x25mmR,_displayName,10.6x25mmR,10.6x25mmR
+footlong.base,4910714206868839223,Footlong.Content.AreaDef,ChallengeRange,_displayName,Challenge Range,挑战靶场
+footlong.base,4910831050702039963,Footlong.WorkOrderProcTemplate,WOT_DoinInventory_Backpacks,templateName,Doin' Inventory: Backpacks,清点库存：背包
+footlong.base,4914867475199508292,Footlong.Content.ItemSpawnerFolder,Thrown,_name,Thrown,投掷武器
+footlong.base,4920199879355878874,Footlong.Content.ItemRoundDef,,_displayName,9x19mm 115gr FMJ,9x19mm 115gr 全金属被甲弹
+footlong.base,4920199879355878874,Footlong.Content.ItemRoundDef,,_shortName,115gr FMJ,115gr 全被甲弹
+footlong.base,4927087290258828077,Footlong.Content.ItemSpawnerDef,,_itemName,Rail Extender Short,短型导轨延长座
+footlong.base,4938476068541028720,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling Bayonet,Sterling 刺刀
+footlong.base,4995606352366300754,Footlong.Content.RoundTypeDef,RoundType_RPG7Rocket,_displayName,RPG-7 Rocket,RPG-7 火箭弹
+footlong.base,4998791604888407553,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig SMG9k Suppressed,烤肠 SMG9k（消音型）
+footlong.base,5012122378999039030,Footlong.Content.ItemRoundDef,,_displayName,9x19mm M882 FMJ,9x19mm M882 全金属被甲弹
+footlong.base,5012122378999039030,Footlong.Content.ItemRoundDef,,_shortName,M882,M882
+footlong.base,5017829813780600461,Footlong.Content.ItemSpawnerDef,,_itemName,Pump,泵机
+footlong.base,5020964274942474142,Footlong.WorkOrderProcObjective,WOO_Phys_Die,objectiveName,Die,死亡
+footlong.base,5029178263281342971,Footlong.Content.ItemSpawnerDef,,_itemName,Dump Pouch Small,小型战术回收袋
+footlong.base,5031559050714398416,Footlong.Content.ItemSpawnerDef,,_itemName,.45 ACP M1 FMJ Tracer,.45 ACP M1 全金属被甲曳光弹
+footlong.base,5035945107996493282,Footlong.Content.RoundTypeDef,RoundType_8mmBergmann,_displayName,8mm Bergmann-Simplex,8mm 伯格曼-辛普莱克斯
+footlong.base,5038037739375713395,Footlong.Content.ItemSpawnerDef,,_itemName,.45 ACP M1911 FMJ,.45 ACP M1911 全金属被甲弹
+footlong.base,5040816288105082369,Footlong.Content.ItemSpawnerDef,,_itemName,Scorpion Front Sight,Scorpion 准星
+footlong.base,5055404895678380932,Footlong.Content.ItemSpawnerDef,,_itemName,Handy Outfit,汉迪工作服
+footlong.base,5077118086149084516,Footlong.WorkOrderProcTemplate,WOT_Handymaid_Backpacks,templateName,Handymaid: Backpacks,汉迪勤务：背包
+footlong.base,5087926703094139261,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 2¾ Frangible #00 Buck,12号 2¾ #00 易碎鹿弹
+footlong.base,5087926703094139261,Footlong.Content.ItemRoundDef,,_shortName,2¾ Frangible #00 Buck,2¾英寸 #00 易碎鹿弹
+footlong.base,5101844859829086255,Footlong.Content.ItemSpawnerFolder,Riser,_name,Riser,增高座
+footlong.base,5109378674528012570,Footlong.Content.ItemSpawnerDef,,_itemName,Tactical Sickle,战术镰刀
+footlong.base,5119707397079818547,Footlong.Content.ItemSpawnerDef,,_itemName,Power Strip,插线板
+footlong.base,5131290722096270189,Footlong.NPCIdentity,ID_OldMeat,_name,Old Meat,老腊肉
+footlong.base,5137262248358636416,Footlong.Content.ItemSpawnerDef,,_itemName,Full Document Organizer,装满的文件收纳架
+footlong.base,5148546571721088574,Footlong.WorkOrderProcObjective,WOO_UseOffensivePowerups,objectiveName,Use Tech Powerups,使用科技强化道具
+footlong.base,5156292601366938590,Footlong.Content.ItemSpawnerDef,,_itemName,Carpenter Work Belt,木工工具腰带
+footlong.base,5157869940076797097,Footlong.Content.RoundTypeDef,RoundType_763x25mmMauser,_displayName,7.63x25mm Mauser,7.63x25mm 毛瑟
+footlong.base,5165472652553569505,Footlong.WorkOrderDefinition,wo_001_confirmdigitcount,workOrderData.workOrderName,Confirm Digit Count,确认手指数量
+footlong.base,5165472652553569505,Footlong.WorkOrderDefinition,wo_001_confirmdigitcount,workOrderData.objectives[0].objectiveName,Look at your hands,看看你的双手
+footlong.base,5167735379240227021,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion vz. 68,Škorpion vz. 68
+footlong.base,5189294459178991568,Footlong.Content.RoundContainerTypeDef,RC_Magazine_GPistol_40SW_FullSize,_displayName,G-Series .40,G系列 .40
+footlong.base,5215483784041570985,Footlong.WorkOrderProcObjective,WOO_KillAlertResponseSosigsWithoutDying,objectiveName,Kill Sosigs In Facility,在设施内击杀烤肠兵
+footlong.base,5228150231400188642,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 4,毛绒手套 4
+footlong.base,5235252402731129500,Footlong.Content.ItemRoundDef,,_displayName,.41 Short Frangible,.41 Short 易碎弹
+footlong.base,5235252402731129500,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,5244618601369729099,Footlong.Content.ItemSpawnerDef,,_itemName,Model 37 Extended 12ga,Model 37 加长型 12号霰弹枪
+footlong.base,5245280700322319903,Footlong.Content.ItemSpawnerFolder,Meme,_name,Meme,整活搞怪
+footlong.base,5250123948384845407,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M855A1 AP,5.56x45mm M855A1 穿甲弹
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[0],aaahAAAraaAgaAah,啊啊呃啊啊嘎啊啊
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[1],aAaahahAAhAAArAaghh,啊哈啊哈啊啊呃啊啊嘎
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[2],aArAaAahaagAaagh,啊呃啊啊啊嘎啊啊呃
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[3],aAAAhahaAahaAagAaAAgh,啊啊啊哈哈啊哈嘎啊啊呃
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[4],aAAahaArgaagAagh,啊啊啊哈呃嘎啊嘎呃
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[5],AAharaAgAhgh,啊啊哈呃啊嘎啊呃
+footlong.base,5272631758220969519,Footlong.Content.KioskGlitchTextSet,JerryGlitches,_texts[6],aAAahhaaArhaAaaghaAAahhh,啊啊啊哈哈呃哈啊啊嘎啊啊啊
+footlong.base,5300661977642713913,Footlong.Content.SosigProfile,SProfile_AlertResponse_Scout,displayName,Alert Response Scout,警报响应侦察兵
+footlong.base,5301960819235654065,Footlong.Content.ItemSpawnerDef,,_itemName,.22WMR 40gr FMJ,.22WMR 40gr 全金属被甲弹
+footlong.base,5303907092674091676,Footlong.Content.ItemSpawnerDef,,_itemName,.41 Short Frangible,.41 Short 易碎弹
+footlong.base,5387377391701159641,Footlong.Content.ItemSpawnerDef,,_itemName,Quadruple Tap,四连击袖珍手枪
+footlong.base,5424680693494565205,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion 10rd 9x19mm Magazine,Škorpion 10发 9x19mm 弹匣
+footlong.base,5438834254845490844,Footlong.Content.ItemSpawnerDef,,_itemName,Vaulters Short Riser,Vaulters 短型增高座
+footlong.base,5460944400313832213,Footlong.Content.RoundTypeDef,RoundType_50AE,_displayName,.50 AE,.50 AE
+footlong.base,5465977832317997403,Footlong.Content.PlayerArmorDef,PlayerArmorDef_Armor_RF3,_displayName,RF3 Hard Armor,RF3 硬质护甲
+footlong.base,5484942497727683754,Footlong.Content.ItemSpawnerDef,,_itemName,SFRC Tan 5.56mm Suppressor,SFRC 沙色 5.56mm 消音器
+footlong.base,5516414654333720703,Footlong.Content.ScannableDef,Scannable_Sosig_SoSecGuard,displayName,SoSec Guard,烤肠安保警卫
+footlong.base,5525262867917257734,Footlong.Content.AreaDef,MPOC_Range,_displayName,MPOC Range,MPOC 靶场
+footlong.base,5533401659044551756,Footlong.Content.ItemSpawnerDef,,_itemName,Model 37 Stakeout 12ga,Model 37 警用短管型 12号霰弹枪
+footlong.base,5558192313518624353,Footlong.Content.ScopeReticle,ScopeReticle_ACOG_HorseshoeDot_556,_displayName,Horseshoe Dot 5.56,5.56 马蹄点分划
+footlong.base,5563797771442476016,Footlong.Content.ScannableDef,Scannable_Facility_PneumaticTube,displayName,Pneumatic Tube,气动传输管
+footlong.base,5575411552179036661,Footlong.Content.ItemSpawnerDef,,_itemName,GhostDR 1x/4x Scope,GhostDR 1x/4x 光学瞄准镜
+footlong.base,5581125601066991499,Footlong.Content.ItemSpawnerFolder,SosigGun,_name,Sosig Gun,烤肠枪
+footlong.base,5605247304259262917,Footlong.Content.ReflexSightReticle,ReflexReticle_KobraChevron,_displayName,Chevron,山形准星
+footlong.base,5610103933393718884,Footlong.Content.ReflexSightReticle,ReflexReticle_HSCircleNoDot,_displayName,Circle,圆环准星
+footlong.base,5618671909058290346,Footlong.WorkOrderProcObjective,WOO_RecycleJunk,objectiveName,Recycle Junk,回收分解杂物
+footlong.base,5621538234294947456,Footlong.Content.ScannableDef,Scannable_Facility_LaserFieldAlert,displayName,Alert Laser Field,警报激光场
+footlong.base,5625545111353487840,Footlong.Content.SceneDef,CertificationRange,_name,Certification Range,认证靶场
+footlong.base,5625545111353487840,Footlong.Content.SceneDef,CertificationRange,_description,Structured Learning Mode,结构化教学模式
+footlong.base,5625764311463872653,Footlong.Content.ItemSpawnerFolder,Tactical,_name,Tactical,战术配件
+footlong.base,5627088217366495668,Footlong.Content.ScopeReticle,ScopeReticle_VRZ6_36,_displayName,7D MRAD,7D MRAD
+footlong.base,5639532081641728397,Footlong.Content.ScannableDef,Scannable_StatusEffect_MuscleMeat,displayName,Muscle Meat Powerup,肌力肉强化
+footlong.base,5652474512706296131,Footlong.Content.ItemSpawnerFolder,Mount,_name,Mount,安装座
+footlong.base,5680606076157708497,Footlong.Content.ItemSpawnerDef,,_itemName,PK1 Derringer,PK1 德林杰袖珍手枪
+footlong.base,5688612157308067704,Footlong.Content.RoundTypeDef,RoundType_50Imaginary,_displayName,.50 Imaginary,.50 幻想弹
+footlong.base,5701316564381203736,Footlong.Content.ItemSpawnerDef,,_itemName,Chem Squottle Small,小型化剂方瓶
+footlong.base,5703269173512725603,Footlong.WorkOrderProcObjective,WOO_KillSosigsInFacility,objectiveName,Kill Sosigs In Facility,在设施内击杀烤肠兵
+footlong.base,5718928706645323173,Footlong.Content.ItemSpawnerDef,,_itemName,20 Gauge 2¾ Lead Slug,20号 2¾ 铅独头弹
+footlong.base,5742664145736339619,Footlong.Content.ItemSpawnerDef,,_itemName,PC Rack,服务器机架
+footlong.base,5749748394123885980,Footlong.Content.ItemSpawnerDef,,_itemName,K-Micro 300m Rear Sight,K-Micro 300米照门
+footlong.base,5762168611579410223,Footlong.Content.MountTypeDef,MountType_QDMuzzle_P90FlashHider,_displayName,P90 QD Muzzle,P90 快拆枪口接口
+footlong.base,5764853291226656085,Footlong.WorkOrderDefinition,wo_002_confirmhandmeatcoordination,workOrderData.workOrderName,Confirm Hand-Meat Coordination,确认手肉协调性
+footlong.base,5764853291226656085,Footlong.WorkOrderDefinition,wo_002_confirmhandmeatcoordination,workOrderData.objectives[0].objectiveName,High-Five the Screen,与屏幕击掌
+footlong.base,5810997129108713449,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig R700 Suppressed,烤肠 R700（消音型）
+footlong.base,5812104435527380710,Footlong.Content.ItemRoundDef,,_displayName,.455 Webley MkII LRN,.455 Webley MkII 圆头铅弹
+footlong.base,5812104435527380710,Footlong.Content.ItemRoundDef,,_shortName,MkII LRN,MkII 圆头铅弹
+footlong.base,5819375304706806564,Footlong.Content.RoundTypeDef,RoundType_45ACP,_displayName,.45 ACP,.45 ACP
+footlong.base,5845093403970233825,Footlong.Content.ItemSpawnerFolder,MuzzleAdapter,_name,Muzzle Adapter,枪口转接座
+footlong.base,5848644680803085008,Footlong.Content.ItemSpawnerDef,,_itemName,MT Rear Sight,MT 照门
+footlong.base,5849761296633070920,Footlong.Content.ScannableDef,Scannable_Facility_LaserFieldBarrier,displayName,Barrier Field,屏障力场
+footlong.base,5860702917665935319,Footlong.Content.ItemSpawnerFolder,MachinePistol,_name,Machine Pistol,冲锋手枪
+footlong.base,5881108214386452019,Footlong.Content.AreaDef,Bunker_SupplyRoom,_displayName,Supply Room,补给室
+footlong.base,5936759225180008318,Footlong.Content.ItemSpawnerDef,,_itemName,9mm Belgian Frangible,9mm 比利时易碎弹
+footlong.base,5937135680949567256,Footlong.Content.ItemSpawnerFolder,SubmachineGun,_name,Submachine Gun,冲锋枪
+footlong.base,5940954674344489975,Footlong.Content.ItemSpawnerDef,,_itemName,Furry Gloves 6,毛绒手套 6
+footlong.base,5951085295331583839,Footlong.Content.ItemSpawnerDef,,_itemName,Toothbrush,牙刷
+footlong.base,5963290193344150798,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M196 FMJ Tracer,5.56x45mm M196 全金属被甲曳光弹
+footlong.base,5963290193344150798,Footlong.Content.ItemRoundDef,,_shortName,M196 Tracer,M196 曳光弹
+footlong.base,5963691642534983247,Footlong.Content.ItemSpawnerDef,,_itemName,Anti-Air Rear Sight,防空环照门
+footlong.base,5986782972527513806,Footlong.Content.ItemSpawnerDef,,_itemName,20 Gauge 2¾ #3 Buck,20号 2¾ #3 鹿弹
+footlong.base,6010119154662423994,Footlong.Content.ItemRoundDef,,_displayName,5.7x28mm SS190 AP,5.7x28mm SS190 穿甲弹
+footlong.base,6010119154662423994,Footlong.Content.ItemRoundDef,,_shortName,SS190 AP,SS190 穿甲弹
+footlong.base,6033098176652963071,Footlong.Content.ItemRoundDef,,_displayName,.357 Magnum 154gr JHP +P,.357 马格南 154gr 被甲空尖弹 +P
+footlong.base,6033098176652963071,Footlong.Content.ItemRoundDef,,_shortName,154gr JHP +P,154gr 空尖弹 +P
+footlong.base,6036601281109408009,Footlong.Content.ScannableDef,Scannable_Facility_GunshotSensor,displayName,Gunshot Sensor,枪声传感器
+footlong.base,6054498424662637553,Footlong.Content.MountTypeDef,MountType_AK74MuzzleThread,_displayName,AK-74 Muzzle,AK-74 枪口接口
+footlong.base,6120014549296827866,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm 115gr FMJ,9x19mm 115gr 全金属被甲弹
+footlong.base,6185913302546409851,Footlong.Content.ItemSpawnerDef,,_itemName,Full Paper Tray,装满的文件托盘
+footlong.base,6204998777089566962,Footlong.Content.RoundTypeDef,RoundType_41Volcanic,_displayName,.41 Volcanic,.41 火山弹
+footlong.base,6233001289001677551,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Mild Steel 3mm,弹道测试块：低碳钢 3mm
+footlong.base,6238783932867363776,Footlong.Content.ItemSpawnerDef,,_itemName,K-Micro Front Sight,K-Micro 准星
+footlong.base,6263408825070199513,Footlong.Content.ItemSpawnerDef,,_itemName,16 Gauge 2¾ Frangible #1 Buck,16号 2¾ #1 易碎鹿弹
+footlong.base,6272245662996434495,Footlong.WorkOrderProcTemplate,WOT_Augmeatations_Tech,templateName,Augmeatations: Tech,肉体强化：科技
+footlong.base,6293002868939949883,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x54mmR 7N37 BS AP,7.62x54mmR 7N37 BS 穿甲弹
+footlong.base,6297175355818846646,Footlong.Content.ReflexSightReticle,ReflexReticle_EOT,_displayName,1 Dot Fast Ring,单点速瞄环
+footlong.base,6318493160494193959,Footlong.Content.AreaDef,BunkerTrainStation,_displayName,Bunker Train Station,地堡列车站
+footlong.base,6351214272823998858,Footlong.Content.StatusEffectDef,DamageResist,_displayName,Damage Resist,伤害抗性
+footlong.base,6365328104118121715,Footlong.Content.ItemSpawnerDef,,_itemName,A2 Flash Hider,A2 消焰器
+footlong.base,6369007701535773145,Footlong.Content.ItemSpawnerDef,,_itemName,Competitor Tactical Belt,竞技射击腰带
+footlong.base,6373083112037993961,Footlong.Content.MountTypeDef,MountType_QDMuzzle_KM4QD,_displayName,KM4 QD Suppressor,KM4 快拆消音器接口
+footlong.base,6381281563564194067,Footlong.Content.ItemSpawnerDef,,_itemName,HPoint .380 Tactical,HPoint .380 战术版
+footlong.base,6392870180474640501,Footlong.Content.ItemSpawnerDef,,_itemName,G31 Gen3 .357 SIG,G31 Gen3 .357 SIG
+footlong.base,6401866693219274096,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling Mk7,Sterling Mk7
+footlong.base,6411299461670977681,Footlong.Content.ItemSpawnerDef,,_itemName,PC Mouse,电脑鼠标
+footlong.base,6411487057193345753,Footlong.Content.ItemRoundDef,,_displayName,16 Gauge 2¾ Frangible #1 Buck,16号 2¾ #1 易碎鹿弹
+footlong.base,6411487057193345753,Footlong.Content.ItemRoundDef,,_shortName,2¾ Frangible #1 Buck,2¾ #1 易碎鹿弹
+footlong.base,6424530608682792066,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig R40DS Suppressed (Somehow),烤肠 R40DS（不知怎么消音的）
+footlong.base,6429152299787261540,Footlong.Content.ItemRoundDef,,_displayName,.22LR 36gr CPHP,.22LR 36gr 镀铜空尖弹
+footlong.base,6429152299787261540,Footlong.Content.ItemRoundDef,,_shortName,36gr CPHP,36gr 镀铜空尖弹
+footlong.base,6438475423484201643,Footlong.Content.ItemSpawnerDef,,_itemName,Cleanse Capsule,净化胶囊
+footlong.base,6450615913932560751,Footlong.Content.ScannableDef,Scannable_StatusEffect_Healing,displayName,Healing Powerup,治疗强化
+footlong.base,6480460961406537419,Footlong.WorkOrderDefinition,wo_012_completeachallenge,workOrderData.workOrderName,Complete A Challenge,完成一项挑战
+footlong.base,6480460961406537419,Footlong.WorkOrderDefinition,wo_012_completeachallenge,workOrderData.description,Placeholder description,占位说明
+footlong.base,6480460961406537419,Footlong.WorkOrderDefinition,wo_012_completeachallenge,workOrderData.objectives[0].objectiveName,Go To The Challenge Range,前往挑战靶场
+footlong.base,6480460961406537419,Footlong.WorkOrderDefinition,wo_012_completeachallenge,workOrderData.objectives[1].objectiveName,Complete any Challenge,完成任意一项挑战
+footlong.base,6497014405817430033,Footlong.Content.ItemSpawnerDef,,_itemName,Mosin Bayonet,莫辛刺刀
+footlong.base,6511251224681416945,Footlong.Content.ItemRoundDef,,_displayName,9x19mm 115gr FMJ Tracer,9x19mm 115gr 全金属被甲曳光弹
+footlong.base,6511251224681416945,Footlong.Content.ItemRoundDef,,_shortName,115gr Tracer,115gr 曳光弹
+footlong.base,6513223598191206760,Footlong.Content.RoundTypeDef,RoundType_38Tround,_displayName,.38 Tround,.38 Tround 三角弹
+footlong.base,6520262174921724290,Footlong.Content.ItemSpawnerDef,,_itemName,KNT4 5.56mm Suppressor,KNT4 5.56mm 消音器
+footlong.base,6522947571382329766,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 3½ #00 Buck Magnum,12号 3½ #00 马格南鹿弹
+footlong.base,6522947571382329766,Footlong.Content.ItemRoundDef,,_shortName,3½ #00 Buck Magnum,3½ #00 马格南鹿弹
+footlong.base,6531734396149837636,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm 7U1 Subsonic FMJ,5.45x39mm 7U1 亚音速全金属被甲弹
+footlong.base,6541922768197979812,Footlong.Content.ItemSpawnerDef,,_itemName,PPC .32 ACP,PPC .32 ACP
+footlong.base,6561767128874029666,Footlong.Content.ItemSpawnerDef,,_itemName,KNT4 Tan 5.56mm Suppressor,KNT4 沙色 5.56mm 消音器
+footlong.base,6569923224831257418,Footlong.Content.SosigProfile,SProfile_SoSecEnforcer,displayName,SoSec Enforcer,烤肠安保执法兵
+footlong.base,6610300615283365210,Footlong.Content.RoundTypeDef,RoundType_12Gauge_3_Inch,_displayName,"12 Gauge 3""","12号霰弹 3"""
+footlong.base,6644111479807999206,Footlong.Content.ItemSpawnerDef,,_itemName,Texas Star Spinner - 5,德州之星旋转靶（5靶片）
+footlong.base,6644111479807999206,Footlong.Content.ItemSpawnerDef,,_description,A spinning Texas Star carrying 5 plates that detach when hit.,带有 5 块靶片的德州之星旋转靶，靶片被击中后会脱落。
+footlong.base,6661203216936576575,Footlong.Content.ItemSpawnerDef,,_itemName,Quad Damage Capsule,四倍伤害胶囊
+footlong.base,6669795701032756027,Footlong.Content.ItemSpawnerDef,,_itemName,Ballistic Block Mild Steel 10mm,弹道测试块：低碳钢 10mm
+footlong.base,6686995994120348484,Footlong.Content.ItemSpawnerDef,,_itemName,Air Fryer,空气炸锅
+footlong.base,6690975948105686148,Footlong.Content.ItemSpawnerDef,,_itemName,AK 20rd Stamped Magazine,AK 20发冲压钢弹匣
+footlong.base,6708164259845825321,Footlong.Content.ItemRoundDef,,_displayName,5.45x39mm Frangible,5.45x39mm 易碎弹
+footlong.base,6708164259845825321,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,6710076099229187148,Footlong.Content.ItemSpawnerDef,,_itemName,K77 Bayonet,K77 刺刀
+footlong.base,6710976010878899578,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 2¾ #4 Shot Magnum,12号 2¾ #4 马格南鸟弹
+footlong.base,6710976010878899578,Footlong.Content.ItemRoundDef,,_shortName,2¾ #4 Shot Magnum,2¾ #4 马格南鸟弹
+footlong.base,6731184140324533732,Footlong.Content.ItemSpawnerFolder,Outfit,_name,Outfit,服装
+footlong.base,6753402859059740571,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M855 FMJ,5.56x45mm M855 全金属被甲弹
+footlong.base,6759730181368127312,Footlong.Content.ItemSpawnerDef,,_itemName,.338 Lapua Magnum 250gr FMJ,.338 拉普阿马格南 250gr 全金属被甲弹
+footlong.base,6770203386707449881,Footlong.Content.ItemSpawnerFolder,Props,_name,Props,场景道具
+footlong.base,6776429384136164141,Footlong.WorkOrderDefinition,wo_003_configurelocomotionoptions,workOrderData.workOrderName,Configure Locomotion Options,配置移动方式选项
+footlong.base,6776429384136164141,Footlong.WorkOrderDefinition,wo_003_configurelocomotionoptions,workOrderData.description,Placeholder description,占位说明
+footlong.base,6776429384136164141,Footlong.WorkOrderDefinition,wo_003_configurelocomotionoptions,workOrderData.objectives[0].objectiveName,Confirm Locomotion Options,确认移动方式选项
+footlong.base,6779715488308646929,Footlong.Content.RoundTypeDef,RoundType_12_7x108mm,_displayName,12.7x108mm,12.7x108mm
+footlong.base,6784667410215254246,Footlong.Content.ItemSpawnerFolder,Gadgets,_name,Gadgets,实用装置
+footlong.base,6804278239251223928,Footlong.Content.ItemRoundDef,,_displayName,7.62x51mm Frangible,7.62x51mm 易碎弹
+footlong.base,6804278239251223928,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,6832747229421973390,Footlong.Content.ItemSpawnerDef,,_itemName,M9 Bayonet,M9 刺刀
+footlong.base,6834596572629925751,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. Frangible,.45-70 Govt. 易碎弹
+footlong.base,6834596572629925751,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,6850791912571321351,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_JacketedMediumSteelSemiAP,_displayName,Mild Steel Core,低碳钢芯
+footlong.base,6878570235087155054,Footlong.Content.ItemRoundDef,,_displayName,.45 ACP 230gr JHP +P,.45 ACP 230gr 被甲空尖弹 +P
+footlong.base,6878570235087155054,Footlong.Content.ItemRoundDef,,_shortName,230gr JHP +P,230gr 空尖弹 +P
+footlong.base,6889728941802227167,Footlong.Content.ScannableDef,Scannable_Robot_MortarWeenie,displayName,Mortar Weenie,迫击炮小香肠机
+footlong.base,6893833052448974624,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm Frangible,5.56x45mm 易碎弹
+footlong.base,6893833052448974624,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,6899809645866712987,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M855 FMJ,5.56x45mm M855 全金属被甲弹
+footlong.base,6899809645866712987,Footlong.Content.ItemRoundDef,,_shortName,M855,M855
+footlong.base,6920228540005935714,Footlong.Content.RoundTypeDef,RoundType_40mmCaseless,_displayName,40mm VOG-25,40mm VOG-25
+footlong.base,6926688164970866365,Footlong.Content.ItemSpawnerDef,,_itemName,.380 ACP 90gr JHP,.380 ACP 90gr 被甲空尖弹
+footlong.base,6938923839693501897,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_3_25MOA,_displayName,3.25 MOA Dot,3.25 MOA 红点
+footlong.base,6955903470552945709,Footlong.Content.ItemSpawnerDef,,_itemName,C7 Bayonet,C7 刺刀
+footlong.base,6973741398537140506,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm Frangible,9x19mm 易碎弹
+footlong.base,6973812297244538810,Footlong.Content.ItemSpawnerFolder,ToolsAndToys,_name,Tools and Toys,工具与玩具
+footlong.base,6986075753854031224,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x51mm Frangible,7.62x51mm 易碎弹
+footlong.base,7007037850678270746,Footlong.Content.RoundTypeDef,RoundType_12Gauge_60mm,_displayName,12 Gauge 60mm,12号霰弹 60mm
+footlong.base,7012034794174533409,Footlong.Content.ItemSpawnerDef,,_itemName,Desk Picture Frame,桌面相框
+footlong.base,7020979320243820658,Footlong.Content.ItemSpawnerDef,,_itemName,Keyhole Glasses,锁孔鼻梁眼镜
+footlong.base,7025596276296896395,Footlong.Content.ScannableDef,Scannable_Robot_JuicerWeenie,displayName,Juicer Weenie,强化小香肠机
+footlong.base,7046221473378640889,Footlong.NPCIdentity,ID_StarterMeat,_name,Starter Meat,新手肉
+footlong.base,7057370631255345259,Footlong.Content.ItemSpawnerDef,,_itemName,Sosig Nanite Club 2,烤肠纳米短棍 2型
+footlong.base,7068555259925576554,Footlong.Content.SosigProfile,SProfile_NPC_StarterMeat,displayName,Starter Meat,新手肉
+footlong.base,7082810457909472192,Footlong.Content.ItemSpawnerDef,,_itemName,M1911 8rd Magazine,M1911 8发弹匣
+footlong.base,7085613553737449152,Footlong.Content.ItemSpawnerDef,,_itemName,Cryo Grenade,低温冰冻手榴弹
+footlong.base,7095162223317981825,Footlong.Content.ItemSpawnerDef,,_itemName,P90 Tactical,P90 战术版
+footlong.base,7115383723969752221,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_FMJMildSteel,_displayName,Jacketed Mild Steel,被甲低碳钢
+footlong.base,7129292107262173256,Footlong.Content.ItemSpawnerDef,,_itemName,.45-70 Govt. Blank,.45-70 Govt. 空包弹
+footlong.base,7151996325353052815,Footlong.Content.ItemSpawnerDef,,_itemName,Short Sledgehammer,短柄大锤
+footlong.base,7165987826287614769,Footlong.Content.ItemSpawnerDef,,_itemName,16 Gauge 2¾ Lead Slug,16号 2¾ 铅独头弹
+footlong.base,7171066465775795595,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm 7N21 AP,9x19mm 7N21 穿甲弹
+footlong.base,7173557933163861370,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 2¾ #4 Shot Magnum,12号 2¾ #4 马格南鸟弹
+footlong.base,7183999824306767502,Footlong.WorkOrderProcTemplate,WOT_Augmeatations_Offense,templateName,Augmeatations: Tech,肉体强化：科技
+footlong.base,7187997109753743599,Footlong.Content.ItemRoundDef,,_displayName,7.62x51mm M80 FMJ,7.62x51mm M80 全金属被甲弹
+footlong.base,7187997109753743599,Footlong.Content.ItemRoundDef,,_shortName,M80,M80
+footlong.base,7197122450094015690,Footlong.Content.ItemSpawnerDef,,_itemName,.380 ACP 90gr JHP +P,.380 ACP 90gr 被甲空尖弹 +P
+footlong.base,7251332580548106675,Footlong.Content.AreaDef,BunkerBotanicalHalls,_displayName,Bunker Botanical Halls,地堡植物长廊
+footlong.base,7266963800456692790,Footlong.Content.ItemSpawnerDef,,_itemName,9x19mm M882 FMJ,9x19mm M882 全金属被甲弹
+footlong.base,7269451782311286686,Footlong.WorkOrderProcObjective,WOO_ExtractPlayer,objectiveName,Extract Yourself,自行撤离
+footlong.base,7271054107074334450,Footlong.Content.RoundTypeDef,RoundType_280British,_displayName,.280 British,.280 英式步枪弹
+footlong.base,7278141548563407967,Footlong.Content.ItemSpawnerFolder,Eyewear,_name,Eyewear,护目与眼镜
+footlong.base,7306278437742402675,Footlong.Content.ItemRoundDef,,_displayName,.45 ACP M1911 FMJ,.45 ACP M1911 全金属被甲弹
+footlong.base,7306278437742402675,Footlong.Content.ItemRoundDef,,_shortName,M1911 FMJ,M1911 全被甲弹
+footlong.base,7306356823845923577,Footlong.Content.ItemSpawnerDef,,_itemName,Mk46 Tan Foregrip,Mk46 沙色前握把
+footlong.base,7328656181594256843,Footlong.Content.ItemRoundDef,,_displayName,5.7x28mm Frangible,5.7x28mm 易碎弹
+footlong.base,7328656181594256843,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,7354540334951105819,Footlong.Content.MountTypeDef,MountType_GPistolRail,_displayName,G-Series Pistol Rail,G系列手枪导轨
+footlong.base,7356040877837845405,Footlong.Content.ItemSpawnerDef,,_itemName,SoSec Chest Rig,烤肠安保胸挂
+footlong.base,7390961649676177918,Footlong.Content.SosigProfile,SProfile_NPC_ForeMeat,displayName,Fore Meat,领班肉
+footlong.base,7446257757979109571,Footlong.WorkOrderProcTemplate,WOT_KnifeInTheDark,templateName,Shock And Offal,震慑与下水
+footlong.base,7458217481406299850,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm M856 FMJ Tracer,5.56x45mm M856 全金属被甲曳光弹
+footlong.base,7459042115307457813,Footlong.Content.ItemSpawnerDef,,_itemName,Grav Sink Grenade,引力阱手榴弹
+footlong.base,7465463419494697895,Footlong.Content.ItemSpawnerDef,,_itemName,Old Gas Mask 1,旧式防毒面具 1
+footlong.base,7469767184088697430,Footlong.WorkOrderProcTemplate,WOT_Kill,templateName,Different Fates,不同下场
+footlong.base,7490523598356817940,Footlong.Content.ItemRoundDef,,_displayName,.22 Hornet M65 FMJ,.22 Hornet M65 全金属被甲弹
+footlong.base,7490523598356817940,Footlong.Content.ItemRoundDef,,_shortName,M65 FMJ,M65 全被甲弹
+footlong.base,7516669434274583456,Footlong.Content.ItemSpawnerDef,,_itemName,K Rail Cover (2-Rib),K型导轨护片（2肋）
+footlong.base,7527776809833530748,Footlong.Content.ItemSpawnerDef,,_itemName,Tablet,平板电脑
+footlong.base,7551659837123435005,Footlong.Content.ItemSpawnerFolder,Ordnance,_name,Ordnance,爆破军械
+footlong.base,7572240624003545256,Footlong.Content.ItemSpawnerDef,,_itemName,Shuriken,手里剑
+footlong.base,7574761624260345737,Footlong.Content.RoundContainerTypeDef,RC_Magazine_STEN,_displayName,STEN SMG,STEN 冲锋枪
+footlong.base,7590682804072672648,Footlong.Content.ItemSpawnerDef,,_itemName,Flagtachment,导轨挂旗
+footlong.base,7594555965877050973,Footlong.WorkOrderProcObjective,WOO_Phys_Squats,objectiveName,Squats,深蹲
+footlong.base,7598864404390402131,Footlong.Content.ItemSpawnerDef,,_itemName,Gas Squottle Small,小型气体方瓶
+footlong.base,7607232891243448884,Footlong.Content.ItemSpawnerDef,,_itemName,Throwback Singleshot 20ga,20号复古单发霰弹枪
+footlong.base,7611263730435256806,Footlong.Content.ItemSpawnerDef,,_itemName,Sensor,传感器
+footlong.base,7617095857934868584,Footlong.Content.ItemSpawnerDef,,_itemName,5.56x45mm 77gr Subsonic FMJ,5.56x45mm 77gr 亚音速全金属被甲弹
+footlong.base,7619021714857523109,Footlong.Content.SosigProfile,SProfile_Worker_PT,displayName,PT Worker,体训员工
+footlong.base,7643241412487348833,Footlong.Content.ItemRoundDef,,_displayName,5.45x39mm 7T3 FMJ Tracer,5.45x39mm 7T3 全金属被甲曳光弹
+footlong.base,7643241412487348833,Footlong.Content.ItemRoundDef,,_shortName,7T3 Tracer,7T3 曳光弹
+footlong.base,7649321087331899453,Footlong.Content.ItemSpawnerDef,,_itemName,A4 Carry Handle,A4 提把
+footlong.base,7659756486033834268,Footlong.Content.ItemRoundDef,,_displayName,.410 Bore #000 Buck,.410口径 #000 鹿弹
+footlong.base,7659756486033834268,Footlong.Content.ItemRoundDef,,_shortName,#000 Buck,#000 鹿弹
+footlong.base,7720036147239689017,Footlong.Content.ItemSpawnerDef,,_itemName,R10/22 10rd Magazine,R10/22 10发弹匣
+footlong.base,7769893370673828269,Footlong.Content.ItemSpawnerFolder,LaserAimingDevice,_name,Laser Aiming Device,激光瞄准指示器
+footlong.base,7780674064529940311,Footlong.Content.ItemSpawnerDef,,_itemName,K-Micro 600m Rear Sight,K-Micro 600米照门
+footlong.base,7790076258003617976,Footlong.Content.ItemRoundDef,,_displayName,.357SIG Frangible,.357SIG 易碎弹
+footlong.base,7790076258003617976,Footlong.Content.ItemRoundDef,,_shortName,Frangible,易碎弹
+footlong.base,7795960151366507420,Footlong.Content.ItemSpawnerDef,,_itemName,12 Gauge 1¾ #4 Buck,12号 1¾ #4 鹿弹
+footlong.base,7797141838031361033,Footlong.Content.ScopeReticle,ScopeReticle_VRZ_E7F,_displayName,7F BDC,7F BDC
+footlong.base,7807204171488235038,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M193 FMJ,5.56x45mm M193 全金属被甲弹
+footlong.base,7807204171488235038,Footlong.Content.ItemRoundDef,,_shortName,M193,M193
+footlong.base,7811349482374366536,Footlong.Content.ItemSpawnerFolder,Extender,_name,Extender,导轨延长件
+footlong.base,7855289331113430260,Footlong.Content.ItemSpawnerDef,,_itemName,OZ Green Laser,OZ 绿激光指示器
+footlong.base,7869552031197395443,Footlong.Content.ItemSpawnerDef,,_itemName,No. 69 Mk1 Grenade,No. 69 Mk1 手榴弹
+footlong.base,7887106771071636910,Footlong.Content.SosigProfile,SProfile_AlertResponse_Officer,displayName,Alert Response Officer,警报响应军官
+footlong.base,7902357092336170188,Footlong.Content.ItemRoundDef,,_displayName,.500 S&W 300gr THP,.500 S&W 300gr 尖头空尖弹
+footlong.base,7902357092336170188,Footlong.Content.ItemRoundDef,,_shortName,300gr THP,300gr 尖头空尖弹
+footlong.base,7907327998057568257,Footlong.Content.ItemSpawnerDef,,_itemName,Tippy Toy,翻转发声玩具
+footlong.base,7918478330080418415,Footlong.Content.ItemSpawnerDef,,_itemName,PC Terminal,电脑终端
+footlong.base,7921559316152770101,Footlong.Content.ItemSpawnerDef,,_itemName,Operator Light Vest,特战轻型背心
+footlong.base,7925373449773713912,Footlong.Content.ItemSpawnerDef,,_itemName,Texas Star Spinner - 3,德州之星旋转靶（3靶片）
+footlong.base,7925373449773713912,Footlong.Content.ItemSpawnerDef,,_description,A spinning Texas Star carrying 3 plates that detach when hit.,带有 3 块靶片的德州之星旋转靶，靶片被击中后会脱落。
+footlong.base,7927176810055954682,Footlong.Content.ItemRoundDef,,_displayName,.357 Magnum 158gr JSP,.357 马格南 158gr 被甲软尖弹
+footlong.base,7927176810055954682,Footlong.Content.ItemRoundDef,,_shortName,158gr JSP,158gr 软尖弹
+footlong.base,7932126512463930719,Footlong.Content.ItemSpawnerDef,,_itemName,K Rail Cover (5-Rib),K型导轨护片（5肋）
+footlong.base,7938765932402352673,Footlong.Ballistics.Content.ProjectileMaterialDefinition,ProjectileMaterial_CPHP,_displayName,Copper Plated Hollow Point,镀铜空尖弹
+footlong.base,7986154117250580175,Footlong.Content.ScannableDef,Scannable_Sosig_AlertResponse,displayName,Alert Response Sosig,警报响应烤肠兵
+footlong.base,7995891681686108868,Footlong.Content.AreaDef,BunkerSupplyRoom,_displayName,Bunker Supply Room,地堡补给室
+footlong.base,7997169527442241294,Footlong.Content.ItemRoundDef,,_displayName,7.62x39mm 125gr JSP,7.62x39mm 125gr 被甲软尖弹
+footlong.base,7997169527442241294,Footlong.Content.ItemRoundDef,,_shortName,125gr JSP,125gr 软尖弹
+footlong.base,8015172776906993286,Footlong.Content.ReflexSightReticle,ReflexReticle_Dot_1_5MOA,_displayName,1.5 MOA Dot,1.5 MOA 红点
+footlong.base,8036990065792909860,Footlong.Content.ItemSpawnerDef,,_itemName,"Ballistic Block Armor Steel 1/8""","弹道测试块：装甲钢 1/8"""
+footlong.base,8063243788064254068,Footlong.Content.ReflexSightReticle,ReflexReticle_VUH1,_displayName,VUH1,VUH1
+footlong.base,8073180418617042018,Footlong.NPCIdentity,ID_FashionMeat,_name,Fashion Meat,时尚肉
+footlong.base,8133141675647029649,Footlong.Content.ItemRoundDef,,_displayName,8x50mmR Lebel Balle N FMJ,8x50mmR Lebel Balle N 全金属被甲弹
+footlong.base,8133141675647029649,Footlong.Content.ItemRoundDef,,_shortName,Balle N,Balle N
+footlong.base,8139224863336169274,Footlong.Content.RoundTypeDef,RoundType_8mmRothSteyr,_displayName,8mm Roth-Steyr,8mm 罗斯-斯太尔
+footlong.base,8156303288902174279,Footlong.Content.AreaDef,BunkerOfficeRoom,_displayName,Office Room,办公室
+footlong.base,8160104711890286951,Footlong.Content.ItemSpawnerDef,,_itemName,Salt Shaker,盐瓶
+footlong.base,8210154092934676865,Footlong.Content.ItemSpawnerDef,,_itemName,STANAG Polymag Window 30rd,STANAG 30发可视窗聚合物弹匣
+footlong.base,8234415543431648039,Footlong.Content.ItemSpawnerDef,,_itemName,Gooseneck Carry Handle Rail,鹅颈提把导轨
+footlong.base,8238240584317455138,Footlong.Content.ReflexSightReticle,ReflexReticle_KobraChevronDot,_displayName,Chevron Dot,山形加点准星
+footlong.base,8243482528854119737,Footlong.Content.ItemFamilyTypeDef,FamilyType_VZSkorpion,_displayName,Škorpion,Škorpion 蝎式
+footlong.base,8245634625035852320,Footlong.WorkOrderDefinition,wo_inspectionRounds,workOrderData.workOrderName,Find Old Meat,寻找老腊肉
+footlong.base,8250294670225394247,Footlong.Content.ItemSpawnerDef,,_itemName,ACOS TA51 Rail Mount,ACOS TA51 导轨底座
+footlong.base,8253533227529009168,Footlong.Content.ItemSpawnerDef,,_itemName,.380 ACP Frangible,.380 ACP 易碎弹
+footlong.base,8258942963526620771,Footlong.Content.MountTypeDef,MountType_AKMuzzleThread,_displayName,AK Muzzle,AK 枪口接口
+footlong.base,8259601935823599113,Footlong.Content.ItemSpawnerDef,,_itemName,Rail Axis Tilt Double-Sided,双侧倾角调节导轨
+footlong.base,8282925564102968636,Footlong.Content.ItemSpawnerDef,,_itemName,Sealed Container Small,小型密封容器
+footlong.base,8289989969858293367,Footlong.Content.RoundContainerTypeDef,RC_Magazine_AK,_displayName,AK 7.62x39,AK 7.62x39
+footlong.base,8310058581125680721,Footlong.Content.ItemSpawnerDef,,_itemName,.357SIG 125gr JHP,.357SIG 125gr 被甲空尖弹
+footlong.base,8354081713101117983,Footlong.Content.SosigProfile,SProfile_Worker_Scientist_GrinderTest,displayName,Scientist Worker,科研员工
+footlong.base,8359375163525005070,Footlong.Content.RoundTypeDef,RoundType_338Lapua,_displayName,.338 Lapua Magnum,.338 拉普阿马格南
+footlong.base,8372873806979805243,Footlong.Content.RoundTypeDef,RoundType_M72Rocket,_displayName,M72 Rocket,M72 火箭弹
+footlong.base,8404743624763286498,Footlong.Content.ItemSpawnerDef,,_itemName,Sterling 34rd Coupled Magazines,Sterling 34发并联弹匣
+footlong.base,8405418577824761255,Footlong.Content.MountTypeDef,MountType_ARBayonet,_displayName,AR-15 Bayonet,AR-15 刺刀座
+footlong.base,8414988154429826899,Footlong.Content.ItemSpawnerDef,,_itemName,HEDC Backpack,HEDC 携行背包
+footlong.base,8417226926111642453,Footlong.Content.ItemSpawnerDef,,_itemName,.338 Lapua Magnum 253gr API,.338 拉普阿马格南 253gr 穿甲燃烧弹
+footlong.base,8425015312704747910,Footlong.Content.ItemSpawnerDef,,_itemName,Dump Pouch Large,大型战术回收袋
+footlong.base,8474793176901231915,Footlong.Content.ItemSpawnerFolder,AntiMaterielRound,_name,Anti Materiel Round,反器材弹药
+footlong.base,8496878763755731252,Footlong.Content.ItemRoundDef,,_displayName,7.62x54mmR 7N1 PS FMJ,7.62x54mmR 7N1 PS 全金属被甲弹
+footlong.base,8496878763755731252,Footlong.Content.ItemRoundDef,,_shortName,7N1 PS,7N1 PS
+footlong.base,8529569886515109356,Footlong.Content.ItemSpawnerDef,,_itemName,ACOS TA31,ACOS TA31 光学瞄准镜
+footlong.base,8548800058220704237,Footlong.Content.ItemSpawnerFolder,IntermediateRound,_name,Intermediate Round,中间威力弹
+footlong.base,8572020623890412979,Footlong.Content.ReflexSightReticle,ReflexReticle_PanAvCrosshairDot,_displayName,Crosshair Dot,十字中心点准星
+footlong.base,8573289859377889291,Footlong.Content.RoundTypeDef,RoundType_44Magnum,_displayName,.44 Magnum,.44 马格南
+footlong.base,8603083139938386380,Footlong.Content.RoundTypeDef,RoundType_22Hornet,_displayName,.22 Hornet,.22 Hornet
+footlong.base,8604519244310697799,Footlong.Content.ItemRoundDef,,_displayName,.45-70 Govt. 405gr LRNFP,.45-70 Govt. 405gr 平头铅弹
+footlong.base,8604519244310697799,Footlong.Content.ItemRoundDef,,_shortName,405gr LRNFP,405gr 平头铅弹
+footlong.base,8614617170148372371,Footlong.Content.ItemSpawnerDef,,_itemName,Gel Squottle Medium,中型凝胶方瓶
+footlong.base,8616048030733010890,Footlong.Content.ItemFamilyTypeDef,FamilyType_AK,_displayName,AK,AK
+footlong.base,8653273505628584773,Footlong.Content.ItemRoundDef,,_displayName,5.7x28mm L191 AP Tracer,5.7x28mm L191 穿甲曳光弹
+footlong.base,8653273505628584773,Footlong.Content.ItemRoundDef,,_shortName,L191 AP Tracer,L191 穿甲曳光弹
+footlong.base,8657513745797051889,Footlong.Content.ItemSpawnerDef,,_itemName,Filter,过滤器
+footlong.base,8695535013168072968,Footlong.Content.ItemSpawnerDef,,_itemName,Narrow Thread Protector,细牙枪口螺纹保护帽
+footlong.base,8697094590381937412,Footlong.Content.ItemSpawnerDef,,_itemName,Volt Grenade,电击手榴弹
+footlong.base,8708894262404177267,Footlong.Content.ItemSpawnerDef,,_itemName,Scorpion Rear Sight,Scorpion 照门
+footlong.base,8714536999668617228,Footlong.Content.ItemSpawnerDef,,_itemName,Light Helmet,轻型头盔
+footlong.base,8720335676058634236,Footlong.Content.ItemSpawnerDef,,_itemName,Operator Gas Mask,特战防毒面具
+footlong.base,8728500943562312332,Footlong.Content.ItemSpawnerFolder,ExoticRound,_name,Exotic Round,特种异形弹
+footlong.base,8737806065417854993,Footlong.Content.ItemSpawnerFolder,Armor,_name,Armor,护甲
+footlong.base,8741713132196515726,Footlong.Content.ItemRoundDef,,_displayName,.41 Short LRN,.41 Short 圆头铅弹
+footlong.base,8741713132196515726,Footlong.Content.ItemRoundDef,,_shortName,LRN,圆头铅弹
+footlong.base,8744411807947862524,Footlong.Content.RoundContainerTypeDef,RC_Magazine_M24A2,_displayName,M24A2,M24A2
+footlong.base,8788049060101997770,Footlong.Content.ItemRoundDef,,_displayName,.380 ACP 90gr JHP +P,.380 ACP 90gr 被甲空尖弹 +P
+footlong.base,8788049060101997770,Footlong.Content.ItemRoundDef,,_shortName,90gr JHP +P,90gr 空尖弹 +P
+footlong.base,8811193467035671830,Footlong.Content.MountTypeDef,MuzzleThreaded_Narrow,_displayName,Narrow Muzzle Thread,细牙枪口螺纹
+footlong.base,8830391483524004707,Footlong.Content.ItemRoundDef,,_displayName,5.56x45mm M995 AP,5.56x45mm M995 穿甲弹
+footlong.base,8830391483524004707,Footlong.Content.ItemRoundDef,,_shortName,M995 AP,M995 穿甲弹
+footlong.base,8860331533841672000,Footlong.Content.ItemSpawnerFolder,Gloves,_name,Gloves,手套
+footlong.base,8870042919844754506,Footlong.Content.ItemSpawnerDef,,_itemName,Invulnerability Toggle,无敌模式开关
+footlong.base,8885689011205778209,Footlong.Content.RoundContainerTypeDef,RC_Magazine_HPoint380,_displayName,HPoint .380 ACP,HPoint .380 ACP
+footlong.base,8923732334920857696,Footlong.Content.ItemRoundDef,,_displayName,.40S&W 180gr JHP,.40S&W 180gr 被甲空尖弹
+footlong.base,8923732334920857696,Footlong.Content.ItemRoundDef,,_shortName,180gr JHP,180gr 空尖弹
+footlong.base,8925343033617874180,Footlong.Content.RoundTypeDef,RoundType_22LR,_displayName,.22 LR,.22 LR
+footlong.base,8952829271445571333,Footlong.Content.ItemSpawnerDef,,_itemName,Cleaver,剁骨刀
+footlong.base,8963116058604447262,Footlong.Content.ItemSpawnerFolder,Bayonet,_name,Bayonets,刺刀
+footlong.base,8971586146355426402,Footlong.Content.RoundTypeDef,RoundType_35Remington,_displayName,.35 Remington,.35 雷明顿
+footlong.base,8990926796653743931,Footlong.Content.RoundTypeDef,RoundType_545x39mm,_displayName,5.45x39mm,5.45x39mm
+footlong.base,9007162222713645683,Footlong.Content.ItemSpawnerFolder,Firearms,_name,Firearms,枪械
+footlong.base,9039742886294702597,Footlong.Content.ItemSpawnerFolder,HeavyMachineGun,_name,Heavy Machine Gun,重机枪
+footlong.base,9056041595595008526,Footlong.Content.ItemSpawnerDef,,_itemName,5.45x39mm 7N40 AP,5.45x39mm 7N40 穿甲弹
+footlong.base,9080484466489552651,Footlong.Content.ItemRoundDef,,_displayName,12 Gauge 2¾ 1oz Lead Slug,12号 2¾ 1盎司铅独头弹
+footlong.base,9080484466489552651,Footlong.Content.ItemRoundDef,,_shortName,2¾ Lead Slug,"2¾"" 铅独头弹"
+footlong.base,9095145935964216143,Footlong.Content.ItemSpawnerDef,,_itemName,.32 ACP 71gr FMJ,.32 ACP 71gr 全金属被甲弹
+footlong.base,9108121143817920208,Footlong.Content.RoundTypeDef,RoundType_46LeadBall,_displayName,.46 Lead Ball,.46 铅球弹
+footlong.base,9115868465690496874,Footlong.Content.ItemSpawnerDef,,_itemName,Metal Cube,金属方块
+footlong.base,9121498633546109491,Footlong.Content.ItemSpawnerDef,,_itemName,M4A1 Carbine,M4A1 卡宾枪
+footlong.base,9122338191354012279,Footlong.Content.ItemSpawnerFolder,ShoulderStock,_name,Shoulder Stock,枪托
+footlong.base,9131403348542179687,Footlong.Content.ItemSpawnerDef,,_itemName,Rail Axis Tilt,倾角调节导轨
+footlong.base,9140608353269670170,Footlong.Content.ItemSpawnerDef,,_itemName,Contender G2 .22LR,Contender G2 .22LR
+footlong.base,9146213404234310293,Footlong.Content.ItemSpawnerDef,,_itemName,7.62x39mm LTC AP,7.62x39mm LTC 穿甲弹
+footlong.base,9176512061633101152,Footlong.Content.ItemSpawnerDef,,_itemName,.22 Hornet 45gr JSP,.22 Hornet 45gr 被甲软尖弹
+footlong.base,9215272004829644039,Footlong.WorkOrderProcObjective,WOO_Fetch,objectiveName,Fetch Item,取回物品
+footlong.base,9218000302165106153,Footlong.Content.ItemSpawnerDef,,_itemName,Škorpion Rail Adapter,Škorpion 导轨转接座
+footlong.base,9222387086876984234,Footlong.Content.ItemSpawnerDef,,_itemName,Cell Squottle Tall,高型细胞方瓶
+footlong.preorder_meta,-8027838027973166948,Footlong.Content.ItemSpawnerDef,,_itemName,MPOB Horseshoe,MPOB 马蹄铁
+footlong.preorder_meta,-4337523109852182269,Footlong.Content.ItemSpawnerDef,,_itemName,Percy the Preorder Tippy Toy,预购特典珀西翻转玩具
+footlong.preorder_meta,3861671239366085673,Footlong.Content.ReflexSightReticle,ReflexReticle_FOMO,_displayName,FOMO,FOMO
+footlong.preorder_meta,6251101520044932129,Footlong.Content.ItemSpawnerDef,,_itemName,MegaDot FOMOGraphic Sight,MegaDot FOMO 全息瞄具

@@ -1,0 +1,166 @@
+UABP:RoundTypeDef	.177 Pellet	H3VR1=.177 气枪弹	现=.177 气枪铅弹
+UABP:RoundTypeDef	.22 Hornet	H3VR1=.22 黄蜂	现=.22 Hornet
+UABP:RoundTypeDef	.22 Long	H3VR1=.22 长	现=.22 Long
+UABP:RoundTypeDef	.22 Short	H3VR1=.22 短	现=.22 Short
+UABP:RoundTypeDef	.280 British	H3VR1=.280 英式	现=.280 英式步枪弹
+UABP:RoundTypeDef	.30 Carbine	H3VR1=.30 卡宾	现=.30 卡宾弹
+UABP:RoundTypeDef	.30-06 Springfield	H3VR1=.30-06 春田	现=.30-06 Springfield
+UABP:RoundTypeDef	.303 British	H3VR1=.303 英式	现=.303 英制弹
+UABP:RoundTypeDef	.38 Special	H3VR1=.38 特殊	现=.38 Special
+UABP:RoundTypeDef	.41 Short	H3VR1=.41 短	现=.41 短弹
+UABP:RoundTypeDef	.41 Volcanic	H3VR1=.41 火山	现=.41 火山弹
+UABP:RoundTypeDef	.55 Boys	H3VR1=.55 博斯	现=.55 Boys
+UABP:RoundTypeDef	.577/450 Martini-Henry	H3VR1=.577/450 马提尼-亨利	现=.577/450 马蒂尼-亨利
+UABP:RoundTypeDef	10mm Auto	H3VR1=10MM 自动	现=10mm Auto
+UABP:RoundTypeDef	12 Gauge Short	H3VR1=12铅径 短	现=12号短弹
+UABP:ReflexSightReticle	2 MOA Dot	H3VR1=2 MOA 点	现=2 MOA 光点
+UABP:RoundTypeDef	60mm Mortar	H3VR1=60mm 迫击炮	现=60mm 迫击炮弹
+I2:WienRpedia/Pages/attachments	Attachments	H3VR1=配件	现=枪械附件
+I2:Menu/Blade/Audio	Audio	H3VR1=音效	现=音频
+I2:UIStrings/back	Back	H3VR1=后退	现=返回
+I2:WienRpedia/Tags/ballistics	Ballistics	H3VR1=弹道	现=弹道学
+UABP:ItemSpawnerFolder	Barrier	H3VR1=屏障	现=掩体护栏
+UI:footlong.base_dedup_180e6334	Base Zero	H3VR1=基础零位	现=基础归零
+UABP:ItemRoundDef	Blank	H3VR1=空白	现=空包弹
+UABP:ItemSpawnerDef	Blondie	H3VR1=金发仔	现=Blondie 袖珍手枪
+I2:SLDefs/boltaction	Bolt Action	H3VR1=栓动式	现=栓动式枪械
+I2:SLDefs/breakaction	Break Action	H3VR1=中折式	现=折管式枪械
+I2:WienRpedia/Pages/breakaction	Break Action	H3VR1=中折式	现=折管式
+I2:WienRpedia/Pages/breechloading	Breech Loading	H3VR1=后膛装填	现=后装填
+UABP:ItemSpawnerFolder	Breech Loading Rifle	H3VR1=后膛装填步枪	现=后装步枪
+UABP:KioskGlitchTextSet	BROKEN	H3VR1=损坏	现=坏掉了
+I2:WienRpedia/Pages/burstfire	Burst Fire	H3VR1=连发	现=点射
+UABP:ItemSpawnerDef	CAN Bayonet	H3VR1=CAN刺刀	现=CAN 刺刀
+UABP:ReflexSightReticle	Chevron	H3VR1=V型	现=山形准星
+UABP:ReflexSightReticle	Circle	H3VR1=圆形	现=圆环准星
+UABP:ReflexSightReticle	Circle Dot	H3VR1=圆形 点	现=圆环光点
+UABP:ReflexSightReticle	Circle Dots	H3VR1=圆形 红点	现=圆环多点
+UI:footlong.base_Hub	Clear	H3VR1=清除	现=清空
+UABP:ItemSpawnerDef	Cleaver	H3VR1=切肉刀	现=剁骨刀
+I2:SLDefs/closedbolt	Closed Bolt	H3VR1=闭膛待击	现=闭膛待击枪械
+UABP:ItemSpawnerFolder	Compensator	H3VR1=补偿器	现=枪口补偿器
+I2:UIStrings/competitive	Competitive	H3VR1=竞技型	现=竞技
+UABP:ReflexSightReticle	Crosshair	H3VR1=准星	现=十字分划
+I2:SLDefs/derringer	Derringer	H3VR1=德林格手枪	现=德林杰袖珍手枪
+UI:footlong.base_Hub	DESCRIPTION	H3VR1=描述	现=说明
+UI:footlong.base_Hub	Difficulty:	H3VR1=难度:	现=难度：
+UI:footlong.base_dedup_ddfbfe89	Disabled	H3VR1=已关闭	现=已禁用
+UABP:ReflexSightReticle	Dot Bars	H3VR1=点 条	现=点杠分划
+I2:Sandboxes/duneyrange	Duney Range	H3VR1=沙漠靶场	现=沙丘靶场
+UI:footlong.base_ChallengesRangeLarge	END	H3VR1=结束	现=终点
+UI:footlong.base_Hub	Enter text...	H3VR1=输入文字...	现=输入文本...
+I2:SLSubCats/exoticguns	Exotic Guns	H3VR1=特殊武器	现=奇异枪械
+UABP:ItemSpawnerFolder	Explosives	H3VR1=爆炸	现=爆炸物
+I2:UIStrings/extracted	Extracted	H3VR1=提取	现=已撤离
+UI:footlong.base_FacilityScoreboard	EXTRACTED	H3VR1=提取	现=成功撤离
+UABP:ItemSpawnerDef	Filter	H3VR1=滤镜	现=过滤器
+I2:WienRpedia/Tags/firearms	Firearms	H3VR1=枪支	现=枪械
+UABP:ItemSpawnerDef	Flagtachment	H3VR1=旗帜配件	现=导轨挂旗
+I2:WienRpedia/Pages/flintlock	Flintlock	H3VR1=燧发枪	现=燧发式
+UABP:ItemRoundDef	Frangible	H3VR1=易碎	现=易碎弹
+UABP:ProjectileMaterialDefinition	Full Metal Jacket	H3VR1=全金属被甲弹	现=全金属被甲
+UABP:ItemSpawnerDef	Fuse	H3VR1=引信	现=保险丝
+I2:WienRpedia/Pages/gauge	Gauge	H3VR1=铅径	现=号径
+I2:ChallengeUI/Global	Global	H3VR1=全局	现=全球
+I2:SLDefs/grenades	Grenades	H3VR1=榴弹	现=手榴弹
+UABP:ItemSpawnerDef	Gun Nut	H3VR1=枪螺母	现=“枪迷”坚果挂饰
+UABP:ItemSpawnerDef	Hammer	H3VR1=击锤	现=锤子
+UABP:ItemSpawnerFolder	Hat	H3VR1=帽	现=帽子
+UABP:ItemSpawnerDef	Hatchet	H3VR1=短柄斧	现=手斧
+UABP:ItemSpawnerFolder	Head	H3VR1=头	现=头部穿戴
+I2:WienRpedia/Definitions/health	Health	H3VR1=血量	现=生命值
+UABP:ItemSpawnerFolder	Historical	H3VR1=历史	现=历史枪械
+I2:BaseUpgradeCategoryTitle/Home	Home	H3VR1=家	现=住所
+UABP:FacilityLoadout	Hunter	H3VR1=猎人	现=猎手
+UABP:ItemSpawnerFolder	Improvised	H3VR1=即兴	现=简易自制
+UI:footlong.base_Room_Bunker_Finale_Brid	INDUSTRIAL	H3VR1=工业	现=工业区
+I2:WienRpedia/Pages/internalmagazine	Internal Magazine	H3VR1=内部弹匣	现=内置弹仓
+UABP:ItemSpawnerDef	K77 Bayonet	H3VR1=K77刺刀	现=K77 刺刀
+UABP:ItemSpawnerDef	Kabartana	H3VR1=卡巴尔刀	现=卡巴武士刀
+I2:UIStrings/kills	Kills	H3VR1=杀敌	现=击杀数
+UI:footlong.base_CertificationRange	Kit	H3VR1=套件	现=装备
+UABP:ItemSpawnerDef	Kitchen Knife	H3VR1=厨房刀	现=菜刀
+UABP:ItemSpawnerDef	Kukri	H3VR1=库克里弯刀	现=廓尔喀弯刀
+UI:footlong.base_Hub	Level	H3VR1=等级	现=关卡
+I2:SLSteps/breakaction/load	Load	H3VR1=加载	现=装填弹药
+I2:UIStrings/load	Load	H3VR1=加载	现=读取
+UI:footlong.base_ChallengesRange	Loadout	H3VR1=装备	现=配装
+UABP:ItemSpawnerDef	M3 Trench Knife	H3VR1=M3战壕匕首	现=M3 战壕刀
+UABP:ItemSpawnerDef	M7 Bayonet	H3VR1=M7刺刀	现=M7 刺刀
+UABP:ItemSpawnerDef	M9 Bayonet	H3VR1=M9刺刀	现=M9 刺刀
+UABP:ItemSpawnerFolder	Magnifier	H3VR1=放大镜	现=倍率镜
+I2:WienRpedia/Definitions/meat	Meat	H3VR1=肉	现=肉料
+UI:footlong.base_CertificationRange	Melee	H3VR1=近战武器	现=近战
+UABP:ItemSpawnerFolder	Meme	H3VR1=搞怪	现=整活搞怪
+UABP:ItemSpawnerDef	MLG Airhorn Foregrip	H3VR1=MLG气喇叭前握把	现=MLG 气喇叭前握把
+UABP:MountTypeDef	Mosin Bayonet	H3VR1=莫辛刺刀	现=莫辛刺刀座
+UABP:ItemSpawnerFolder	Mount	H3VR1=接口	现=安装座
+I2:Pages/mustard	Mustard	H3VR1=芥末	现=芥末酱
+UABP:ItemSpawnerFolder	Muzzle Adapter	H3VR1=枪口适配器	现=枪口转接座
+I2:WienRpedia/Pages/muzzleloading	Muzzle Loading	H3VR1=枪口装填	现=前装填
+UABP:ItemSpawnerFolder	Muzzle Loading Rifle	H3VR1=枪口装填步枪	现=前装步枪
+UABP:ItemSpawnerDef	Nameplate	H3VR1=名称牌	现=桌牌
+UI:footlong.base_dedup_2eb1fb92	NEW	H3VR1=新的	现=新
+UI:footlong.base_CertificationRange	No	H3VR1=无	现=否
+I2:SLSteps/breakaction/open	Open	H3VR1=开启	现=打开枪膛
+UI:footlong.base_ChallengesRange	Open	H3VR1=开启	现=自由
+I2:SLDefs/openbolt	Open Bolt	H3VR1=开膛待击	现=开膛待击枪械
+UABP:ItemSpawnerFolder	Ordnance	H3VR1=军械	现=爆破军械
+UABP:ItemSpawnerDef	P90 Tactical	H3VR1=P90 战术	现=P90 战术版
+UABP:ScopeReticle	P90 USG	H3VR1=P90 USG	现=P90 USG 分划
+UI:footlong.base_ChallengesRange	Paper Targets	H3VR1=纸板目标	现=纸靶
+UABP:KioskGlitchTextSet	PLEASE	H3VR1=请	现=求你了
+UI:footlong.base_ChallengesRange	POINTS	H3VR1=点数	现=得分
+I2:SLSteps/breakaction/practice	Practice	H3VR1=练习	现=实弹练习
+I2:WienRpedia/Pages/precision	Precision	H3VR1=精准	现=射击精度
+I2:WienRpedia/Pages/preloaded	Preloaded	H3VR1=预装填	现=预装填式
+UI:footlong.base_VendO	Price:	H3VR1=价格:	现=价格：
+UABP:ItemSpawnerFolder	Primitives	H3VR1=原始	现=基础几何体
+UABP:ItemSpawnerFolder	Props	H3VR1=道具	现=场景道具
+UABP:SceneDef	Proving Grounds	H3VR1=测试场地	现=试炼场
+UABP:ItemSpawnerDef	Pump	H3VR1=泵	现=泵机
+I2:SLDefs/pumpaction	Pump Action	H3VR1=泵动式	现=泵动式枪械
+UABP:ItemSpawnerDef	Quadruple Tap	H3VR1=四连击	现=四连击袖珍手枪
+UABP:ItemSpawnerFolder	Rail Adapter	H3VR1=导轨适配器	现=导轨转接座
+UABP:ItemSpawnerDef	Rail Axis Tilt	H3VR1=导轨轴倾斜	现=倾角调节导轨
+UABP:ItemSpawnerDef	Rail Axis Tilt Forward	H3VR1=导轨轴倾斜 向前	现=导轨前倾转接座
+UABP:ItemSpawnerFolder	Rail Cover	H3VR1=导轨盖	现=导轨护片
+UABP:ItemSpawnerDef	Rail Extender Long	H3VR1=导轨延长器 长	现=加长导轨延伸座
+UABP:ItemSpawnerDef	Rail Extender Short	H3VR1=导轨延长器 短	现=短型导轨延长座
+I2:UIStrings/random	Random	H3VR1=随机的\n	现=随机
+I2:ChallengeDefs/IPSCBeginner	Rapid Fire	H3VR1=急速射击	现=速射
+UABP:ItemSpawnerDef	Receiver	H3VR1=机匣	现=接收器
+UABP:ItemSpawnerFolder	Reflex Sight	H3VR1=反射式瞄准镜	现=反射式瞄具
+UABP:ItemSpawnerDef	Regulator	H3VR1=调节器	现=稳压器
+I2:WienRpedia/Pages/rig	Rig	H3VR1=装备	现=胸挂
+UABP:AttachmentFeatureDef	Riser	H3VR1=提升器	现=增高座
+UABP:ItemSpawnerFolder	Rocket Launcher	H3VR1=火箭发射器	现=火箭筒
+I2:WienRpedia/Pages/rounds	Rounds	H3VR1=发	现=枪弹
+UABP:ItemSpawnerFolder	Rounds	H3VR1=发	现=弹药
+UABP:ItemSpawnerDef	S2 Reflex Sight	H3VR1=S2 反射式瞄准镜	现=S2 反射式瞄具
+UABP:ItemSpawnerFolder	Scope	H3VR1=瞄准镜	现=光学瞄准镜
+UI:footlong.base_FacilityScoreboard	Score:	H3VR1=得分:	现=得分：
+I2:UIStrings/selectlevel	Select Level	H3VR1=选择级别	现=选择关卡
+UABP:FacilityLoadout	Sentry	H3VR1=哨戒	现=哨卫
+I2:SLDefs/shooting	Shooting	H3VR1=射击	现=射击基础
+I2:WienRpedia/Pages/shot	Shot	H3VR1=射击	现=霰弹丸
+UABP:ItemSpawnerFolder	Sight	H3VR1=瞄准器	现=瞄具
+UI:footlong.base_NoclipGun	Slow	H3VR1=慢	现=慢速
+UI:footlong.base_Hub	Smooth	H3VR1=平滑	现=平滑移动
+I2:Definitions/sosig	Sosig	H3VR1=香肠人	现=烤肠兵
+UI:footlong.base_StartScreen	Standing	H3VR1=站立	现=站姿
+UI:footlong.base_VendO	Stats	H3VR1=数据	现=属性
+UABP:ItemSpawnerFolder	Support	H3VR1=支援	现=支援武器
+UABP:ItemSpawnerFolder	Tactical	H3VR1=战术	现=战术配件
+UABP:ItemSpawnerFolder	Target	H3VR1=目标	现=靶标
+UI:footlong.base_Sosig Spawn Gun	Team:	H3VR1=团队:	现=阵营：
+UI:footlong.base_Hub	Teleport	H3VR1=传送	现=瞬移移动
+UABP:ItemSpawnerFolder	Thrown	H3VR1=投掷物	现=投掷武器
+UI:footlong.base_ChallengesRange	TIME	H3VR1=时间	现=用时
+UABP:ItemSpawnerFolder	Tippy Toy	H3VR1=摇摇乐	现=翻转玩具
+I2:SLDefs/trapdoor	Trapdoor	H3VR1=活门	现=活门式枪械
+I2:WienRpedia/Pages/trapdoor	Trapdoor	H3VR1=活门	现=活门式
+UABP:ScannableDef	Turret	H3VR1=炮塔	现=安保炮塔
+UABP:ItemSpawnerDef	USMC Bayonet	H3VR1=USMC刺刀	现=USMC 刺刀
+UABP:ItemSpawnerDef	Utility Knife	H3VR1=工具刀	现=美工刀
+I2:ItemSpawner/Blade/Vault	Vault	H3VR1=金库	现=保险库

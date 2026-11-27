@@ -1,0 +1,19 @@
+{
+ "family": "LXGW WenKai",
+ "style": "Regular",
+ "pointSize": 64,
+ "padding": 6,
+ "unitsPerEM": 1000,
+ "scale": 1.0,
+ "ascent": 59.392,
+ "descent": -16.384,
+ "lineHeight": 75.776,
+ "capLine": 44.48,
+ "meanLine": 29.952,
+ "tabWidth": 32.0,
+ "underlineOffset": -8.192,
+ "underlineThickness": 3.2,
+ "strikethroughOffset": 19.2,
+ "strikethroughThickness": 3.2,
+ "source": "LXGWWenKai-Regular.ttf"
+}

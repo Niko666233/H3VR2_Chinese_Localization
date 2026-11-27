@@ -1,0 +1,34 @@
+# 构建/运行产物（体积大、可重新生成）
+h3vr2zh/out/
+work/
+ApkBackup/
+dist/
+
+# 运行时层的编译中间产物与构建缓存
+scotland2-zh/build/
+scotland2-zh/build-cmake/
+scotland2-zh/dist/
+scotland2-zh/third_party/
+
+# 第三方源码/预编译库（按需自行拉取，见 scotland2-zh/README.md）
+third_party/
+
+# 字体子集缓存
+h3vr2zh/data/.cache/
+h3vr2zh/data/custom/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# 打出来的包
+*.zip
