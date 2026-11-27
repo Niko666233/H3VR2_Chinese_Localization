@@ -193,3 +193,4 @@ LED 走马灯、VendOS、回收站、存档卡片、游戏内键盘均正常）�
   上游 https://github.com/lxgw/LxgwWenKai 。
 - hook 框架：flamingo（Scotland2 生态）；反汇编辅助：capstone，均按其原始许可使用。
 - 本工具只做文本替换与字体注入，不分发游戏本体；请自备正版游戏。
+- 所有代码(以及文档)均由AI生成；译文由人类校对。
