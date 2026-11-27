@@ -2081,7 +2081,7 @@
   "Tiny Glasses": "迷你眼镜",
   "Tiny Round": "微型弹药",
   "Tip: You can customize your locomotion style in the settings.": "提示：你可以在设置中自定义移动方式。",
-  "Tippy Terminal": "翻转终端",
+  "Tippy Terminal": "蓝弹终端",
   "Tippy Toy": "翻转玩具",
   "Title Here": "标题",
   "Title Name": "标题名称",
@@ -2241,7 +2241,8 @@
   "Škorpion Rail Adapter": "蝎式 导轨转接座",
   "Škorpion vz. 61": "蝎式 vz. 61",
   "Škorpion vz. 68": "蝎式 vz. 68",
-  "• Enter the Facility": "• 进入设施"
+  "• Enter the Facility": "• 进入设施",
+  "Place magazine below to load.": "把弹匣放在下面以装填"
  },
  "patterns": [
   {
