@@ -1,6 +1,9 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 — 2026-11-28
+
+Runtime + static fixes for the death screen, RecyclR / item labels and the VendOS panels.
+**Tested on the Venture emulator only** — not yet installed or run on a Quest headset.
 
 ### Localization
 
