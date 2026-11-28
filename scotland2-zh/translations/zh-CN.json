@@ -2301,7 +2301,24 @@
   "Škorpion Rail Adapter": "蝎式 导轨转接座",
   "Škorpion vz. 61": "蝎式 vz. 61",
   "Škorpion vz. 68": "蝎式 vz. 68",
-  "• Enter the Facility": "• 进入设施"
+  "• Enter the Facility": "• 进入设施",
+  "Normal bunker extract room": "普通地堡撤离点",
+  "Office rooms": "办公区房间",
+  "vertical rooms that can connect two floors": "可连接两层的竖向房间",
+  "Bonus extract rooms": "奖励撤离点",
+  "Office Checkpoints": "办公区检查点",
+  "Warehouse Pits": "仓储区深坑",
+  "1-4 attack weenies": "1~4 只冲锋香肠人",
+  "Random alert response sosig, chance of a buffing weenie": "随机警报响应香肠人，小概率出现增益香肠人",
+  "1 to 3 low-mid tier sosec guards, and 0-2 random weenies": "1~3 名中低阶安保，外加 0~2 只随机香肠人",
+  "2-5 Grey Dogs": "2~5 只灰狗",
+  "3 Grey Dogs": "3 只灰狗",
+  "One T1 SoSec, low chance of a T0, low chance to have a buffing weenie": "1 名 T1 安保，小概率 T0，小概率出现增益香肠人",
+  "Leather Driving Gloves": "真皮驾驶手套",
+  "Tactical Gloves": "战术手套",
+  "Utility Gloves": "勤务手套",
+  "Shooting Gloves": "射击手套",
+  "Wireframe Hands": "线框手"
  },
  "patterns": [
   {
