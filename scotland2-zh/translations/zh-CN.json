@@ -537,6 +537,12 @@
   "Barrier Field": "屏障力场",
   "Base Upgrade Debug UI": "基地升级调试界面",
   "Base Zero": "基础归零",
+  "BaseUpgradeTitle/CapacityInventory": "背包容量",
+  "BaseUpgradeTitle/CapacityMeat": "肉类容量",
+  "BaseUpgradeTitle/CapacityMetal": "金属容量",
+  "BaseUpgradeTitle/CapacityMustard": "芥末酱容量",
+  "BaseUpgradeTitle/ExtractCapacity": "撤离容量",
+  "BaseUpgradeTitle/StoreDiscount": "存储折扣",
   "Bask Laser": "Bask 激光指示器",
   "Bayonet": "刺刀",
   "Bayonets": "刺刀",
@@ -744,6 +750,7 @@
   "Dart": "飞镖",
   "Dash": "冲刺",
   "Data Hoarding": "数据囤积",
+  "Death Penalty": "死亡惩罚",
   "Debug": "调试",
   "Debug Bullet Trails": "调试弹道尾迹",
   "Debug Menu": "调试菜单",
@@ -923,6 +930,7 @@
   "Foregrip": "前握把",
   "Fork": "叉子",
   "Frangible": "易碎弹",
+  "Free Play": "自由游玩",
   "Free loadout with a basic long gun.": "免费初始配装，配备一把基础长枪。",
   "Free loadout with basic handgun and plenty of storage space.": "免费初始配装，配备一把基础手枪与充足的储物空间。",
   "Friendly": "友军",
@@ -1192,6 +1200,8 @@
   "Kill Laser Field": "致命激光场",
   "Kill Sosigs In Facility": "在设施内击杀香肠人",
   "Kill Sosigs In Melee Without Raising Alert": "在不触发警报的情况下近战击杀香肠人",
+  "Killed By": "击杀者",
+  "Killed By:": "击杀者：",
   "Kit": "装备",
   "Kitchen Knife": "菜刀",
   "KnitNight Glasses": "KnitNight 眼镜",
@@ -2149,6 +2159,8 @@
   "UNFINISHED_DESC": "未完成说明",
   "UNFINISHED_DESCRIPTION": "未完成的挑战说明",
   "UNFINISHED_TITLE": "未完成",
+  "UNPLANNED ALERT, SAFETY IS NOT GUARANTEED. PLEASE SEEK REFUGE. PANIC. THIS IS NOT A DRILL": "非计划警报：安全无法保障。请立即前往避难。恐慌。这不是演习",
+  "UNPLANNED ALERT, SAFETY IS NOT GUARANTEED. PLEASE SEEK REFUGE. PANIC. THIS IS NOT A DRILL.": "非计划警报：安全无法保障。请立即前往避难。恐慌。这不是演习。",
   "US Subsonic": "US 亚音速弹",
   "USAS-12": "USAS-12",
   "USAS-12 10rd Magazine": "USAS-12 10发弹匣",
@@ -2159,6 +2171,7 @@
   "Unhit (-10 Points):": "未命中（-10分）：",
   "Unit Scope": "通用瞄准镜",
   "Units": "单位",
+  "Unknown Item": "未知物品",
   "Unload": "卸弹",
   "Unlock canned meat": "解锁罐头肉",
   "Unlock fashion meat": "解锁时尚肉",
@@ -2248,6 +2261,7 @@
   "You're not ready. Find something else to do.": "你还没准备好。去找点别的事做吧。",
   "Your Money:": "你的资金：",
   "Your Resources": "你的资源",
+  "Yourself": "你自己",
   "[1] TERMNAME": "[1] 词条名称",
   "[Debug]\nClear Progress": "[调试]\n清除进度",
   "[RECYCL<b>R</b> HOPPER CONTAINS 10 ITEMS]<size=10>\nThis is the second line": "[RECYCL<b>R</b> 料斗内有 10 件物品]<size=10>\n此处为第二行文本",
@@ -2287,13 +2301,7 @@
   "Škorpion Rail Adapter": "蝎式 导轨转接座",
   "Škorpion vz. 61": "蝎式 vz. 61",
   "Škorpion vz. 68": "蝎式 vz. 68",
-  "• Enter the Facility": "• 进入设施",
-  "BaseUpgradeTitle/CapacityInventory": "背包容量",
-  "BaseUpgradeTitle/CapacityMeat": "肉类容量",
-  "BaseUpgradeTitle/CapacityMetal": "金属容量",
-  "BaseUpgradeTitle/CapacityMustard": "芥末酱容量",
-  "BaseUpgradeTitle/ExtractCapacity": "撤离容量",
-  "BaseUpgradeTitle/StoreDiscount": "存储折扣"
+  "• Enter the Facility": "• 进入设施"
  },
  "patterns": [
   {
@@ -2358,7 +2366,7 @@
   },
   {
    "re": "^<b>ITEM \\[([0-9]+)\\]</b>: (.+)$",
-   "zh": "<b>物品 [$1]</b>: {t:$2}"
+   "zh": "<b>物品 [$1]</b>: {T:$2}"
   },
   {
    "re": "^<color=(#[0-9A-Fa-f]+)>([A-Za-z0-9' .]+)</color>$",
@@ -2391,6 +2399,18 @@
   {
    "re": "^(.+) x([0-9]+)$",
    "zh": "{t:$1} x$2"
+  },
+  {
+   "re": "^<color=(#[0-9A-Fa-f]+)>([A-Za-z ]+?):\\s*</color>\\s*(.+)$",
+   "zh": "<color=$1>{T:$2}：</color> {T:$3}"
+  },
+  {
+   "re": "^Object ([0-9]+)\\|\\s*(.+?)\\s*\\|$",
+   "zh": "对象 $1|  {T:$2} |"
+  },
+  {
+   "re": "^Object ([0-9]+)$",
+   "zh": "对象 $1"
   }
  ]
 }

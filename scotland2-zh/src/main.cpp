@@ -136,7 +136,9 @@ bool ExpandRule(const CompiledRule &rule, const std::smatch &m, std::string &out
             i += 2;
             continue;
         }
-        if (tpl[i] == '{' && tpl.compare(i, 3, "{t:") == 0) {
+        // {t:X} 查不到就整条作废；{T:X} 查不到时退回原文（用于“前缀 + 物品名”这类拼接）
+        const bool soft = (tpl.compare(i, 3, "{T:") == 0);
+        if (tpl[i] == '{' && (tpl.compare(i, 3, "{t:") == 0 || soft)) {
             size_t close = tpl.find('}', i);
             if (close == std::string::npos) return false;
             std::string spec = tpl.substr(i + 3, close - i - 3);
@@ -152,7 +154,10 @@ bool ExpandRule(const CompiledRule &rule, const std::smatch &m, std::string &out
             if (!DictLookupLocked(word, hit)) {
                 std::string lower = word;
                 for (char &c : lower) c = static_cast<char>(tolower((unsigned char)c));
-                if (!DictLookupLocked(lower, hit)) return false;
+                if (!DictLookupLocked(lower, hit)) {
+                    if (!soft) return false;
+                    hit = word;          // {T:} 查不到就保留原文
+                }
             }
             out += hit;
             i = close + 1;

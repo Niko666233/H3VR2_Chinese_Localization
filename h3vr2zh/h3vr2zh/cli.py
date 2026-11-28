@@ -46,6 +46,16 @@ def cmd_tm_import(args):
     return 0
 
 
+def cmd_wide(args):
+    from . import wide as widemod
+    g = gamemod.locate(args.game)
+    if not g["apk"]:
+        print("✗ 没找到游戏文件。")
+        return 2
+    widemod.run(os.path.dirname(g["apk"]), args.out or os.path.join(PKG_ROOT, "work"))
+    return 0
+
+
 def cmd_report(args):
     ext = json.load(open(args.extracted, encoding="utf-8"))
     tm = TM.load(_data())
@@ -136,6 +146,11 @@ def main(argv=None):
     p.add_argument("--game")
     p.add_argument("--out")
     p.set_defaults(func=cmd_scan)
+
+    p = sub.add_parser("wide", help="宽扫描：把游戏里所有像界面的字符串都列出来（找漏译）")
+    p.add_argument("--game", required=True)
+    p.add_argument("--out", default=None)
+    p.set_defaults(func=cmd_wide)
 
     p = sub.add_parser("report", help="统计翻译覆盖率")
     p.add_argument("--extracted", default=_data("..", "work", "extracted.json"))
