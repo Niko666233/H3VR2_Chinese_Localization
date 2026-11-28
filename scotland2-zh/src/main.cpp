@@ -45,8 +45,10 @@ constexpr const char *kLogPath = "/sdcard/Android/data/com.rustltd.h3vr2/files/z
 
 using SetTextFn = void (*)(void *self, Il2CppString *value);
 
-SetTextFn g_origSetText = nullptr;
-SetTextFn g_origSetText2 = nullptr;
+SetTextFn g_origSetText = nullptr;    // TMPro.TMP_Text.set_text
+SetTextFn g_origSetText2 = nullptr;   // TMPro.TMP_Text.SetText
+SetTextFn g_origUiText = nullptr;     // UnityEngine.UI.Text.set_text
+SetTextFn g_origMeshText = nullptr;   // UnityEngine.TextMesh.set_text
 std::unordered_map<std::string, std::string> g_dict;
 std::mutex g_dictMutex;
 
@@ -247,6 +249,28 @@ void TranslateHook(void *self, Il2CppString *value) {
     g_origSetText(self, zhStr ? zhStr : value);
 }
 
+// 通用实现：不同组件的 set_text 各有自己的原函数指针，必须分开保存
+void HookGeneric(SetTextFn &orig, void *self, Il2CppString *value, const char *tag) {
+    if (!orig) return;
+    if (!value) { orig(self, value); return; }
+    std::string key = il2cpp::ToUtf8(value);
+    if (key.size() < 2 || key.size() > 4096) { orig(self, value); return; }
+    if (HasCJK(key)) { orig(self, value); return; }
+    std::string zh;
+    if (!TranslateCore(key, zh)) {
+        LogMiss(key);
+        orig(self, value);
+        return;
+    }
+    CountHit();
+    Il2CppString *zhStr = il2cpp::NewString(zh);
+    orig(self, zhStr ? zhStr : value);
+    (void)tag;
+}
+
+void UguiTextHook(void *self, Il2CppString *value) { HookGeneric(g_origUiText, self, value, "ui"); }
+void MeshTextHook(void *self, Il2CppString *value) { HookGeneric(g_origMeshText, self, value, "mesh"); }
+
 // TMP_Text.SetText(string) 的重载名与上面的属性 setter 不同，单独包一层。
 // 注意：这里也必须走同一套长度/中文守卫，否则键盘键帽这种单字符会被词表改写。
 void SetTextHook(void *self, Il2CppString *value) {
@@ -266,6 +290,8 @@ bool InstallTextHooks() {
     void *setter = il2cpp::FindMethod("TMPro", "TMP_Text", "set_text", 1);
     void *setText = il2cpp::FindMethod("TMPro", "TMP_Text", "SetText", 1);
     void *uiText = il2cpp::FindMethod("UnityEngine.UI", "Text", "set_text", 1);
+    // 死亡结算、警报条这类世界空间文字用的是旧版 TextMesh，不走 TMP 钩子
+    void *meshText = il2cpp::FindMethod("UnityEngine", "TextMesh", "set_text", 1);
 
     bool any = false;
     if (setter) {
@@ -279,11 +305,20 @@ bool InstallTextHooks() {
         any = any || g_origSetText2 != nullptr;
     }
     if (uiText) {
-        // UGUI 的 Text 用同一个签名，直接复用 TranslateHook
-        auto fn = reinterpret_cast<SetTextFn>(flamingo::InstallHook("UI.Text.set_text", uiText,
-                                                                   reinterpret_cast<void *>(&TranslateHook)));
-        any = any || fn != nullptr;
+        g_origUiText = reinterpret_cast<SetTextFn>(
+            flamingo::InstallHook("UI.Text.set_text", uiText,
+                                  reinterpret_cast<void *>(&UguiTextHook)));
+        any = any || g_origUiText != nullptr;
     }
+    if (meshText) {
+        g_origMeshText = reinterpret_cast<SetTextFn>(
+            flamingo::InstallHook("TextMesh.set_text", meshText,
+                                  reinterpret_cast<void *>(&MeshTextHook)));
+        any = any || g_origMeshText != nullptr;
+    }
+    zhlog::Info("钩子：TMP set_text=%s SetText=%s UI.Text=%s TextMesh=%s",
+                g_origSetText ? "ok" : "-", g_origSetText2 ? "ok" : "-",
+                g_origUiText ? "ok" : "-", g_origMeshText ? "ok" : "-");
     return any;
 }
 
