@@ -127,6 +127,32 @@ Il2CppString *NewString(const std::string &utf8) {
     return a.string_new(utf8.c_str());     // il2cpp_string_new 需要 UTF-8
 }
 
+Il2CppString *NewStringUtf16(const uint16_t *chars, int32_t len) {
+    using Fn = Il2CppString *(*)(const uint16_t *, int32_t);
+    static Fn fn = nullptr;
+    static bool tried = false;
+    if (!tried) {
+        tried = true;
+        void *h = dlopen("libil2cpp.so", RTLD_LAZY | RTLD_NOLOAD);
+        if (!h) h = dlopen("libil2cpp.so", RTLD_LAZY);
+        if (h) fn = reinterpret_cast<Fn>(dlsym(h, "il2cpp_string_new_utf16"));
+    }
+    return fn ? fn(chars, len) : nullptr;
+}
+
+int32_t ArrayLength(void *arr) {
+    using Fn = int32_t (*)(void *);
+    static Fn fn = nullptr;
+    static bool tried = false;
+    if (!tried) {
+        tried = true;
+        void *h = dlopen("libil2cpp.so", RTLD_LAZY | RTLD_NOLOAD);
+        if (!h) h = dlopen("libil2cpp.so", RTLD_LAZY);
+        if (h) fn = reinterpret_cast<Fn>(dlsym(h, "il2cpp_array_length"));
+    }
+    return fn ? fn(arr) : 0;
+}
+
 MethodInfo *FindMethodInfo(const char *ns, const char *klass, const char *method, int argc) {
     Api &a = api();
     if (!a.ok) return nullptr;

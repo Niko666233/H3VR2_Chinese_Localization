@@ -334,6 +334,109 @@ def inject_global_fallback(raw, sprite_pid_set, font_pid):
 
 # ------------------------------------------------------------------ .hdog
 
+_MAG_RULES = [
+    (re.compile(r"^(.*?) ([0-9]+)rd Coupled$"), r"\1 \2 发并联弹匣"),
+    (re.compile(r"^(.*?) ([0-9]+)rd$"), r"\1 \2 发弹匣"),
+    (re.compile(r"^(.*?) ([0-9]+)rd (.+?) Magazine$"), r"\1 \2 发 \3 弹匣"),
+    (re.compile(r"^(.*?) ([0-9]+)rd Magazine$"), r"\1 \2 发弹匣"),
+    (re.compile(r"^(.*?) Magazine$"), r"\1 弹匣"),
+]
+
+
+def auto_magazine_name(s):
+    """弹匣名按固定公式译（品牌/口径保留原文）。
+
+    返回候选列表：先给正常写法，再给去掉空格的紧凑写法（长度受限时用）。
+    """
+    for rx, tpl in _MAG_RULES:
+        m = rx.match(s)
+        if m:
+            full = m.expand(tpl)
+            for en, zh_w in (("Bakelite", "电木"), ("Polymer", "聚合物"), ("Polyamide", "聚酰胺"),
+                             ("Stamped", "冲压"), ("Drum", "鼓形"), ("Coupled", "并联")):
+                full = full.replace(en, zh_w)
+            full = re.sub(r"([一-鿿]) 弹匣$", lambda m: m.group(1) + "弹匣", full)
+            compact = full.replace(" 发 ", "发 ").replace(" 弹匣", "弹匣").replace(" 发弹匣", "发弹匣")
+            return [full] if compact == full else [full, compact]
+    return []
+
+
+def _patch_display_names(raw, sf, tm, stats, log, cache=None):
+    """带 ManagedReferencesRegistry 的对象里，就地替换 UI 文本字段。
+
+    这些对象（Level / Biome / 关卡定义、各类 ScriptableObject）末尾带 ManagedReferencesRegistry，
+    整对象严格解析读不通，但前半个对象的字段能容错读出来。做法是**等长就地替换**：
+    只改字符串内容，对象尺寸与对齐一点不动，所以不会触到上次那种 "Position out of bounds"。
+    """
+    from . import managed
+    # 只动“显示用”字段；m_Name / _refId / _assetGuid 这类是查找键，绝不碰
+    UI_FIELDS = {"displayName", "_displayName", "title", "label", "text",
+                 "description", "subtitle", "body", "message", "warning", "hint", "prompt"}
+    # 弹匣名（_itemName/_shortName）只按固定公式译，其它物品名保留原文，避免破坏按名查表
+    MAG_FIELDS = {"_itemName", "_shortName"}
+    patched = raw
+    done = 0
+    cache = {} if cache is None else cache
+    for o in sf["objects"]:
+        tid = o["type_id"]
+        has = cache.get(tid)
+        if has is None:
+            tt = sf["types"][tid]["nodes"]
+            has = bool(tt) and any(nd["name"] in UI_FIELDS or nd["name"] in MAG_FIELDS
+                                   for nd in tt if nd["level"] == 1)
+            cache[tid] = has
+        if not has:
+            continue
+        tt = sf["types"][tid]["nodes"]
+        p = sf["data_offset"] + o["byte_start"]
+        fields = managed.read_fields_tolerant(patched, p, tt)
+        for name, off, val in fields:
+            if not isinstance(val, str):
+                continue
+            if name in MAG_FIELDS:
+                curated = tm.strings.get(val.strip())
+                cands = [curated] if curated else auto_magazine_name(val)
+            elif name in UI_FIELDS:
+                one = tm.strings.get(val.strip())
+                cands = [one] if one else []
+            else:
+                continue
+            cands = [c for c in cands if c and c != val]
+            if not cands:
+                continue
+            placed = False
+            for zh in cands:
+                # 先试“对齐槽位版”；被安全闸门否掉再退到“等长版”（长度前缀不改，绝不挪位）
+                for same_len in (False, True):
+                    candidate = managed.patch_string_inplace(patched, off, val, zh, same_len=same_len)
+                    if os.environ.get("H3VR2ZH_DEBUG_MAG") and name in MAG_FIELDS:
+                        log(f"  [dbg] {name} zh={zh!r} same_len={same_len} -> {'None' if candidate is None else 'bytes'}")
+                    if candidate is None:
+                        continue
+                    after = managed.read_fields_tolerant(candidate, p, tt)
+                    cur = managed.read_fields_tolerant(patched, p, tt)   # 与“当前已改过”的状态比
+                    ok = len(after) == len(cur)
+                    if ok:
+                        for (n2, off2, v2), (n1, off1, v1) in zip(after, cur):
+                            same_as_new = (v2 == zh) or (off2 == off and isinstance(v2, str) and v2.strip() == zh.strip())
+                            if n2 != n1 or off2 != off1 or (v2 != v1 and not same_as_new):
+                                ok = False
+                                break
+                    if not ok:
+                        continue
+                    patched = candidate
+                    done += 1
+                    placed = True
+                    break
+                if placed:
+                    break
+            if not placed:
+                log(f"  [skip] {name} 放不进去：{val!r}")
+    if done:
+        stats["display_name"] = stats.get("display_name", 0) + done
+    return patched, done
+
+
 def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=False):
     stats = {"uabp": 0, "uabr_bundles": 0, "uabr": 0, "raw": 0}
     with open(src_path, "rb") as fin, open(dst_path, "wb") as fout:
@@ -461,6 +564,9 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                                 continue
                             zh = (tm.overrides.get(f"uabr|{name}|{o['path_id']}")
                                   or tm.strings.get(sv.strip()))
+                            if not zh and cls == "Footlong.Content.ItemSpawnerDef":
+                                mag = auto_magazine_name(sv.strip())
+                                zh = mag[0] if mag else None
                             # LED 走马灯：渲染预制体字号是 8，中文来自 pointSize 86 的回退字体，
                             # TMP 按 1/pointSize 缩放 → 中文只有英文高度的 64/86。
                             # 只给翻译后的中文包一层 <size>，拉丁文本（玩家名、编号）保持原字号，
@@ -492,8 +598,12 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                     if _n:
                         repls[_o["path_id"]] = _blob
                         stats["managed"] = stats.get("managed", 0) + _n
+                raw, _dn = _patch_display_names(n["data"], sf, tm, stats, log)
                 if repls:
                     n["data"] = rebuild_serialized_file(raw, repls)
+                    touched = True
+                elif _dn:
+                    n["data"] = raw
                     touched = True
             if touched:
                 payload = rebuild_unityfs(uf)
@@ -675,7 +785,8 @@ def build(game_dir, out_dir, tm_path=None, font_path=None, log=print, make_apk=T
             st = patch_hdog(hdog, os.path.join(out_hdog_dir, os.path.basename(hdog)),
                             tm, typetrees, log, managed_enabled=patch_managed)
             report[os.path.basename(hdog)] = st
-            log(f"  ✓ 资产文本 {st['uabp']} 处 / UI 文本 {st['uabr']} 处（{st['uabr_bundles']} 个包）")
+            log(f"  ✓ 资产文本 {st['uabp']} 处 / UI 文本 {st['uabr']} 处（{st['uabr_bundles']} 个包）"
+                f" / 资产显示字段等长替换 {st.get('display_name', 0)} 处")
 
     log(f"[3/3] 完成，用时 {time.time() - t0:.1f}s")
     return report

@@ -26,6 +26,12 @@ std::string ToUtf8(Il2CppString *s);
 // 新建托管字符串（失败返回 nullptr）
 Il2CppString *NewString(const std::string &utf8);
 
+// 用 UTF-16 缓冲区新建托管字符串（char[] 转 string 用）
+Il2CppString *NewStringUtf16(const uint16_t *chars, int32_t len);
+
+// 托管数组长度（char[] 用）
+int32_t ArrayLength(void *arr);
+
 // 按 命名空间 / 类名 / 方法名 / 参数个数 找方法，返回 MethodInfo*
 void *FindMethod(const char *ns, const char *klass, const char *method, int argc);
 

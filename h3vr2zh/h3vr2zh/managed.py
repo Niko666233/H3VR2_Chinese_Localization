@@ -14,8 +14,65 @@ Unity 的 `int32 长度 + UTF-8` 形式，可以按长度前缀定位并就地�
 import struct
 
 from .scan import looks_like_text
+from .unity import read_typetree_value
 
 MAX_OBJ = 256 * 1024
+
+
+def read_fields_tolerant(buf, pos, nodes):
+    """只读一级字段，遇到读不动的（ManagedReferencesRegistry 之类）就停下。
+
+    返回 [(字段名, 字段起点, 值)]；起点指向字段数据本身（字符串就是 int32 长度前缀处）。
+    """
+    out = []
+    root = nodes[0]
+    children = []
+    cur = 1
+    while cur < len(nodes) and nodes[cur]["level"] > root["level"]:
+        if nodes[cur]["level"] == root["level"] + 1:
+            children.append(cur)
+        cur += 1
+    p = pos
+    for c in children:
+        start = p
+        try:
+            val, p = read_typetree_value(buf, p, nodes, c)
+        except Exception:
+            break
+        out.append((nodes[c]["name"], start, val))
+    return out
+
+
+def patch_string_inplace(buf, field_off, old, new_text, same_len=False):
+    """把 [field_off] 处的 Unity 字符串就地换成 new_text，**总长度不变**。
+
+    只允许 ceil(新/4) == ceil(旧/4)，其余用空格补足到原来的对齐槽位。
+    返回新的 bytes；不满足条件返回 None（调用方跳过，绝不改动对象尺寸）。
+    """
+    old_len = struct.unpack_from("<i", buf, field_off)[0]
+    if old_len != len(old.encode("utf-8")):
+        return None
+    new = new_text.encode("utf-8")
+    slot_old = (old_len + 3) & ~3
+    # same_len：长度前缀保持不变，中文后面用空格补齐到原长度。
+    # 这种写法绝不会挪动后续字段，任何字符串都安全（只是要求译文不超原长度）。
+    if same_len:
+        if len(new) > old_len or len(new) == 0:
+            return None
+        out = bytearray(buf)
+        out[field_off:field_off + 4 + old_len] = (
+            struct.pack("<i", old_len) + new + b" " * (old_len - len(new)))
+        return bytes(out)
+    if len(new) > slot_old:          # 只允许“变短或等长”，绝不越过原来的对齐槽位
+        return None
+    # 原串后面的对齐填充必须是 NUL：确认那几字节真的是填充而不是下一个字段
+    pad = slot_old - old_len
+    if pad and buf[field_off + 4 + old_len:field_off + 4 + slot_old] != b"\x00" * pad:
+        return None
+    out = bytearray(buf)
+    payload = new + b" " * (slot_old - len(new))
+    out[field_off:field_off + 4 + slot_old] = struct.pack("<i", len(new)) + payload
+    return bytes(out)
 
 
 def iter_strings(buf, start, end):

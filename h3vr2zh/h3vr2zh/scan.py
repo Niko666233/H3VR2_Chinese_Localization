@@ -114,6 +114,10 @@ def field_hint_ok(path, cls=""):
         # 只认配置结构里的显示名（SettingsSO.settingsCategories[].settings[].name）
         return bool(re.search(r"settings(Categories)?\[[^]]*\]", path))
     if key in FIELD_BLOCK or last.lower() in FIELD_BLOCK:
+        # 刷物品用的定义（ItemSpawnerDef）里的 _itemName 只是显示名（RecyclR、手腕菜单），
+        # 和 ItemDef 上会被当查表键的 _itemName 不同，这里单独放开。
+        if last == "_itemName" and cls == "Footlong.Content.ItemSpawnerDef":
+            return True
         return False
     return bool(TEXT_FIELD_HINT.search(key))
 
