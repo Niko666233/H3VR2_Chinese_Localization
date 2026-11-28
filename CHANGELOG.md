@@ -1,85 +1,71 @@
-# Changelog
+# 更新日志
 
 ## 0.1.1 — 2026-11-28
 
-Runtime + static fixes for the death screen, RecyclR / item labels and the VendOS panels.
-**Tested on the Venture emulator only** — not yet installed or run on a Quest headset.
+针对死亡结算、RecyclR / 物品名、VendOS 面板的一批修复。
+**仅在 Venture 模拟器上验证**，尚未在 Quest 头显上安装运行。
 
-### Localization
+### 本地化
 
-- Magazine suffix in RecyclR / item labels now reads `名字（+30 发）`: the C# format literal
-  `"{0} (+{1} rounds)"` is replaced byte-for-byte inside `global-metadata`.
-- Level / biome / power-up / sosig `displayName` fields are translated **in place** (same object
-  size, same 4-byte alignment). These assets carry a `ManagedReferencesRegistry` trailer that the
-  strict TypeTree reader cannot finish, so they were skipped before — that is why the map name on
-  the death screen stayed English.
-- Rich-text aware runtime translation: a text such as `<color=#FFFFFF40>Free Play</color>` or
-  `<color=#C30000>Killed By:  </color> Yourself` is now translated segment by segment with the tags
-  preserved, instead of only matching when the whole string is a dictionary key.
-- Case-insensitive dictionary fallback, so ALL-CAPS banners (`ACTIVE ALERT IN EFFECT`) match.
-- `Footlong Base` → `Footlong 基地`; unknown-string log cap raised from 400 to 3000 entries so
-  late-session misses (death screen, alert ticker) are no longer dropped.
-- Mixed-language composites are translated again: the runtime no longer skips every string that
-  already contains CJK (that made `Object 1| 名字（+30 发） |` stay half-English), it only skips
-  strings with no ASCII letters at all.
-- Pre-render sweep: `TMP_Text` / `TextMeshPro` / `TextMeshProUGUI` `OnPreRenderCanvas` now re-check
-  the component's current text right before it renders, so text assigned without going through
-  `set_text` / `SetText` (the death screen's `Time:` line, the alert ticker) still gets translated.
-- Magazine names: `Škorpion 20rd .32ACP Magazine` → `Škorpion 20 发 .32ACP 弹匣`. Rules nested inside `{T:…}`
-  now fall back to other rules, so the item name inside `Object 1| 名字（+30 发） |` is translated too.
-- In-place field patches now also cover `_displayName` and magazine `_itemName` values (brand/caliber kept,
-  `45rd` → `45 发`, `Magazine` → `弹匣`, `Bakelite` → `电木`). Two modes: padded (fills the 4-byte slot) and
-  same-length (keeps the length prefix, pads with spaces). Every candidate is validated by re-reading the
-  whole object field by field — if offsets or any other value move, the edit is dropped.
-- Curated `tm.json` entries win over the magazine formula, so proofread names are what ends up in the data.
-- `Footlong.Content.ItemSpawnerDef._itemName` is now translated through a full field rewrite (so the
-  Chinese may be longer than the English): that field is display-only for RecyclR / the wrist menu,
-  unlike `ItemDef._itemName` which is still left alone. Bare `NNrd` and `NNrd Coupled` magazine names
-  (`STANAG Polymag 10rd`, `STANAG BBnB PentaMag 50rd`) now match the magazine formula, and curated
-  `tm.json` entries still win.
-- Death-screen killer line for sosig kills: the C# literal `" armed with {0}"` is replaced with
-  `（使用{0}）` inside `global-metadata` (same byte length), so it reads `击杀者：香肠安保警卫 T2（使用AK-74）`
-  instead of `T2 armed with AK-74`. A runtime rule `^(.+?) armed with (.+)$` covers the same pattern when it
-  arrives as one string.
-- Added hooks for `TMP_Text.SetTextInternal`, `OnPreRenderObject` (3D `TextMeshPro` has no
-  `OnPreRenderCanvas`) and both `SetCharArray` overloads — the last one builds text straight from a
-  `char[]` without ever touching a `string` setter, which is how the RecyclR row and the alert ticker
-  were escaping every earlier hook. Whole-buffer calls only, so typewriter effects still work.
-- New `{T:…}`-recursive rule for `名字（+N 发）` so the item name inside a suffixed label is translated.
+- RecyclR / 物品标签里的弹匣后缀改为 `名字（+30 发）`：C# 格式串 `"{0} (+{1} rounds)"`
+  在 `global-metadata` 里做了等字节替换。
+- 关卡 / 生态区 / 强化道具 / 香肠人的 `displayName` 字段改为**就地替换**（对象尺寸、4 字节对齐都不动）。
+  这类资产末尾带 `ManagedReferencesRegistry`，严格 TypeTree 解析读不完，之前整类被跳过 —— 死亡界面的
+  地图名一直显示英文就是这个原因。
+- 运行时支持富文本分段翻译：`<color=#FFFFFF40>Free Play</color>`、
+  `<color=#C30000>Killed By:  </color> Yourself` 这类串现在逐段翻译、标签原样保留，
+  不再要求整串正好是词条。
+- 词表加了全小写兜底，全大写横幅（`ACTIVE ALERT IN EFFECT`）也能命中。
+- `Footlong Base` → `Footlong 基地`；漏译日志上限从 400 条放宽到 3000 条，后期（死亡界面、警报条）
+  的样本不再被截掉。
+- 中英混排串恢复翻译：不再把「含中文」当成已翻译（那会让 `Object 1| 名字（+30 发） |` 半英半中），
+  只跳过完全没有英文字母的串。
+- 渲染前兜底：`TMP_Text` / `TextMeshPro` / `TextMeshProUGUI` 的 `OnPreRenderCanvas` 在组件真正绘制前
+  再读一次当前文本，绕过 `set_text` / `SetText` 写入的文本（死亡界面的 `Time:` 行、警报条）也能翻到。
+- 弹匣名：`Škorpion 20rd .32ACP Magazine` → `Škorpion 20 发 .32ACP 弹匣`；`{T:…}` 里嵌套的查询
+  现在会回退到其它规则，所以 `Object 1| 名字（+30 发） |` 里的物品名也能翻。
+- 就地替换扩展到 `_displayName` 与弹匣的 `_itemName`（品牌/口径保留，`45rd` → `45 发`、
+  `Magazine` → `弹匣`、`Bakelite` → `电木`）。两种写法：对齐槽位版（填满 4 字节槽）与等长版
+  （长度前缀不变、空格补齐）。每个候选都会把整个对象按字段重读校验一遍，偏移或其它值有变动就丢弃这次改动。
+- 校对工具里的词条优先于弹匣名公式，所以数据里落地的是校对过的名字。
+- `Footlong.Content.ItemSpawnerDef._itemName` 改为整字段重写（中文可以比英文长）：这个字段只用于显示
+  （RecyclR、手腕菜单），和会被当查表键的 `ItemDef._itemName` 不同，后者仍然不碰。裸 `NNrd` 与
+  `NNrd Coupled` 形式的弹匣名（`STANAG Polymag 10rd`、`STANAG BBnB PentaMag 50rd`）也纳入公式。
+- 香肠人击杀的死亡行：C# 字面量 `" armed with {0}"` 在 `global-metadata` 里换成 `（使用{0}）`（等字节），
+  显示为 `击杀者：香肠安保警卫 T2（使用AK-74）` 而不是 `T2 armed with AK-74`。
+  整串一起送进来时由规则 `^(.+?) armed with (.+)$` 兜底。
+- 新增 `TMP_Text.SetTextInternal`、`OnPreRenderObject`（3D `TextMeshPro` 没有 `OnPreRenderCanvas`）与
+  `SetCharArray` 两个重载的钩子 —— 最后这条直接从 `char[]` 生成文本、完全不经过字符串 setter，
+  RecyclR 的列表行和警报条之前就是从这些路径漏过去的。只处理整块缓冲区，打字机效果不受影响。
+- 新增 `名字（+N 发）` 的 `{T:…}` 递归规则，带后缀的标签里物品名也能翻。
 
 ## 0.1.0 — 2026-11-27
 
-First public build. Works on the Venture emulator; **not yet tested on a Quest headset**.
+首个公开版本。在 Venture 模拟器上可用，**尚未在 Quest 头显上测试**。
 
-### Localization
+### 本地化
 
-- TMP font injection with **LXGW WenKai** (SIL OFL 1.1, `data/FONT-LICENSE-OFL.txt`); the game's own
-  `FaceInfo` metrics are preserved so text boxes do not clip.
-- I2 language table, prefab/UI text and `global-metadata` string literals (equal-byte-length replacement).
-- Runtime overlay (`libh3vr2zh.so`) translates strings assigned to `TMP_Text` / `UnityEngine.UI.Text`.
-- Text and regex rules now live in an external `zh-CN.json` (`{"strings": …, "patterns": […]}`), so
-  translation updates no longer require rebuilding the native library.
+- 用 **霞鹜文楷**（SIL OFL 1.1，`data/FONT-LICENSE-OFL.txt`）注入 TMP 字体；保留游戏原有的
+  `FaceInfo` 度量，文本框不会裁字。
+- I2 语言表、预制体/UI 文本、`global-metadata` 字符串字面量（等字节替换）。
+- 运行时覆盖层 `libh3vr2zh.so` 翻译赋给 `TMP_Text` / `UnityEngine.UI.Text` 的字符串。
+- 译文与正则规则外置为 `zh-CN.json`（`{"strings": …, "patterns": […]}`），改文案不必重编原生库。
 
-### Tooling
+### 工具
 
-- GUI: extract / build / verify / install / restore, system-font picker, and a proofreading window.
-- Proofreading window: live search, per-row autosave, `Ctrl+S` writes the whole table,
-  batch replace over translations, import of in-game untranslated strings from `zh-cn.log`.
-- Build includes the runtime layer by default; the NDK is only needed by maintainers
-  (prebuilt `.so` ships in `scotland2-zh/prebuilt/`).
-- `build` falls back to the newest pristine backup when pointed at an already-patched game.
-- `install` compares files against existing backups by checksum, skips redundant ~2.6 GB copies and
-  never stores a patched build as an "original".
+- GUI：提取 / 生成 / 校验 / 安装 / 还原，系统字体选择，以及汉化校对窗口。
+- 校对窗口：实时搜索、逐行自动保存、`Ctrl+S` 写整张表、批量替换译文、从 `zh-cn.log` 导入游戏内漏译。
+- 生成补丁默认带运行时层；只有维护者需要 NDK（仓库自带预编译 `.so`，位于 `scotland2-zh/prebuilt/`）。
+- `build` 指向已打补丁的游戏时会自动回退到最新的原版快照。
+- `install` 按校验和比对现有备份，跳过重复的 ~2.6 GB 拷贝，也不会把打过补丁的版本存成「原版」。
 
-### Fixes after first upload (same v0.1.0 archive, re-uploaded)
+### 首次上传后的修复（同一份 v0.1.0 档案，重新上传）
 
-- The root `启动.bat` / `start.bat` exited immediately: the file contained Chinese comments, and `cmd`
-  parses batch files in the OEM code page, so those lines turned into garbage commands and the `call`
-  never ran. The launchers are now pure ASCII and call `h3vr2zh\start.bat` (ASCII path).
+- 根目录的 `启动.bat` / `start.bat` 会一闪而过：文件里有中文注释，而 `cmd` 按 OEM 代码页解析批处理，
+  那些行变成乱码命令，`call` 根本没执行。启动器现已改为纯 ASCII，并调用 `h3vr2zh\start.bat`（ASCII 路径）。
 
-### Known issues
+### 已知问题
 
-- WienRpedia side notes show the term path (`WienRpedia/Definitions/shotshell`) because the game ships
-  only 22 `Definitions/*` entries; the referenced ones do not exist in the base game.
-- `MONEY` in wrist-menu reward rows (`100 MONEY;`) is still English; other reward labels are translated.
-- A few strings are baked into textures and cannot be translated.
+- WienRpedia 的侧注会显示词条路径（`WienRpedia/Definitions/shotshell`）：游戏本体只有 22 条
+  `Definitions/*`，被引用的那些在原版里并不存在。
+- 少数文本是烘焙进贴图的（例如拔芯片后的滚动警报条），无法用替换文字的方式翻译。
