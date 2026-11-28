@@ -436,14 +436,6 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                             val[field] = zh
                             changed = True
                             stats["uabr"] += 1
-                        # LED 走马灯：它的文本渲染预制体字号是 8，中文字形来自我们的回退字体
-                        # （m_PointSize 86），TMP 按 1/pointSize 缩放回退字形，于是中文只有英文高度的
-                        # 64/86。这里把该渲染组件的字号按 86/64 放大，让中文重新占满行高。
-                        if (val.get("m_GameObject") or {}).get("m_PathID") == LED_RENDERER_GO:
-                            fs = float(val.get("m_fontSize") or 0)
-                            if 7.9 < fs < 8.1:
-                                val["m_fontSize"] = round(fs * 86.0 / 64.0, 2)
-                                changed = True
                         if changed:
                             buf = bytearray()
                             write_typetree_value(val, buf, tt, 0)
@@ -469,6 +461,14 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                                 continue
                             zh = (tm.overrides.get(f"uabr|{name}|{o['path_id']}")
                                   or tm.strings.get(sv.strip()))
+                            # LED 走马灯：渲染预制体字号是 8，中文来自 pointSize 86 的回退字体，
+                            # TMP 按 1/pointSize 缩放 → 中文只有英文高度的 64/86。
+                            # 只给翻译后的中文包一层 <size>，拉丁文本（玩家名、编号）保持原字号，
+                            # 否则整体放大后长串英文会溢出灯牌。
+                            if (zh and cls == "Footlong.LedSign"
+                                    and path.split(".")[-1] == "text"
+                                    and _has_cjk(zh) and "<size=" not in zh):
+                                zh = f"<size=10.75>{zh}</size>"
                             if zh and _set_field(val, path, zh):
                                 changed2 = True
                                 stats["uabr_fields"] = stats.get("uabr_fields", 0) + 1
@@ -566,6 +566,10 @@ def _set_field(val, path, new):
 
 
 # ------------------------------------------------------------------ 主流程
+
+def _has_cjk(text):
+    return any("一" <= ch <= "鿿" for ch in text)
+
 
 def looks_patched_apk(apk_path):
     """输入的 APK 是不是已经被汉化过（I2 英文槽位大多变成中文）。"""
