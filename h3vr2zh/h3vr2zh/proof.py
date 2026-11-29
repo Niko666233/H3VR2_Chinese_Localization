@@ -20,6 +20,150 @@ from .tm import TM
 
 CJK = re.compile(r"[\u4e00-\u9fff]")
 MISS_RE = re.compile(r"\[miss\]\s?(.*)$")
+TRIM_WS = " \t\r\n"
+
+
+# ------------------------------------------------------------------ 规则模拟
+# 与 scotland2-zh/src/main.cpp 的 TranslateCore 对齐，用于校对窗口里「试翻」一句原文：
+# 查表（精确 → Trim → 全小写）→ 规则（fullmatch，第一条能展开成功的生效）→
+# 多行 / 「A|B」拼串 → 富文本分段。
+#   $1..$9  捕获组
+#   {t:X}   查词表，查不到整条规则作废
+#   {T:X}   查词表，查不到就保留原文
+def rt_trim_semi(s):
+    return s.rstrip(" ;:")
+
+
+def rt_ctx(strings, patterns):
+    rules = []
+    for r in patterns or []:
+        try:
+            rules.append((re.compile(r["re"]), r["zh"]))
+        except (re.error, KeyError):
+            continue
+    lower = {}
+    for k, v in (strings or {}).items():
+        k2 = (k or "").strip().lower()
+        if k2 and v:
+            lower[k2] = v
+    return {"strings": strings or {}, "rules": rules, "lower": lower}
+
+
+def rt_lookup(s, ctx):
+    if not s:
+        return None
+    table = ctx["strings"]
+    if s in table:
+        return table[s]
+    t = s.strip()
+    if t in table:
+        return table[t]
+    return ctx["lower"].get(t.lower())
+
+
+def rt_expand(tpl, m, ctx, depth=0):
+    out = []
+    i, n = 0, len(tpl)
+    while i < n:
+        ch = tpl[i]
+        if ch == "$" and i + 1 < n and tpl[i + 1].isdigit():
+            k = int(tpl[i + 1])
+            out.append((m.group(k) or "") if k <= m.re.groups else "")
+            i += 2
+            continue
+        head = tpl[i:i + 3]
+        if head in ("{t:", "{T:"):
+            close = tpl.find("}", i)
+            if close < 0:
+                return None
+            spec = tpl[i + 3:close]
+            if len(spec) == 2 and spec[0] == "$" and spec[1].isdigit():
+                k = int(spec[1])
+                if k > m.re.groups:
+                    return None
+                word = m.group(k) or ""
+            else:
+                word = spec
+            word = rt_trim_semi(word)
+            hit = rt_lookup(word, ctx)
+            if hit is None and depth < 3:
+                hit = rt_rules(word, ctx, depth + 1)
+            if hit is None:
+                if head == "{T:":
+                    hit = word
+                else:
+                    return None
+            out.append(hit)
+            i = close + 1
+            continue
+        out.append(ch)
+        i += 1
+    return "".join(out)
+
+
+def rt_rules(text, ctx, depth=0):
+    for rx, tpl in ctx["rules"]:
+        m = rx.fullmatch(text)
+        if not m:
+            continue
+        got = rt_expand(tpl, m, ctx, depth)
+        if got is None:
+            continue
+        return got
+    return None
+
+
+def rt_plain(s, ctx):
+    hit = rt_lookup(s, ctx)
+    return hit if hit is not None else rt_rules(s, ctx)
+
+
+def rt_segments(text, ctx):
+    if "<" not in text:
+        return None
+    res, any_hit, i, n = [], False, 0, len(text)
+    while i < n:
+        if text[i] == "<":
+            close = text.find(">", i)
+            if close < 0:
+                res.append(text[i:])
+                break
+            res.append(text[i:close + 1])
+            i = close + 1
+            continue
+        nxt = text.find("<", i)
+        seg = text[i:] if nxt < 0 else text[i:nxt]
+        core = seg.strip(TRIM_WS)
+        if not core:
+            res.append(seg)
+        else:
+            lead = seg[:len(seg) - len(seg.lstrip(TRIM_WS))]
+            trail = seg[len(lead) + len(core):]
+            got = rt_plain(core, ctx)
+            if got is None:
+                got = rt_plain(rt_trim_semi(core), ctx)
+            if got is None:
+                res.append(seg)
+            else:
+                res.append(lead + got + trail)
+                any_hit = True
+        if nxt < 0:
+            break
+        i = nxt
+    return "".join(res) if any_hit else None
+
+
+def rt_translate(text, ctx):
+    got = rt_plain(text, ctx)
+    if got is not None:
+        return got
+    if "\n" in text or "|" in text:
+        sep = "\n" if "\n" in text else "|"
+        parts = text.split(sep)
+        outs = [rt_plain(p, ctx) for p in parts]
+        if any(o is not None for o in outs):
+            return sep.join(o if o is not None else p for p, o in zip(parts, outs))
+    return rt_segments(text, ctx)
 
 
 def _runtime_json(pkg_root, tm):
@@ -89,7 +233,18 @@ class ProofWindow(tk.Toplevel):
         self.rows = []        # [{layer, key, loc, n, src, dst}]
         self.misses = {}
         self.current = None
+        self.current_iid = None
         self.dirty = False
+        self._loading = False          # 正在往编辑框里灌文本（这段时间不触发自动保存）
+        self._suppress_select = False  # 重建列表后恢复选中时用
+        self.patterns = self._load_patterns()
+        self._pat_sel = None
+        self._pat_loading = False
+        self._pat_suppress = False
+        self.literals = self._load_literals()
+        self._lit_sel = None
+        self._lit_loading = False
+        self._lit_suppress = False
 
         self._build_ui()
         self.protocol("WM_DELETE_WINDOW", self.close)
@@ -162,11 +317,15 @@ class ProofWindow(tk.Toplevel):
         ttk.Button(btns, text="标记为已校对", command=self.mark_ok).pack(side="left")
         self.hint = ttk.Label(edit, text="", foreground="#666")
         self.hint.grid(row=2, column=0, sticky="w", pady=(6, 0))
-        # 编辑框改动就自动存这一行（600ms 防抖），Ctrl+S 留给“保存并重建词表”
-        self._edit_job = None
-        self.dst_txt.bind("<KeyRelease>", lambda _e: self._queue_autosave())
-        self.dst_txt.bind("<FocusOut>", lambda _e: self.save_current(silent=True))
+        # 编辑框每一笔改动立刻写进内存词表（不再有防抖计时器，切行/批量替换/关窗都不会丢）；
+        # Ctrl+S 仍然是「保存并重建词表」（写盘）
+        self.dst_txt.bind("<<Modified>>", self._on_edit_modified)
+        self.dst_txt.bind("<KeyRelease>", lambda _e: self.commit_edit())
+        self.dst_txt.bind("<FocusOut>", lambda _e: self.commit_edit(final=True))
         self.bind_all("<Control-s>", lambda _e: self.save())
+
+        self._build_pattern_tab(nb)
+        self._build_literal_tab(nb)
 
         # -------------------------------------------------- 漏译
         self.tab_miss = ttk.Frame(nb)
@@ -209,13 +368,16 @@ class ProofWindow(tk.Toplevel):
         self.layer.set("全部")
         self.reload_rows()
 
-    def _queue_autosave(self):
-        if self._edit_job:
-            try:
-                self.after_cancel(self._edit_job)
-            except Exception:
-                pass
-        self._edit_job = self.after(600, lambda: self.save_current(silent=True))
+    def _on_edit_modified(self, _evt=None):
+        """<<Modified>> 在 IME 上屏、粘贴、删除时都会触发，比 KeyRelease 可靠。"""
+        try:
+            changed = self.dst_txt.edit_modified()
+        except Exception:
+            return
+        if not changed:
+            return
+        self.dst_txt.edit_modified(False)
+        self.commit_edit()
 
     # ------------------------------------------------------------ 行构建
     def _build_rows(self):
@@ -268,6 +430,8 @@ class ProofWindow(tk.Toplevel):
         return rows
 
     def reload_rows(self):
+        self.commit_edit()          # 重建列表前先把未落地的编辑写进内存
+        keep_key = (self.current["layer"], self.current["key"]) if self.current else None
         q = self.q.get().strip().lower()
         scope = self.scope.get()
         layer = self.layer.get()
@@ -293,11 +457,41 @@ class ProofWindow(tk.Toplevel):
         rows.sort(key=lambda r: (r["layer"], not bool(r["dst"]), -r["n"]))
         self.rows = rows
         self.tree.delete(*self.tree.get_children())
+        self.current_iid = None
+        self.current = None
         for i, r in enumerate(rows[:5000]):
             mark = "✓" if f"{r['layer']}|{r['key']}" in self.reviewed else ""
             self.tree.insert("", "end", iid=str(i), values=(
                 r["layer"], r["loc"][:70], r["src"].replace("\n", "⏎"),
                 (r["dst"] or "").replace("\n", "⏎"), r["n"], mark))
+        # 重建后把光标放回原来那条（批量替换 / 搜索过滤后不至于跳到顶部）
+        restored = False
+        if keep_key:
+            for i, r in enumerate(rows[:5000]):
+                if (r["layer"], r["key"]) == keep_key:
+                    self._suppress_select = True
+                    try:
+                        self.current = r
+                        self.current_iid = str(i)
+                        self.tree.selection_set(str(i))
+                        self.tree.see(str(i))
+                        self._load_editor(r)
+                        self.hint.configure(text=f"{r['layer']} · {r['key'][:70]}")
+                        restored = True
+                    finally:
+                        self._suppress_select = False
+                    break
+        if not restored:
+            self._loading = True
+            try:
+                self.src_txt.configure(state="normal")
+                self.src_txt.delete("1.0", "end")
+                self.src_txt.configure(state="disabled")
+                self.dst_txt.delete("1.0", "end")
+                self.dst_txt.edit_modified(False)
+            finally:
+                self._loading = False
+            self.hint.configure(text="（没有选中行）")
         self.status.configure(
             text=f"共 {len(rows)} 条（最多显示 5000，用搜索缩小）　已校对 {len(self.reviewed)}"
                  f"　漏译 {len(self.misses)}")
@@ -316,22 +510,33 @@ class ProofWindow(tk.Toplevel):
 
     # ------------------------------------------------------------ 编辑
     def on_select(self, _evt=None):
+        if self._suppress_select:
+            return
         sel = self.tree.selection()
         if not sel:
             return
-        # 切到别的行之前，先把正在编辑的内容存进内存
-        if self.current is not None:
-            self.save_current(silent=True)
-        r = self.rows[int(sel[0])]
-        self.current = r
-        self.only_this.set(r["layer"] == "override")
-        self.src_txt.configure(state="normal")
-        self.src_txt.delete("1.0", "end")
-        self.src_txt.insert("1.0", r["src"])
-        self.src_txt.configure(state="disabled")
-        self.dst_txt.delete("1.0", "end")
-        self.dst_txt.insert("1.0", r["dst"] or "")
-        self.hint.configure(text=f"{r['layer']} · {r['key'][:70]}")
+        iid = sel[0]
+        if iid == self.current_iid:
+            return
+        self.commit_edit(final=True)   # 切行前先把当前这行落进内存
+        self.current = self.rows[int(iid)]
+        self.current_iid = iid
+        self.only_this.set(self.current["layer"] == "override")
+        self._load_editor(self.current)
+        self.hint.configure(text=f"{self.current['layer']} · {self.current['key'][:70]}")
+
+    def _load_editor(self, row):
+        self._loading = True
+        try:
+            self.src_txt.configure(state="normal")
+            self.src_txt.delete("1.0", "end")
+            self.src_txt.insert("1.0", row["src"])
+            self.src_txt.configure(state="disabled")
+            self.dst_txt.delete("1.0", "end")
+            self.dst_txt.insert("1.0", row["dst"] or "")
+            self.dst_txt.edit_modified(False)
+        finally:
+            self._loading = False
 
     def _apply(self, row, value, override_only=False):
         layer, key, src = row["layer"], row["key"], row["src"]
@@ -359,25 +564,33 @@ class ProofWindow(tk.Toplevel):
                 self.tm.strings.pop(src, None)
         self.reviewed.add(f"{layer}|{key}")
 
-    def save_current(self, silent=False):
-        if not self.current:
+    def _refresh_row_widget(self):
+        iid = self.current_iid
+        if iid is None or not self.tree.exists(iid):
+            return
+        vals = list(self.tree.item(iid, "values"))
+        vals[3] = (self.current["dst"] or "").replace("\n", "⏎")
+        vals[5] = "✓"
+        self.tree.item(iid, values=vals)
+
+    def commit_edit(self, final=False):
+        """把译文框的内容立刻写进内存词表（没有延迟，切行/批量/关窗都不会丢）。
+
+        final=False：边打字边提交。这时如果框是空的（例如刚全选还没输入），先不动词表，
+        免得一次「全选 → 输入」的中间态把已有译文删掉。
+        """
+        if self._loading or self.current is None:
             return
         value = self.dst_txt.get("1.0", "end").rstrip("\n")
         if value == (self.current["dst"] or ""):
             return
+        if not final and not value.strip():
+            return
         self._apply(self.current, value, override_only=self.only_this.get())
         self.current["dst"] = value
         self.dirty = True
-        sel = self.tree.selection()
-        if sel:
-            vals = list(self.tree.item(sel[0], "values"))
-            vals[3] = value.replace("\n", "⏎")
-            vals[5] = "✓"
-            self.tree.item(sel[0], values=vals)
-        if silent:
-            self.status.configure(text=f"已自动保存：{self.current['src'][:40]}（Ctrl+S 写盘）")
-        else:
-            self.status.configure(text=f"已改：{self.current['src'][:40]}（Ctrl+S 写盘）")
+        self._refresh_row_widget()
+        self.status.configure(text=f"已改：{self.current['src'][:40]}（Ctrl+S 写盘）")
 
     def mark_ok(self):
         if not self.current:
@@ -392,6 +605,7 @@ class ProofWindow(tk.Toplevel):
 
     # ------------------------------------------------------------ 批量替换
     def batch_replace(self):
+        self.commit_edit(final=True)   # 先落盘当前这行的输入，免得后面被覆盖
         win = tk.Toplevel(self)
         win.title("批量替换译文")
         win.transient(self)
@@ -437,6 +651,7 @@ class ProofWindow(tk.Toplevel):
             info.configure(text=f"命中 {len(hits)} 条" + (f"　例：{shots}" if hits else ""))
 
         def do_it():
+            self.commit_edit(final=True)
             hits = collect()
             if not hits:
                 messagebox.showinfo("没有命中", "当前范围里没有包含该文本的译文", parent=win)
@@ -510,15 +725,496 @@ class ProofWindow(tk.Toplevel):
         ttk.Button(dlg, text="加入词表", command=ok).pack(pady=8)
         dlg.bind("<Control-Return>", lambda _e: ok())
 
+    # ------------------------------------------------------------ 规则（patterns）
+    def _patterns_path(self):
+        return os.path.join(self.pkg_root, "data", "patterns.json")
+
+    def _load_patterns(self):
+        p = self._patterns_path()
+        if not os.path.exists(p):
+            return []
+        try:
+            d = json.load(open(p, encoding="utf-8"))
+        except Exception as e:
+            self.say(f"✗ 读取 patterns.json 失败：{e}")
+            return []
+        out = []
+        for r in (d.get("patterns") or d.get("rules") or []):
+            if isinstance(r, dict):
+                out.append({"re": str(r.get("re", "")), "zh": str(r.get("zh", ""))})
+        return out
+
+    def _save_patterns(self):
+        p = self._patterns_path()
+        if not self.patterns and not os.path.exists(p):
+            return None      # 既没有规则文件也没有规则：别凭空写一张空规则表
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump({"patterns": [{"re": r["re"], "zh": r["zh"]} for r in self.patterns]},
+                      f, ensure_ascii=False, indent=1)
+        return p
+
+    def _build_pattern_tab(self, nb):
+        tab = ttk.Frame(nb)
+        nb.add(tab, text="规则（patterns）")
+        self.tab_pat = tab
+
+        head = ttk.Frame(tab, padding=(0, 6))
+        head.pack(fill="x")
+        ttk.Label(head, foreground="#666", justify="left", wraplength=1100,
+                  text="运行时按列表顺序逐条整串匹配（fullmatch），第一条能成功展开的生效。"
+                       "$1..$9 = 捕获组；{t:…} 查词表（查不到整条规则作废）；{T:…} 查不到就保留原文。"
+                       "改完按 Ctrl+S 或「保存并重建词表」落盘。").pack(side="left")
+
+        cols = ("idx", "re", "zh")
+        self.ptree = ttk.Treeview(tab, columns=cols, show="headings", height=12)
+        for c, w, t in (("idx", 52, "序号"), ("re", 560, "匹配正则"), ("zh", 600, "译文模板")):
+            self.ptree.heading(c, text=t)
+            self.ptree.column(c, width=w, anchor="w")
+        self.ptree.pack(fill="both", expand=True)
+        psb = ttk.Scrollbar(self.ptree, orient="vertical", command=self.ptree.yview)
+        self.ptree.configure(yscrollcommand=psb.set)
+        psb.place(relx=1.0, rely=0, relheight=1.0, anchor="ne")
+        self.ptree.bind("<<TreeviewSelect>>", self.on_pat_select)
+
+        edit = ttk.LabelFrame(tab, text="编辑规则", padding=8)
+        edit.pack(fill="x", pady=(6, 0))
+        ttk.Label(edit, text="正则").grid(row=0, column=0, sticky="nw")
+        self.pat_re = tk.Text(edit, height=2, wrap="none", font=("Consolas", 9))
+        self.pat_re.grid(row=0, column=1, sticky="ew", padx=(6, 0))
+        ttk.Label(edit, text="模板").grid(row=1, column=0, sticky="nw", pady=(6, 0))
+        self.pat_zh = tk.Text(edit, height=2, wrap="word", font=("Microsoft YaHei UI", 10))
+        self.pat_zh.grid(row=1, column=1, sticky="ew", padx=(6, 0), pady=(6, 0))
+        edit.columnconfigure(1, weight=1)
+
+        ttk.Label(edit, text="测试").grid(row=2, column=0, sticky="w", pady=(6, 0))
+        test = ttk.Frame(edit)
+        test.grid(row=2, column=1, sticky="ew", pady=(6, 0))
+        self.ptest = tk.StringVar()
+        ttk.Entry(test, textvariable=self.ptest).pack(side="left", fill="x", expand=True)
+        self.ptest.trace_add("write", lambda *_: self._pat_preview())
+        self.pat_res = ttk.Label(edit, text="", foreground="#444", justify="left", wraplength=1080)
+        self.pat_res.grid(row=3, column=1, sticky="w", pady=(4, 0))
+        self.pat_check_lbl = ttk.Label(edit, text="", foreground="#666")
+        self.pat_check_lbl.grid(row=3, column=0, sticky="nw", pady=(4, 0))
+
+        btns = ttk.Frame(edit)
+        btns.grid(row=4, column=1, sticky="e", pady=(6, 0))
+        ttk.Button(btns, text="新增规则", command=self.pat_add).pack(side="left", padx=(0, 6))
+        ttk.Button(btns, text="删除这条", command=self.pat_del).pack(side="left", padx=6)
+        ttk.Button(btns, text="上移", command=lambda: self.pat_move(-1)).pack(side="left", padx=6)
+        ttk.Button(btns, text="下移", command=lambda: self.pat_move(1)).pack(side="left", padx=6)
+
+        for w in (self.pat_re, self.pat_zh):
+            w.bind("<<Modified>>", self._on_pat_modified)
+        self._rebuild_pat_tree()
+        self._pat_preview()
+
+    def on_pat_select(self, _evt=None):
+        if self._pat_suppress:
+            return
+        sel = self.ptree.selection()
+        if not sel:
+            return
+        idx = int(sel[0])
+        if idx == self._pat_sel or not (0 <= idx < len(self.patterns)):
+            return
+        self._pat_commit()          # 切条前先把当前这条写回
+        self._pat_sel = idx
+        self._pat_load(idx)
+
+    def _pat_load(self, idx):
+        self._pat_loading = True
+        try:
+            r = self.patterns[idx]
+            self.pat_re.delete("1.0", "end")
+            self.pat_re.insert("1.0", r["re"])
+            self.pat_zh.delete("1.0", "end")
+            self.pat_zh.insert("1.0", r["zh"])
+            self.pat_re.edit_modified(False)
+            self.pat_zh.edit_modified(False)
+        finally:
+            self._pat_loading = False
+        self._pat_check()
+        self._pat_preview()
+
+    def _on_pat_modified(self, evt=None):
+        w = evt.widget if evt is not None else None
+        if w is None:
+            return
+        if not w.edit_modified():
+            return
+        w.edit_modified(False)
+        self._pat_commit()
+
+    def _pat_commit(self):
+        if self._pat_loading:
+            return
+        idx = self._pat_sel
+        if idx is None or not (0 <= idx < len(self.patterns)):
+            return
+        r = self.patterns[idx]
+        nre = self.pat_re.get("1.0", "end").rstrip("\n")
+        nzh = self.pat_zh.get("1.0", "end").rstrip("\n")
+        if nre == r["re"] and nzh == r["zh"]:
+            return
+        r["re"], r["zh"] = nre, nzh
+        self.dirty = True
+        if self.ptree.exists(str(idx)):
+            self.ptree.item(str(idx), values=(idx + 1, nre, nzh))
+        self._pat_check()
+        self._pat_preview()
+
+    def _pat_check(self):
+        """返回语法错误说明列表；顺手刷新标签。"""
+        bad = []
+        for i, r in enumerate(self.patterns):
+            if not r["re"] or not r["zh"]:
+                bad.append((i, "正则或模板是空的"))
+                continue
+            try:
+                re.compile(r["re"])
+            except re.error as e:
+                bad.append((i, str(e)))
+        if hasattr(self, "pat_check_lbl"):
+            if bad:
+                self.pat_check_lbl.configure(
+                    text=f"⚠ {len(bad)} 条编译不过\n首条 #{bad[0][0] + 1}：{bad[0][1]}", foreground="#c00")
+            else:
+                self.pat_check_lbl.configure(
+                    text=f"✓ {len(self.patterns)} 条语法正常", foreground="#080")
+        return [f"#{i + 1} {self.patterns[i]['re'][:70]}　（{why}）" for i, why in bad]
+
+    def _rebuild_pat_tree(self):
+        self.ptree.delete(*self.ptree.get_children())
+        for i, r in enumerate(self.patterns):
+            self.ptree.insert("", "end", iid=str(i), values=(i + 1, r["re"], r["zh"]))
+        if self._pat_sel is not None and self.ptree.exists(str(self._pat_sel)):
+            self._pat_suppress = True
+            try:
+                self.ptree.selection_set(str(self._pat_sel))
+                self.ptree.see(str(self._pat_sel))
+            finally:
+                self._pat_suppress = False
+        self._pat_check()
+
+    def _pat_preview(self):
+        if not hasattr(self, "pat_res"):
+            return
+        text = self.ptest.get()
+        if not text.strip():
+            self.pat_res.configure(text="（在「测试」里输入一句游戏原文，看它会被翻成什么）", foreground="#999")
+            return
+        ctx = rt_ctx(self.tm.strings, self.patterns)
+        parts = []
+        idx = self._pat_sel
+        if idx is not None and 0 <= idx < len(self.patterns):
+            try:
+                m = re.compile(self.patterns[idx]["re"]).fullmatch(text)
+            except re.error:
+                m = None
+            if m is None:
+                parts.append("本条：不命中")
+            else:
+                got = rt_expand(self.patterns[idx]["zh"], m, ctx, 0)
+                parts.append("本条：" + (got if got is not None
+                                        else "命中但模板里的 {t:…} 查不到词表 → 整条不生效"))
+        final = rt_translate(text, ctx)
+        parts.append("整条链路：" + (final if final is not None else "词表和规则都没命中 → 保持英文"))
+        self.pat_res.configure(text="　｜　".join(parts), foreground="#000" if final else "#666")
+
+    def pat_add(self):
+        self._pat_commit()
+        self.patterns.append({"re": "^原文$", "zh": "译文"})
+        self._pat_sel = len(self.patterns) - 1
+        self.dirty = True
+        self._rebuild_pat_tree()
+        self._pat_load(self._pat_sel)
+        self.pat_re.focus_set()
+
+    def pat_del(self):
+        idx = self._pat_sel
+        if idx is None or not (0 <= idx < len(self.patterns)):
+            return
+        if not messagebox.askyesno("删除规则",
+                                  f"删除第 {idx + 1} 条？\n\n{self.patterns[idx]['re'][:100]}",
+                                  parent=self):
+            return
+        del self.patterns[idx]
+        self._pat_sel = min(idx, len(self.patterns) - 1) if self.patterns else None
+        self.dirty = True
+        self._pat_loading = True
+        try:
+            self.pat_re.delete("1.0", "end")
+            self.pat_zh.delete("1.0", "end")
+        finally:
+            self._pat_loading = False
+        self._rebuild_pat_tree()
+        if self._pat_sel is not None:
+            self._pat_load(self._pat_sel)
+        else:
+            self._pat_preview()
+
+    def pat_move(self, delta):
+        self._pat_commit()
+        idx = self._pat_sel
+        if idx is None or not (0 <= idx < len(self.patterns)):
+            return
+        j = idx + delta
+        if not (0 <= j < len(self.patterns)):
+            return
+        self.patterns[idx], self.patterns[j] = self.patterns[j], self.patterns[idx]
+        self._pat_sel = j
+        self.dirty = True
+        self._rebuild_pat_tree()
+        self._pat_load(j)
+
+    # ------------------------------------------------------------ 字面量（literals）
+    def _literals_path(self):
+        return os.path.join(self.pkg_root, "data", "literals.json")
+
+    def _load_literals(self):
+        try:
+            from . import literals as litmod
+            merged = litmod.load_map(self._literals_path())
+        except Exception as e:
+            self.say(f"✗ 读取 literals.json 失败：{e}")
+            return []
+        return [{"en": k, "zh": v} for k, v in merged.items()]
+
+    def _save_literals(self):
+        p = self._literals_path()
+        if not self.literals:
+            return None
+        os.makedirs(os.path.dirname(p), exist_ok=True)
+        with open(p, "w", encoding="utf-8") as f:
+            json.dump({r["en"]: r["zh"] for r in self.literals}, f,
+                      ensure_ascii=False, indent=1, sort_keys=True)
+        return p
+
+    @staticmethod
+    def _lit_pair(r):
+        return len(r["en"].encode("utf-8")), len(r["zh"].encode("utf-8"))
+
+    def _build_literal_tab(self, nb):
+        tab = ttk.Frame(nb)
+        nb.add(tab, text="固定字面量（literals）")
+        self.tab_lit = tab
+
+        head = ttk.Frame(tab, padding=(0, 6))
+        head.pack(fill="x")
+        ttk.Label(head, foreground="#666", justify="left", wraplength=1100,
+                  text="编译进 global-metadata 的 C# 字面量，只能「等字节」替换：中文字节数必须和英文完全相同"
+                       "（一个汉字 3 字节），差一个字节运行时就直接跳过。带 ✗ 的条目会被跳过，"
+                       "可以点「补齐字节」在末尾补空格（换行之后补，看不见）。").pack(side="left")
+
+        cols = ("en", "zh", "bytes", "ok")
+        self.ltree = ttk.Treeview(tab, columns=cols, show="headings", height=12)
+        for c, w, t in (("en", 420, "原文（C# 字面量）"), ("zh", 400, "译文"),
+                        ("bytes", 130, "字节"), ("ok", 56, "等长")):
+            self.ltree.heading(c, text=t)
+            self.ltree.column(c, width=w, anchor="w")
+        self.ltree.pack(fill="both", expand=True)
+        lsb = ttk.Scrollbar(self.ltree, orient="vertical", command=self.ltree.yview)
+        self.ltree.configure(yscrollcommand=lsb.set)
+        lsb.place(relx=1.0, rely=0, relheight=1.0, anchor="ne")
+        self.ltree.bind("<<TreeviewSelect>>", self.on_lit_select)
+
+        edit = ttk.LabelFrame(tab, text="编辑字面量", padding=8)
+        edit.pack(fill="x", pady=(6, 0))
+        ttk.Label(edit, text="原文").grid(row=0, column=0, sticky="nw")
+        self.lit_en = tk.Text(edit, height=2, wrap="none", font=("Consolas", 9))
+        self.lit_en.grid(row=0, column=1, sticky="ew", padx=(6, 0))
+        ttk.Label(edit, text="译文").grid(row=1, column=0, sticky="nw", pady=(6, 0))
+        self.lit_zh = tk.Text(edit, height=2, wrap="word", font=("Microsoft YaHei UI", 10))
+        self.lit_zh.grid(row=1, column=1, sticky="ew", padx=(6, 0), pady=(6, 0))
+        edit.columnconfigure(1, weight=1)
+
+        self.lit_lbl = ttk.Label(edit, text="", foreground="#444")
+        self.lit_lbl.grid(row=2, column=1, sticky="w", pady=(4, 0))
+        btns = ttk.Frame(edit)
+        btns.grid(row=3, column=1, sticky="e", pady=(6, 0))
+        ttk.Button(btns, text="新增", command=self.lit_add).pack(side="left", padx=(0, 6))
+        ttk.Button(btns, text="删除这条", command=self.lit_del).pack(side="left", padx=6)
+        ttk.Button(btns, text="补齐字节", command=self.lit_pad).pack(side="left", padx=6)
+
+        for w in (self.lit_en, self.lit_zh):
+            w.bind("<<Modified>>", self._on_lit_modified)
+        self._rebuild_lit_tree()
+
+    def on_lit_select(self, _evt=None):
+        if self._lit_suppress:
+            return
+        sel = self.ltree.selection()
+        if not sel:
+            return
+        idx = int(sel[0])
+        if idx == self._lit_sel or not (0 <= idx < len(self.literals)):
+            return
+        self._lit_commit()
+        self._lit_sel = idx
+        self._lit_load(idx)
+
+    def _lit_load(self, idx):
+        self._lit_loading = True
+        try:
+            r = self.literals[idx]
+            self.lit_en.delete("1.0", "end")
+            self.lit_en.insert("1.0", r["en"])
+            self.lit_zh.delete("1.0", "end")
+            self.lit_zh.insert("1.0", r["zh"])
+            self.lit_en.edit_modified(False)
+            self.lit_zh.edit_modified(False)
+        finally:
+            self._lit_loading = False
+        self._lit_status()
+
+    def _on_lit_modified(self, evt=None):
+        w = evt.widget if evt is not None else None
+        if w is None:
+            return
+        if not w.edit_modified():
+            return
+        w.edit_modified(False)
+        self._lit_commit()
+
+    def _lit_commit(self):
+        if self._lit_loading:
+            return
+        idx = self._lit_sel
+        if idx is None or not (0 <= idx < len(self.literals)):
+            return
+        r = self.literals[idx]
+        nen = self.lit_en.get("1.0", "end").rstrip("\n")
+        nzh = self.lit_zh.get("1.0", "end").rstrip("\n")
+        if nen == r["en"] and nzh == r["zh"]:
+            return
+        r["en"], r["zh"] = nen, nzh
+        self.dirty = True
+        if self.ltree.exists(str(idx)):
+            en_b, zh_b = self._lit_pair(r)
+            self.ltree.item(str(idx), values=(
+                nen.replace("\n", "⏎"), nzh.replace("\n", "⏎"),
+                f"{en_b} / {zh_b}", "✓" if en_b == zh_b else "✗"))
+        self._lit_status()
+
+    def _lit_status(self):
+        if not hasattr(self, "lit_lbl"):
+            return
+        idx = self._lit_sel
+        if idx is None or not (0 <= idx < len(self.literals)):
+            bad = [r for r in self.literals if self._lit_pair(r)[0] != self._lit_pair(r)[1]]
+            self.lit_lbl.configure(
+                text=f"{len(self.literals)} 条，其中 {len(bad)} 条字节数不等（会被跳过）",
+                foreground="#c00" if bad else "#080")
+            return
+        r = self.literals[idx]
+        en_b, zh_b = self._lit_pair(r)
+        if en_b == zh_b:
+            self.lit_lbl.configure(text=f"✓ 字节数相同（{en_b}），这条会生效", foreground="#080")
+        else:
+            self.lit_lbl.configure(
+                text=f"✗ 英文 {en_b} 字节 / 中文 {zh_b} 字节，差 {zh_b - en_b:+d}，"
+                     f"build 会跳过（可点「补齐字节」）", foreground="#c00")
+
+    def _rebuild_lit_tree(self):
+        self.ltree.delete(*self.ltree.get_children())
+        bad = 0
+        for i, r in enumerate(self.literals):
+            en_b, zh_b = self._lit_pair(r)
+            if en_b != zh_b:
+                bad += 1
+            self.ltree.insert("", "end", iid=str(i), values=(
+                r["en"].replace("\n", "⏎"), r["zh"].replace("\n", "⏎"),
+                f"{en_b} / {zh_b}", "✓" if en_b == zh_b else "✗"))
+        if self._lit_sel is not None and self.ltree.exists(str(self._lit_sel)):
+            self._lit_suppress = True
+            try:
+                self.ltree.selection_set(str(self._lit_sel))
+                self.ltree.see(str(self._lit_sel))
+            finally:
+                self._lit_suppress = False
+        self._lit_status()
+        if bad and hasattr(self, "lit_lbl") and self._lit_sel is None:
+            self.lit_lbl.configure(
+                text=f"{len(self.literals)} 条，其中 {bad} 条字节数不等（build 会跳过）", foreground="#c00")
+
+    def lit_add(self):
+        self._lit_commit()
+        self.literals.append({"en": "", "zh": ""})
+        self._lit_sel = len(self.literals) - 1
+        self.dirty = True
+        self._rebuild_lit_tree()
+        self._lit_load(self._lit_sel)
+        self.lit_en.focus_set()
+
+    def lit_del(self):
+        idx = self._lit_sel
+        if idx is None or not (0 <= idx < len(self.literals)):
+            return
+        if not messagebox.askyesno("删除字面量",
+                                  f"删除这条？\n\n{self.literals[idx]['en'][:80]}", parent=self):
+            return
+        del self.literals[idx]
+        self._lit_sel = min(idx, len(self.literals) - 1) if self.literals else None
+        self.dirty = True
+        self._lit_loading = True
+        try:
+            self.lit_en.delete("1.0", "end")
+            self.lit_zh.delete("1.0", "end")
+        finally:
+            self._lit_loading = False
+        self._rebuild_lit_tree()
+        if self._lit_sel is not None:
+            self._lit_load(self._lit_sel)
+
+    def lit_pad(self):
+        idx = self._lit_sel
+        if idx is None or not (0 <= idx < len(self.literals)):
+            return
+        r = self.literals[idx]
+        en_b, zh_b = self._lit_pair(r)
+        if zh_b > en_b:
+            messagebox.showwarning("补不了",
+                                   f"中文比英文长（差 {zh_b - en_b} 字节），只能先缩短译文。", parent=self)
+            return
+        if zh_b == en_b:
+            return
+        r["zh"] = r["zh"] + " " * (en_b - zh_b)
+        self._lit_loading = True
+        try:
+            self.lit_zh.delete("1.0", "end")
+            self.lit_zh.insert("1.0", r["zh"])
+            self.lit_zh.edit_modified(False)
+        finally:
+            self._lit_loading = False
+        self.dirty = True
+        self._rebuild_lit_tree()
+        self._lit_load(idx)
+
     # ------------------------------------------------------------ 保存 / CSV
     def save(self):
+        self.commit_edit(final=True)
+        bad = self._pat_check()
+        if bad:
+            if not messagebox.askyesno(
+                    "规则有语法错误",
+                    f"{len(bad)} 条规则的正则编译不过（运行时会被跳过）：\n\n"
+                    + "\n".join(bad[:8]) + "\n\n仍然保存？", parent=self):
+                return
+        ppath = self._save_patterns()
+        lpath = self._save_literals()
         self.tm.save(os.path.join(self.pkg_root, "data"))
         json.dump(sorted(self.reviewed), open(self.reviewed_path, "w", encoding="utf-8"),
                   ensure_ascii=False, indent=0)
         rt = _runtime_json(self.pkg_root, self.tm)
         self.dirty = False
         self.reload_rows()
-        msg = "已保存 tm.json"
+        msg = f"已保存 tm.json（{len(self.tm.strings)} 条译文）"
+        if ppath:
+            msg += f"、patterns.json（{len(self.patterns)} 条规则）"
+        if lpath:
+            msg += f"、literals.json（{len(self.literals)} 条字面量）"
         if rt:
             msg += f"，并重写了 {os.path.relpath(rt, self.pkg_root)}"
         msg += "。要进游戏：『② 生成补丁』→『③ 安装』。"
@@ -561,12 +1257,7 @@ class ProofWindow(tk.Toplevel):
         self.status.configure(text=f"导入 {n} 条（点『保存并重建词表』落盘）")
 
     def close(self):
-        if self._edit_job:
-            try:
-                self.after_cancel(self._edit_job)
-            except Exception:
-                pass
-            self.save_current(silent=True)
+        self.commit_edit(final=True)
         if self.dirty:
             ans = messagebox.askyesnocancel(
                 "还没写盘",
