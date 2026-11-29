@@ -80,7 +80,7 @@ void WaitForIl2CppAndLoadMod(void) {
     if (setup) {
         CModInfo info;
         info.id = "h3vr2-zh";
-        info.version = "0.1.1";
+        info.version = "0.1.2";
         info.version_long = nullptr;
         setup(&info);
     }
