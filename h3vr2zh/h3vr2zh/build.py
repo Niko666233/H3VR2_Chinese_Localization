@@ -26,6 +26,10 @@ LED_RENDERER_GO = -8339163955676205152
 # 把字体和渲染组件的字号一起乘 1.34375，两边比例都变成 1：拉丁不变、中文满高。
 LED_FONT_PID = -7180468099407791464
 LED_FONT_SIZE = 10.75
+# 探针：临时把灯牌正文缩一点（默认跟字体同比例，即 10.75）。
+# H3VR2_LED_TEXT_SIZE=8.5 python -m h3vr2zh.cli build ... 就能出一版更小的灯牌文字。
+LED_TEXT_SIZE = float(os.environ.get("H3VR2_LED_TEXT_SIZE") or 0) or LED_FONT_SIZE
+
 
 
 def patch_led_font(raw, sf, repls):
@@ -67,7 +71,7 @@ def patch_led_font(raw, sf, repls):
                 continue
             if abs(float(v.get("m_fontSize") or 0) - 8.0) > 1e-6:
                 continue
-            v["m_fontSize"] = LED_FONT_SIZE
+            v["m_fontSize"] = LED_TEXT_SIZE
             buf = bytearray()
             write_typetree_value(v, buf, tt, 0)
             repls[o["path_id"]] = bytes(buf)
