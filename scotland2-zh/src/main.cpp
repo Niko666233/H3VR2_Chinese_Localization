@@ -99,9 +99,9 @@ void LogMiss(const std::string &s) {
 }
 
 void CountHit() {
+    // 只留计数，不写日志：累计替换数对排查已经没用了，而且会刷屏盖掉 [miss] 样本。
     std::lock_guard<std::mutex> lock(g_dictMutex);
     ++g_hits;
-    if (g_hits % 25 == 0) zhlog::Info("[hit] 累计替换 %zu 条", g_hits);
 }
 
 // 词表查不到时的补救：

@@ -237,6 +237,8 @@ class ProofWindow(tk.Toplevel):
         self.dirty = False
         self._loading = False          # 正在往编辑框里灌文本（这段时间不触发自动保存）
         self._suppress_select = False  # 重建列表后恢复选中时用
+        # 「添加顺序」：词表在文件里的先后（旧条目是按字母存的，新加的排最后）
+        self._order = {k: i for i, k in enumerate(self.tm.strings)}
         self.patterns = self._load_patterns()
         self._pat_sel = None
         self._pat_loading = False
@@ -280,6 +282,13 @@ class ProofWindow(tk.Toplevel):
         ttk.Combobox(bar, textvariable=self.layer, width=10, state="readonly",
                      values=["全部", "i2", "uabp", "uabr", "override", "strings"]).pack(side="left", padx=4)
 
+        ttk.Label(bar, text="排序：").pack(side="left", padx=(8, 0))
+        self.sort_mode = tk.StringVar(value="原文")
+        ttk.Combobox(bar, textvariable=self.sort_mode, width=9, state="readonly",
+                     values=["原文", "添加顺序"]).pack(side="left", padx=4)
+        self.sort_mode.trace_add("write", lambda *_: self.reload_rows())
+
+        ttk.Button(bar, text="新增词条…", command=self.add_entry).pack(side="right", padx=(4, 0))
         ttk.Button(bar, text="批量替换…", command=self.batch_replace).pack(side="right", padx=(4, 0))
         ttk.Button(bar, text="导出 CSV", command=self.export_csv).pack(side="right", padx=4)
         ttk.Button(bar, text="导入 CSV", command=self.import_csv).pack(side="right", padx=4)
@@ -390,7 +399,8 @@ class ProofWindow(tk.Toplevel):
                 if not src:
                     continue
                 rows.append({"layer": f"i2.{fld}", "key": term, "loc": term, "n": 1,
-                             "src": src, "dst": d.get(fld) or self.tm.strings.get(src, "")})
+                             "src": src, "dst": d.get(fld) or self.tm.strings.get(src, ""),
+                             "ord": self._order.get(src, len(self._order))})
 
         merged = {}
         for r in self.ext.get("uabp", []):
@@ -402,7 +412,8 @@ class ProofWindow(tk.Toplevel):
                 continue
             merged[src] = {"layer": "uabp", "key": src,
                            "loc": f"{r.get('obj_name') or r.get('class', '')}.{r.get('field', '')}",
-                           "n": 1, "src": src, "dst": self.tm.strings.get(src, "")}
+                           "n": 1, "src": src, "dst": self.tm.strings.get(src, ""),
+                           "ord": self._order.get(src, len(self._order))}
 
         for r in self.ext.get("uabr", []):
             src = (r.get("en") or "").strip()
@@ -412,21 +423,23 @@ class ProofWindow(tk.Toplevel):
             if ovk in self.tm.overrides:
                 rows.append({"layer": "override", "key": ovk,
                              "loc": f"{r.get('bundle', '')}|{r.get('path_id')}", "n": 1,
-                             "src": src, "dst": self.tm.overrides[ovk]})
+                             "src": src, "dst": self.tm.overrides[ovk],
+                             "ord": self._order.get(src, len(self._order))})
                 continue
             if src in merged:
                 merged[src]["n"] += 1
                 continue
             merged[src] = {"layer": "uabr", "key": src,
                            "loc": f"{r.get('bundle', '')}|{r.get('path_id')}",
-                           "n": 1, "src": src, "dst": self.tm.strings.get(src, "")}
+                           "n": 1, "src": src, "dst": self.tm.strings.get(src, ""),
+                           "ord": self._order.get(src, len(self._order))}
         rows.extend(merged.values())
 
         used = {r["src"] for r in rows}
         for k, v in self.tm.strings.items():
             if k not in used:
                 rows.append({"layer": "strings", "key": k, "loc": "（资源里没引用，手工新增）",
-                             "n": 1, "src": k, "dst": v})
+                             "n": 1, "src": k, "dst": v, "ord": self._order.get(k, len(self._order))})
         return rows
 
     def reload_rows(self):
@@ -454,7 +467,10 @@ class ProofWindow(tk.Toplevel):
             return True
 
         rows = [r for r in rows if keep(r)]
-        rows.sort(key=lambda r: (r["layer"], not bool(r["dst"]), -r["n"]))
+        if self.sort_mode.get() == "添加顺序":
+            rows.sort(key=lambda r: (r.get("ord", 0), r["layer"]))
+        else:
+            rows.sort(key=lambda r: (r["layer"], not bool(r["dst"]), -r["n"]))
         self.rows = rows
         self.tree.delete(*self.tree.get_children())
         self.current_iid = None
@@ -1191,6 +1207,51 @@ class ProofWindow(tk.Toplevel):
         self.dirty = True
         self._rebuild_lit_tree()
         self._lit_load(idx)
+
+    # ------------------------------------------------------------ 手工新增词条
+    def add_entry(self):
+        """有些文本不进日志（预制体字段/贴图旁的文字），只能自己加一条。"""
+        dlg = tk.Toplevel(self)
+        dlg.title("新增词条")
+        dlg.transient(self)
+        dlg.update_idletasks()
+        w, h = 640, 300
+        x = self.winfo_rootx() + (self.winfo_width() - w) // 2
+        y = self.winfo_rooty() + (self.winfo_height() - h) // 2
+        dlg.geometry(f"{w}x{h}+{max(x, 0)}+{max(y, 0)}")
+
+        ttk.Label(dlg, text="原文（游戏里显示的英文，完全一致才算命中）", padding=(10, 8)).pack(anchor="w")
+        src = tk.Text(dlg, height=3, wrap="word", font=("Consolas", 9))
+        src.pack(fill="x", padx=10)
+        ttk.Label(dlg, text="译文", padding=(10, 8)).pack(anchor="w")
+        dst = tk.Text(dlg, height=3, wrap="word", font=("Microsoft YaHei UI", 10))
+        dst.pack(fill="x", padx=10)
+        src.focus_set()
+
+        def ok():
+            en = src.get("1.0", "end").rstrip(chr(10))
+            zh = dst.get("1.0", "end").rstrip(chr(10))
+            if not en.strip() or not zh.strip():
+                messagebox.showwarning("还没填完", "原文和译文都要填", parent=dlg)
+                return
+            cur = self.tm.strings.get(en)
+            if cur and cur != zh and not messagebox.askyesno(
+                    "已有译文", f"「{en}」已有译文：{cur}；要覆盖成「{zh}」吗？", parent=dlg):
+                return
+            self.tm.strings[en] = zh
+            self._order.setdefault(en, len(self._order))
+            self.reviewed.add(f"strings|{en}")
+            self.dirty = True
+            dlg.destroy()
+            self.reload_rows()
+            self.status.configure(text=f"已新增词条：{en[:36]} → {zh[:24]}（Ctrl+S 写盘）")
+
+        btns = ttk.Frame(dlg)
+        btns.pack(pady=10)
+        ttk.Button(btns, text="新增", command=ok).pack(side="left", padx=6)
+        ttk.Button(btns, text="取消", command=dlg.destroy).pack(side="left", padx=6)
+        dlg.bind("<Control-Return>", lambda _e: ok())
+        dlg.grab_set()
 
     # ------------------------------------------------------------ 保存 / CSV
     def save(self):

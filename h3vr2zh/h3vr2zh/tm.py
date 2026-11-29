@@ -39,9 +39,10 @@ class TM:
             path = os.path.join(path, TM_FILE)
         os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
         with open(path, "w", encoding="utf-8") as f:
+            # 不排序：保留"先输入的在前"的顺序，校对窗口可以按添加顺序查看
             json.dump({"version": 2, "strings": self.strings, "i2": self.i2,
                        "overrides": self.overrides, "glossary": self.glossary},
-                      f, ensure_ascii=False, indent=0, sort_keys=True)
+                      f, ensure_ascii=False, indent=0)
 
     # ------------------------------------------------------------ 查询
     def lookup(self, layer, rec):
