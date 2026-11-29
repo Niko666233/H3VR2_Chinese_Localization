@@ -2,6 +2,25 @@
 
 ## 未发布
 
+### 本地化
+
+- 物品信息面板里的枚举值现在有中文了：来源国（`Czechoslovakia` → 捷克斯洛伐克）、枪机动作
+  （`PumpAction` → 泵动式、`Blowback` → 自由枪机、`DoubleActionRevolver` → 双动转轮）、枪械类型
+  （`PistolCaliberCarbine` → 手枪口径卡宾枪）、供弹方式、安保等级、弹药属性，以及 `FiringModes`
+  这类字段标签（面板显示时会在大小写边界插空格，所以 `FiringModes` / `Firing Modes` 两种写法都补了）。
+  这批值在游戏里是**枚举名 + ToString**，资源层根本没有字符串可改，只能进运行时词表；共 300+ 条，
+  已写入 `data/tm.json` 并重建、部署运行时 `zh-CN.json`（不需要重打 APK 就能看到）。
+- 新增挖掘工具 `python -m h3vr2zh.metalit`：从 `global-metadata` 里按「连续单词串」找出全部枚举名表
+  （1787 块），输出 `work/meta_enum_blocks.json`。这就是这类「面板上有、资源里搜不到」的文本的来源，
+  以后加新枚举照这个表补词条即可。
+
+### 工具
+
+- 修掉玩家机器上「双击启动不了」：有些机器装着 4096 字节的假 `.ttf`，字体枚举里的
+  `struct.unpack_from` 会抛 `struct.error`，而 GUI 那时还没建好日志控件，异常处理里再抛
+  `AttributeError: 'App' object has no attribute 'log'`，窗口根本不出现。现在字体解析全程做范围检查、
+  逐文件 try/except，日志控件也提前建好，字体枚举失败只会退回内置字体。
+
 ### 校对工具
 
 - 「校对文本…」新增**规则页**：直接列出并编辑运行时 `data/patterns.json` 里的正则规则（`$1..$9` 捕获组、
