@@ -4,6 +4,17 @@
 
 ### 本地化
 
+- 第三批词条：室内靶场读数（`0m` / `0/100pts` / `0.0mm deviation` / `0.0mm spread`）、近战武器的
+  Handiness（单手/双手）、Damage Types（刃击/穿刺/钝击）、Weapon Type、枪口配件 Bore Diameter、
+  手榴弹 Fuse Type（拔销/撞击）与 Functions（伤害/超压/破片/感官/致盲/致聋/干扰/温度/冷冻）、
+  枪机动作 Rolling Block / Internal Piston、Full Auto，以及存档界面的 `Facility Run in Progress`。
+  来源变体按规则处理：`Sweden (meme)` → 瑞典（梗）、`United States Of America (sci-fi)` → 美国（科幻）。
+- 撤离点灯牌「地堡 02 - Offices」这类运行时拼接的「前缀 - 房间名」加了规则，后半段跟着词表翻。
+- **LED 灯牌字号统一**：灯牌用的是独立位图字体 `Pet Me`（pointSize 8、128×128 图集、只有 ASCII），
+  中文来自回退字体、等效 pointSize 10.75，所以只有拉丁的 3/4 高。现在把 `Pet Me` 的
+  `m_FaceInfo.pointSize` 与引用它的 TMP 组件 `m_fontSize` 一起改成 10.75：两边比例都变成 1，
+  拉丁看起来和以前一样，中文满高，混排文案也不会再出现「中文矮一截」。
+  同时去掉了原先给中文包 `<size=10.75>` 的做法（它只对静态写死的纯中文生效）。
 - 物品信息面板里的枚举值现在有中文了：来源国（`Czechoslovakia` → 捷克斯洛伐克）、枪机动作
   （`PumpAction` → 泵动式、`Blowback` → 自由枪机、`DoubleActionRevolver` → 双动转轮）、枪械类型
   （`PistolCaliberCarbine` → 手枪口径卡宾枪）、供弹方式、安保等级、弹药属性，以及 `FiringModes`

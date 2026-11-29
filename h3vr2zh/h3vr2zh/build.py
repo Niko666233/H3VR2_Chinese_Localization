@@ -21,6 +21,50 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 # Footlong.LedSign 的 textRendererPrefab 根 GameObject（PID 在各 bundle 里都一样）。
 # 它的 TMP 组件 m_fontSize=8，中文走我们的回退字体，需要按 pointSize 比例放大。
 LED_RENDERER_GO = -8339163955676205152
+# LED 灯牌用的是一套独立的位图字体（FaceInfo.pointSize=8，128×128 图集，只有 ASCII 字形），
+# 中文字形来自回退字体，等效 pointSize≈10.75 → 只有拉丁的 0.744 高（3/4）。
+# 把字体和渲染组件的字号一起乘 1.34375，两边比例都变成 1：拉丁不变、中文满高。
+LED_FONT_PID = -7180468099407791464
+LED_FONT_SIZE = 10.75
+
+
+def patch_led_font(raw, sf, repls):
+    """改 Pet Me 字体资产的 FaceInfo.pointSize 与引用它的 TMP 组件的 m_fontSize。"""
+    n = 0
+    for o in sf["objects"]:
+        tt = sf["types"][o["type_id"]]["nodes"]
+        if not tt:
+            continue
+        names = {c.get("name") for c in tt if isinstance(c, dict)}
+        p = sf["data_offset"] + o["byte_start"]
+        if "m_FaceInfo" in names and o["path_id"] == LED_FONT_PID:
+            v, _ = read_typetree_value(raw, p, tt, 0)
+            if not isinstance(v, dict):
+                continue
+            fi = v.get("m_FaceInfo") or {}
+            if abs(float(fi.get("m_PointSize") or 0) - 8.0) > 1e-6:
+                continue
+            fi["m_PointSize"] = LED_FONT_SIZE
+            v["m_FaceInfo"] = fi
+            buf = bytearray()
+            write_typetree_value(v, buf, tt, 0)
+            repls[o["path_id"]] = bytes(buf)
+            n += 1
+        elif "m_fontSize" in names and "m_fontAsset" in names:
+            v, _ = read_typetree_value(raw, p, tt, 0)
+            if not isinstance(v, dict):
+                continue
+            fa = v.get("m_fontAsset") or {}
+            if fa.get("m_PathID") != LED_FONT_PID:
+                continue
+            if abs(float(v.get("m_fontSize") or 0) - 8.0) > 1e-6:
+                continue
+            v["m_fontSize"] = LED_FONT_SIZE
+            buf = bytearray()
+            write_typetree_value(v, buf, tt, 0)
+            repls[o["path_id"]] = bytes(buf)
+            n += 1
+    return n
 DATA_DIR = os.path.dirname(HERE)     # <包目录>/data
 
 APK_OUT_NAME = "Hot Dogs, Horseshoes Hand Grenades 2_zh-CN.apk"
@@ -481,6 +525,10 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                     continue
                 omap = {o["path_id"]: o for o in sf["objects"]}
                 repls = {}
+                # LED 灯牌：把 Pet Me 字体和引用它的渲染组件一起调到 10.75（命中才动）
+                _led = patch_led_font(raw, sf, repls)
+                if _led:
+                    stats["led_font"] = stats.get("led_font", 0) + _led
                 scripts = dict(ext_scripts)
                 scripts.update(_script_map(raw, sf))
                 if kind == "UABP":
@@ -567,14 +615,9 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                             if not zh and cls == "Footlong.Content.ItemSpawnerDef":
                                 mag = auto_magazine_name(sv.strip())
                                 zh = mag[0] if mag else None
-                            # LED 走马灯：渲染预制体字号是 8，中文来自 pointSize 86 的回退字体，
-                            # TMP 按 1/pointSize 缩放 → 中文只有英文高度的 64/86。
-                            # 只给翻译后的中文包一层 <size>，拉丁文本（玩家名、编号）保持原字号，
-                            # 否则整体放大后长串英文会溢出灯牌。
-                            if (zh and cls == "Footlong.LedSign"
-                                    and path.split(".")[-1] == "text"
-                                    and _has_cjk(zh) and "<size=" not in zh):
-                                zh = f"<size=10.75>{zh}</size>"
+                            # LED 走马灯的字高问题改由 patch_led_font() 处理（把 Pet Me 字体与
+                            # 渲染组件的字号一起放大到 10.75，中文和拉丁自然同高），
+                            # 这里不再给译文包 <size>，否则混排文案里只有中文被放大。
                             if zh and _set_field(val, path, zh):
                                 changed2 = True
                                 stats["uabr_fields"] = stats.get("uabr_fields", 0) + 1
