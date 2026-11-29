@@ -37,8 +37,17 @@ def patch_led_font(raw, sf, repls):
             continue
         names = {c.get("name") for c in tt if isinstance(c, dict)}
         p = sf["data_offset"] + o["byte_start"]
+        # 这个对象可能已经被文本补丁改过：优先在替换结果上继续改，别把译文覆盖回英文
+        try:
+            if o["path_id"] in repls:
+                v, _ = read_typetree_value(repls[o["path_id"]], 0, tt, 0)
+            else:
+                v, _ = read_typetree_value(raw, p, tt, 0)
+        except Exception:
+            continue          # 带 ManagedReferencesRegistry 的资产读不完，跳过
         if "m_FaceInfo" in names and o["path_id"] == LED_FONT_PID:
-            v, _ = read_typetree_value(raw, p, tt, 0)
+            if not isinstance(v, dict):
+                continue
             if not isinstance(v, dict):
                 continue
             fi = v.get("m_FaceInfo") or {}
@@ -51,7 +60,6 @@ def patch_led_font(raw, sf, repls):
             repls[o["path_id"]] = bytes(buf)
             n += 1
         elif "m_fontSize" in names and "m_fontAsset" in names:
-            v, _ = read_typetree_value(raw, p, tt, 0)
             if not isinstance(v, dict):
                 continue
             fa = v.get("m_fontAsset") or {}
@@ -525,10 +533,6 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                     continue
                 omap = {o["path_id"]: o for o in sf["objects"]}
                 repls = {}
-                # LED 灯牌：把 Pet Me 字体和引用它的渲染组件一起调到 10.75（命中才动）
-                _led = patch_led_font(raw, sf, repls)
-                if _led:
-                    stats["led_font"] = stats.get("led_font", 0) + _led
                 scripts = dict(ext_scripts)
                 scripts.update(_script_map(raw, sf))
                 if kind == "UABP":
@@ -642,6 +646,10 @@ def patch_hdog(src_path, dst_path, tm, typetrees, log=print, managed_enabled=Fal
                         repls[_o["path_id"]] = _blob
                         stats["managed"] = stats.get("managed", 0) + _n
                 raw, _dn = _patch_display_names(n["data"], sf, tm, stats, log)
+                # LED 灯牌字号放在最后：这时该对象若有译文补丁，会在补丁结果上继续改
+                _led = patch_led_font(raw, sf, repls)
+                if _led:
+                    stats["led_font"] = stats.get("led_font", 0) + _led
                 if repls:
                     n["data"] = rebuild_serialized_file(raw, repls)
                     touched = True
