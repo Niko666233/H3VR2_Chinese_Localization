@@ -101,7 +101,7 @@ def cmd_build(args):
     buildmod.build(os.path.dirname(g["apk"]), args.out or os.path.join(PKG_ROOT, "out"),
                    font_path=args.font, make_apk=not args.no_apk, make_hdog=not args.no_hdog,
                    patch_literals=not args.no_literals, patch_managed=getattr(args, "managed", False),
-                   runtime_layer=getattr(args, "runtime", False))
+                   runtime_layer=getattr(args, "runtime", True))
     return 0
 
 
@@ -185,8 +185,10 @@ def main(argv=None):
                    help="不改 IL2CPP 字符串字面量（Resume / Return To Menu 等代码内文本）")
     p.add_argument("--managed", action="store_true",
                    help="[实验] 也汉化“管理引用”数据块里的字符串（NPC 对话）。当前会破坏 .sharedAssets，先别开")
-    p.add_argument("--runtime", action="store_true",
-                   help="把运行时汉化层（libmain 代理 + libh3vr2zh.so）一并打包进 APK")
+    p.add_argument("--runtime", action="store_true", default=True,
+                   help="把运行时汉化层（libmain 代理 + libh3vr2zh.so）一并打包进 APK（默认包含）")
+    p.add_argument("--no-runtime", dest="runtime", action="store_false",
+                   help="不注入运行时层（只留静态补丁，文本会大面积回退成英文）")
     p.add_argument("--no-apk", action="store_true")
     p.add_argument("--no-hdog", action="store_true")
     p.set_defaults(func=cmd_build)
