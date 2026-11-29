@@ -19,12 +19,26 @@ FALLBACK_FONTS = [
 def _tables(data, base):
     if data[base:base + 4] == b"ttcf":
         return None
-    n = struct.unpack_from(">H", data, base + 4)[0]
+    if len(data) < base + 12:
+        return None
+    try:
+        n = struct.unpack_from(">H", data, base + 4)[0]
+    except struct.error:
+        return None
+    # 有的「字体」其实是别的程序留下的占位文件（实测有 4096 字节的假 .ttf），
+    # 表目录数量会是个离谱的值 —— 先做范围检查，别让 struct.error 冒到界面上。
+    if not (0 < n <= 512) or len(data) < base + 12 + n * 16:
+        return None
     out = {}
     for i in range(n):
         p = base + 12 + i * 16
         tag = data[p:p + 4]
-        off, ln = struct.unpack_from(">II", data, p + 8)
+        try:
+            off, ln = struct.unpack_from(">II", data, p + 8)
+        except struct.error:
+            return None
+        if off < 0 or ln < 0 or off + ln > len(data):
+            continue            # 单个表越界就跳过这张表，不整份放弃
         out[tag] = (off, ln)
     return out
 
@@ -32,11 +46,18 @@ def _tables(data, base):
 def _family_name(data, tables):
     if b"name" not in tables:
         return None
-    off, _ = tables[b"name"]
-    fmt, count, str_off = struct.unpack_from(">HHH", data, off)
+    off, _ln = tables[b"name"]
+    if off + 6 > len(data):
+        return None
+    try:
+        fmt, count, str_off = struct.unpack_from(">HHH", data, off)
+    except struct.error:
+        return None
     best = None
-    for i in range(count):
+    for i in range(min(count, 4096)):
         p = off + 6 + i * 12
+        if p + 12 > len(data):
+            break
         plat, enc, lang, nid, ln, so = struct.unpack_from(">HHHHHH", data, p)
         if nid not in (1, 16):
             continue
@@ -61,75 +82,102 @@ def _family_name(data, tables):
 def _has_cjk(data, tables, cp=0x4E2D):
     if b"cmap" not in tables:
         return False
-    off, _ = tables[b"cmap"]
+    off, _ln = tables[b"cmap"]
+    if off + 4 > len(data):
+        return False
     try:
         n = struct.unpack_from(">H", data, off + 2)[0]
     except Exception:
         return False
-    for i in range(n):
+    for i in range(min(n, 1024)):
         p = off + 4 + i * 8
-        plat, enc, sub = struct.unpack_from(">HHI", data, p)
-        if plat != 3 or enc not in (1, 10):
+        if p + 8 > len(data):
+            break
+        try:
+            plat, enc, sub = struct.unpack_from(">HHI", data, p)
+            if plat != 3 or enc not in (1, 10) or off + sub + 2 > len(data):
+                continue
+            fmt = struct.unpack_from(">H", data, off + sub)[0]
+            if fmt == 4:
+                segx2 = struct.unpack_from(">H", data, off + sub + 6)[0]
+                ends = off + sub + 14
+                starts = ends + segx2 + 2
+                if starts + segx2 > len(data):
+                    continue
+                for k in range(segx2 // 2):
+                    end = struct.unpack_from(">H", data, ends + k * 2)[0]
+                    start = struct.unpack_from(">H", data, starts + k * 2)[0]
+                    if start <= cp <= end:
+                        return True
+            elif fmt == 12:
+                ngroups = struct.unpack_from(">I", data, off + sub + 12)[0]
+                gp = off + sub + 16
+                for k in range(min(ngroups, 20000)):
+                    if gp + k * 12 + 12 > len(data):
+                        break
+                    s0, e0, _g = struct.unpack_from(">III", data, gp + k * 12)
+                    if s0 <= cp <= e0:
+                        return True
+        except Exception:
             continue
-        fmt = struct.unpack_from(">H", data, off + sub)[0]
-        if fmt == 4:
-            segx2 = struct.unpack_from(">H", data, off + sub + 6)[0]
-            ends = off + sub + 14
-            starts = ends + segx2 + 2
-            for k in range(segx2 // 2):
-                end = struct.unpack_from(">H", data, ends + k * 2)[0]
-                start = struct.unpack_from(">H", data, starts + k * 2)[0]
-                if start <= cp <= end:
-                    return True
-        elif fmt == 12:
-            ngroups = struct.unpack_from(">I", data, off + sub + 12)[0]
-            gp = off + sub + 16
-            for k in range(min(ngroups, 20000)):
-                s0, e0, _g = struct.unpack_from(">III", data, gp + k * 12)
-                if s0 <= cp <= e0:
-                    return True
     return False
 
 
-def list_system_fonts(only_cjk=True):
-    """返回 [(显示名, 路径, 集合索引)]，按家族名去重。"""
-    dirs = [os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts"),
-            os.path.join(os.environ.get("LOCALAPPDATA", ""), "Microsoft", "Windows", "Fonts")]
+def list_system_fonts(only_cjk=True, dirs=None):
+    """返回 [(显示名, 路径, 集合索引)]，按家族名去重。
+
+    dirs 可注入（测试用）；默认扫 %WINDIR%\\Fonts 与当前用户字体目录。
+    """
+    if dirs is None:
+        dirs = [os.path.join(os.environ.get("WINDIR", r"C:\Windows"), "Fonts"),
+                os.path.join(os.environ.get("LOCALAPPDATA", ""), "Microsoft", "Windows", "Fonts")]
     seen = {}
     for d in dirs:
         if not d or not os.path.isdir(d):
             continue
-        for fn in sorted(os.listdir(d)):
+        try:
+            names = sorted(os.listdir(d))
+        except OSError:
+            continue
+        for fn in names:
             if not fn.lower().endswith((".ttf", ".ttc", ".otf")):
                 continue
             path = os.path.join(d, fn)
             try:
-                data = open(path, "rb").read()
+                _scan_one(path, only_cjk, seen)
             except Exception:
+                # 任何一份字体解析失败都不该拖垮整张列表（玩家机器上有各种假 .ttf）
                 continue
-            bases = [0]
-            if data[:4] == b"ttcf":
-                try:
-                    cnt = struct.unpack_from(">I", data, 8)[0]
-                    bases = list(struct.unpack_from(f">{cnt}I", data, 12))
-                except Exception:
-                    continue
-            for idx, base in enumerate(bases[:16]):
-                tables = _tables(data, base)
-                if not tables or b"name" not in tables:
-                    continue
-                if only_cjk and not _has_cjk(data, tables):
-                    continue
-                fam = _family_name(data, tables)
-                if not fam:
-                    continue
-                label = fam if len(bases) == 1 else f"{fam}（{os.path.basename(path)} #{idx}）"
-                key = label.lower()
-                if key in seen:          # 同一家族多种字重只留一个
-                    continue
-                seen[key] = (label, path, idx)
-                break
     return sorted(seen.values(), key=lambda r: r[0].lower())
+
+
+def _scan_one(path, only_cjk, seen):
+    data = open(path, "rb").read()
+    bases = [0]
+    if data[:4] == b"ttcf":
+        if len(data) < 12:
+            return
+        cnt = struct.unpack_from(">I", data, 8)[0]
+        if not (0 < cnt <= 64) or 12 + cnt * 4 > len(data):
+            return
+        bases = list(struct.unpack_from(f">{cnt}I", data, 12))
+    for idx, base in enumerate(bases[:16]):
+        if base >= len(data):
+            continue
+        tables = _tables(data, base)
+        if not tables or b"name" not in tables:
+            continue
+        if only_cjk and not _has_cjk(data, tables):
+            continue
+        fam = _family_name(data, tables)
+        if not fam:
+            continue
+        label = fam if len(bases) == 1 else f"{fam}（{os.path.basename(path)} #{idx}）"
+        key = label.lower()
+        if key in seen:          # 同一家族多种字重只留一个
+            continue
+        seen[key] = (label, path, idx)
+        break
 
 
 # ------------------------------------------------------------------ 子集构建

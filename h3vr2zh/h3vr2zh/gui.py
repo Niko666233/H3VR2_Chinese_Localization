@@ -47,7 +47,6 @@ class App:
         ttk.Checkbutton(fontrow, text="包含运行时层（推荐：补齐预制体文本）",
                         variable=self.rt_var).pack(side="left", padx=(12, 0))
         self.font_map = {}
-        self.load_fonts()
 
         btns = ttk.Frame(root, padding=(12, 0))
         btns.pack(fill="x", pady=(4, 6))
@@ -70,14 +69,28 @@ class App:
         self.log.pack(fill="both", expand=True, padx=12, pady=(6, 12))
         self.write = self.log.insert
 
+        # 字体枚举放在日志控件建好之后：它要打日志，而且历史上正是它在窗口出现前
+        # 抛异常（玩家机器上有 4096 字节的假 .ttf）导致「双击没反应」。
+        try:
+            self.load_fonts()
+        except Exception as e:
+            self.say(f"[warn] 读系统字体失败（改用内置字体）：{e}")
+
         self.refresh_game()
 
     # ------------------------------------------------------------ 工具
     def say(self, *parts):
         msg = " ".join(str(p) for p in parts)
-        self.log.insert("end", msg + "\n")
-        self.log.see("end")
-        self.root.update_idletasks()
+        log = getattr(self, "log", None)
+        if log is None:          # 构造过程中还没建日志控件：先打到控制台，别炸
+            print(msg)
+            return
+        log.insert("end", msg + "\n")
+        log.see("end")
+        try:
+            self.root.update_idletasks()
+        except Exception:
+            pass
 
     def set_busy(self, flag):
         self.busy = flag
