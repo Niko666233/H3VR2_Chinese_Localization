@@ -819,7 +819,8 @@ def build(game_dir, out_dir, tm_path=None, font_path=None, log=print, make_apk=T
             modso = os.path.join(rt_dir, "libh3vr2zh.so")
             if not (os.path.exists(proxy) and os.path.exists(modso)):
                 raise FileNotFoundError(
-                    f"缺少运行时层产物：{proxy} / {modso}（先 bash scotland2-zh/build_ndk.sh）")
+                    f"缺少运行时层产物：{proxy} / {modso}\n"
+                    "发布包里应该带着这两个文件（解压不完整？）；开发机上先跑 bash scotland2-zh/build_ndk.sh。")
             with zipfile.ZipFile(apk) as zf:
                 orig_libmain = zf.read("lib/arm64-v8a/libmain.so")
             replaced["lib/arm64-v8a/libmain_orig.so"] = orig_libmain

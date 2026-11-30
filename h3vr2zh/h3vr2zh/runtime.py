@@ -1,7 +1,8 @@
 """运行时层（libh3vr2zh.so + libmain 代理）的就绪检查与词表部署。
 
-发行版不再需要玩家装 NDK：仓库里带 `scotland2-zh/prebuilt/` 下预编译好的
-`libmain.so`（代理）与 `libh3vr2zh.so`。`.so` 里不再编词表 —— 文本与规则都从
+发行版不再需要玩家装 NDK：编译产物就放在 `scotland2-zh/build/`（`libh3vr2zh.so`
+与 `proxy/libmain.so`），发布包和仓库都直接带这一份，不再另存 `prebuilt/`。
+`.so` 里不再编词表 —— 文本与规则都从
 `sdcard/Android/data/com.rustltd.h3vr2/files/zh-CN.json` 读，所以改文案只要换 JSON。
 
 开发机想重编 .so 时：`bash scotland2-zh/build_ndk.sh`（需要 NDK），或让 GUI 的
@@ -17,7 +18,6 @@ PKG_ROOT = os.path.dirname(HERE)
 ROOT = os.path.dirname(PKG_ROOT)
 RT_DIR = os.path.join(ROOT, "scotland2-zh")
 BUILD_DIR = os.path.join(RT_DIR, "build")
-PREBUILT_DIR = os.path.join(RT_DIR, "prebuilt")
 BUILD_SCRIPT = os.path.join(RT_DIR, "build_ndk.sh")
 DICT_JSON = os.path.join(RT_DIR, "translations", "zh-CN.json")
 PATTERNS_JSON = os.path.join(PKG_ROOT, "data", "patterns.json")
@@ -29,29 +29,20 @@ def artifacts():
             os.path.join(BUILD_DIR, "libh3vr2zh.so"))
 
 
-def prebuilt():
-    return (os.path.join(PREBUILT_DIR, "libmain.so"),
-            os.path.join(PREBUILT_DIR, "libh3vr2zh.so"))
-
-
 def have_artifacts():
     return all(os.path.exists(p) for p in artifacts())
 
 
 def ensure_artifacts(log=print):
-    """优先用 build/ 里的产物，其次用仓库自带的 prebuilt/，都没有就报清楚。"""
+    """运行时层产物必须已经躺在 scotland2-zh/build/ 里（发布包自带）。"""
     if have_artifacts():
         return artifacts()
-    pb = prebuilt()
-    if all(os.path.exists(p) for p in pb):
-        os.makedirs(os.path.join(BUILD_DIR, "proxy"), exist_ok=True)
-        shutil.copy2(pb[0], os.path.join(BUILD_DIR, "proxy", "libmain.so"))
-        shutil.copy2(pb[1], os.path.join(BUILD_DIR, "libh3vr2zh.so"))
-        log(f"  使用仓库自带的预编译运行时层（{os.path.getsize(pb[1]):,} 字节）")
-        return artifacts()
+    proxy, so = artifacts()
+    missing = [p for p in (proxy, so) if not os.path.exists(p)]
+    listing = "\n  ".join(os.path.relpath(p, ROOT) for p in missing)
     raise FileNotFoundError(
-        "缺少运行时层产物：既没有 scotland2-zh/build/，也没有 scotland2-zh/prebuilt/。"
-        "开发机请先跑 bash scotland2-zh/build_ndk.sh。")
+        "缺少运行时层产物：\n  " + listing +
+        "\n发布包应该带着它们；被删了就重新解压，或者开发机上跑 bash scotland2-zh/build_ndk.sh。")
 
 
 def write_runtime_dict(tm, log=print):
@@ -102,7 +93,7 @@ def deploy_dict(log=print):
 def _newest_source_mtime():
     newest = 0.0
     for base, _dirs, files in os.walk(RT_DIR):
-        if os.path.basename(base) in ("build", "build-cmake", "third_party", ".git", "prebuilt"):
+        if os.path.basename(base) in ("build", "build-cmake", "third_party", ".git"):
             continue
         for fn in files:
             if fn.endswith((".c", ".cc", ".cpp", ".h", ".hpp", ".txt", ".sh")):
@@ -117,12 +108,12 @@ def needs_rebuild():
     """只有开发机改过 C++ 源码才需要重编（词表已经外置，不再触发重编）。"""
     proxy, so = artifacts()
     if not (os.path.exists(proxy) and os.path.exists(so)):
-        return not all(os.path.exists(p) for p in prebuilt())
+        return True          # 缺产物：开发机上重建一次；玩家机上重建会失败并走提示分支
     return _newest_source_mtime() > os.path.getmtime(so)
 
 
 def rebuild(log=print, strip=True, timeout=1800):
-    """跑 build_ndk.sh（需要 NDK），再把产物同步到 prebuilt/。"""
+    """跑 build_ndk.sh（需要 NDK）；产物直接落在 build/，不再另存副本。"""
     if not os.path.exists(BUILD_SCRIPT):
         raise FileNotFoundError(f"缺少 {BUILD_SCRIPT}")
     log("  重建运行时层（NDK，约 1～2 分钟）…")
@@ -146,9 +137,6 @@ def rebuild(log=print, strip=True, timeout=1800):
                     break
     if not os.path.exists(so):
         raise RuntimeError("build_ndk.sh 跑完却没有 libh3vr2zh.so")
-    os.makedirs(PREBUILT_DIR, exist_ok=True)
-    shutil.copy2(proxy, os.path.join(PREBUILT_DIR, "libmain.so"))
-    shutil.copy2(so, os.path.join(PREBUILT_DIR, "libh3vr2zh.so"))
     log(f"  ✓ 运行时层就绪：代理 {os.path.getsize(proxy):,} B / mod {os.path.getsize(so):,} B")
-    log(f"  已同步到 {os.path.relpath(PREBUILT_DIR, ROOT)}（随仓库分发，玩家不需要 NDK）")
+    log(f"  产物在 {os.path.relpath(BUILD_DIR, ROOT)}（随仓库与发布包一起分发，玩家不需要 NDK）")
     return True

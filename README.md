@@ -20,7 +20,7 @@
 不会经过 `TMP_Text.set_text`，只能静态改；另一部分是运行时拼出来的（`100 MONEY`、`Slot {0}`、
 WienRpedia 分类计数），只能靠运行时钩子。
 
-运行时层的 `.so` 是**预编译好放在仓库里**的（`scotland2-zh/prebuilt/`），玩家不需要 NDK。
+运行时层的 `.so` 是**编译好放在仓库里**的（`scotland2-zh/build/`，就一份，发布包直接带它），玩家不需要 NDK。
 
 ---
 
@@ -49,7 +49,9 @@ H3VR2_Chinese_Localization/
 │     └─ unity.py game.py tm.py …  底层读写与词库
 │
 ├─ scotland2-zh/               运行时覆盖层（C++ / NDK 交叉编译到 arm64-v8a）
-│  ├─ prebuilt/                ★ 玩家用这个：libmain.so（代理）+ libh3vr2zh.so（mod）
+│  ├─ build/                   ★ 运行时层产物（工具只读这里，发布包也带它）
+│  │   ├─ proxy/libmain.so       libmain 代理（原版改名 libmain_orig.so）
+│  │   └─ libh3vr2zh.so          mod 本体
 │  ├─ translations/zh-CN.json  ★ 外置词表 + 规则（改文案只动这里）
 │  ├─ proxy/proxy.cpp          libmain 代理：转发原版 JNI_OnLoad，再拉我们的 mod
 │  ├─ src/
@@ -82,11 +84,15 @@ H3VR2_Chinese_Localization/
    | ④ 校验 | 验签 / 验字体 / 验文本 / 结构对照 | ~15 秒 |
    | 还原原版 | 从 `out/backup/` 恢复 | ~1 分钟 |
 
-游戏位置一般会自动认出：
+游戏位置一般会自动认出（「游戏来源」下拉里也可以手动指定）：
 
 - **Venture 模拟器**：`%LOCALAPPDATA%\Venture\games\com.rustltd.h3vr2\<版本号>\`
 - **Quest 头显**：装好 adb、USB 连接并允许调试，工具会 `adb pull` → 改 → `adb push`
-- 也可以点「浏览…」手动选择放着 `com.rustltd.h3vr2.apk` + `*.hdog` 的目录
+- 「已连接的一体机（adb）」：工具自带 `h3vr2zh/tools/adb/adb.exe`，不用自己装 platform-tools；
+  拉到的文件放在 `h3vr2zh/work/adb/<设备序列号>/`（约 2.6 GB，第一次要等）
+- 「Venture 模拟器」：列出 `%LOCALAPPDATA%\Venture\games\com.rustltd.h3vr2` 下的版本，选一个
+- 「本地 APK / 文件夹」：直接挑 `com.rustltd.h3vr2.apk`，或点「浏览…」选放着 APK + `*.hdog` 的目录
+- adb 找不到或有多个版本时，点「adb 设置…」手动指定 `adb.exe`，路径记在 `h3vr2zh/data/config.json`
 
 **换字体**：GUI 的「中文字体」下拉框可选系统里任何中文字体（第一次会 `pip install fontTools` 做子集化）；
 默认「内置」是预编译的**霞鹜文楷 LXGW WenKai**（SIL OFL 1.1，许可见 `h3vr2zh/data/FONT-LICENSE-OFL.txt`）。
@@ -163,7 +169,7 @@ python -m h3vr2zh.cli list-fonts                                         # 可�
 # 需要 Android NDK r27c；CMake/Ninja 用 Visual Studio 自带的即可
 bash scotland2-zh/build_ndk.sh
 # 产物：scotland2-zh/build/libh3vr2zh.so + build/proxy/libmain.so
-# 记得同步到 prebuilt/（GUI 的「重建运行时层」会自动做）
+# 产物直接落在 build/，不用再同步（GUI 的「重建运行时层」也是原地 strip）
 ```
 
 第三方依赖放在 `third_party/`（flamingo 源码、capstone 静态库、fmt 头文件），不入库。

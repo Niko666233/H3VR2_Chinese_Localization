@@ -5,7 +5,12 @@ ApkBackup/
 dist/
 
 # 运行时层的编译中间产物与构建缓存
-scotland2-zh/build/
+# 但 build/ 里的两个 .so 是发布产物，必须进仓库和发布包（以前另存 prebuilt/，会悄悄过期）
+scotland2-zh/build/*
+!scotland2-zh/build/libh3vr2zh.so
+!scotland2-zh/build/proxy/
+scotland2-zh/build/proxy/*
+!scotland2-zh/build/proxy/libmain.so
 scotland2-zh/build-cmake/
 scotland2-zh/dist/
 scotland2-zh/third_party/
@@ -16,6 +21,9 @@ third_party/
 # 字体子集缓存
 h3vr2zh/data/.cache/
 h3vr2zh/data/custom/
+
+# 本机配置（玩家选的 adb 路径等，只对自己机器有意义）
+h3vr2zh/data/config.json
 
 # Python
 __pycache__/

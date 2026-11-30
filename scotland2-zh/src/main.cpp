@@ -33,7 +33,7 @@
 namespace {
 
 constexpr const char *kModId = "h3vr2-zh";
-constexpr const char *kModVersion = "0.1.2";
+constexpr const char *kModVersion = "0.1.3";
 // 词表与日志都放这里（Quest 上 /sdcard/ModData/<包名>/ 可写）
 constexpr const char *kModDataDir = "/sdcard/ModData/com.rustltd.h3vr2";
 // 词表按顺序尝试：应用专属外部目录（一定有写权限）→ ModData（Scotland2 惯例）

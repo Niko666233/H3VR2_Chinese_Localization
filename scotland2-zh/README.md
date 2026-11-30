@@ -48,7 +48,8 @@ ELF64 / AArch64       NEEDED: liblog libdl libandroid libm libc（无第三方�
 
 ```bash
 adb push libsl2.so            /sdcard/ModData/com.rustltd.h3vr2/Modloader/libsl2.so
-adb push libh3vr2zh.so        /sdcard/ModData/com.rustltd.h3vr2/Mods/
+# 产物在 build/（libh3vr2zh.so）与 build/proxy/libmain.so，工具和发布包都只认这一份
+adb push build/libh3vr2zh.so  /sdcard/ModData/com.rustltd.h3vr2/Mods/
 adb push translations/zh-CN.json /sdcard/ModData/com.rustltd.h3vr2/zh-CN.json
 ```
 

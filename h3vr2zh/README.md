@@ -24,8 +24,10 @@
 玩游戏的位置一般会被自动认出来：
 
 - **Venture 模拟器**：`%LOCALAPPDATA%\Venture\games\com.rustltd.h3vr2\<版本号>\`
-- **Quest 头显**：装好 adb、USB 连头显并允许调试，工具会自动 `adb pull` 出来再装回去
-- 也可以点「浏览…」自己选一个放着 `com.rustltd.h3vr2.apk` + `*.hdog` 的文件夹
+- **Quest 头显**：USB 连头显并允许调试，选「已连接的一体机（adb）」即可 `adb pull`。工具自带 `tools/adb/adb.exe`，不用自己装 platform-tools
+- **Venture 模拟器**：选「Venture 模拟器」会列出装好的版本让你挑
+- **本地 APK / 文件夹**：选「本地 APK / 文件夹」直接挑 `com.rustltd.h3vr2.apk`，或点「浏览…」选放着 APK + `*.hdog` 的文件夹
+- adb 没装/装了多个：点「adb 设置…」手动指定 `adb.exe`，会记进 `data/config.json`
 
 ### 换字体
 
@@ -93,7 +95,7 @@ GUI 里点「校对文本…」，四个页签：
 | 层 | 位置 | 规模 |
 | :--- | :--- | :--- |
 | I2 词库 | APK 内 `resources.assets` 的 `I2Languages` | 787 个 term（英文/标题/描述 三列，共 1536 个字段） |
-| 数据资产 | `.hdog` 里的 `UABP` 包（ScriptableObject） | 1622 处：武器/弹药/配件/烤肠兵档案/工单/天气… |
+| 数据资产 | `.hdog` 里的 `UABP` 包（ScriptableObject） | 1622 处：武器/弹药/配件/香肠人档案/工单/天气… |
 | 场景与 UI | `.hdog` 里 2624 个 `UABR` 包 | 3895 处硬编码 TMP 文本，实际写入 4084 处（含重复引用） |
 
 中文字体：**Noto Sans SC Medium** 子集（GB2312 全集 + 译文全部字符，约 8500 字形），
@@ -145,7 +147,7 @@ GUI 里点「校对文本…」，四个页签：
 | 英文 | 译名 | 说明 |
 | :--- | :--- | :--- |
 | Sosig / Sosigs | 香肠人 | 与 H3VR1 汉化一致（早期模板里的"烤肠兵"已全量替换） |
-| Sosigun | 香肠枪 | 烤肠兵手持的枪械 |
+| Sosigun | 香肠枪 | 香肠人手持的枪械 |
 | Sosiggrenade | 香肠榴弹 | |
 | Break Action | 中折式 | 旧译"折管式"已改 |
 | Derringer | 德林格手枪 | 旧译"德林杰"已改 |
@@ -256,7 +258,7 @@ LED 走马灯、VendOS、回收站、存档卡片、游戏内键盘。
 | 静态层 | 字体注入、I2 语言表、预制体文本、`global-metadata` 字面量 | 游戏更新 |
 | 运行时层 | 预编译 `libh3vr2zh.so`（仓库自带）+ 外置词表 `zh-CN.json` | 只有改 C++ 才需要 |
 
-运行时层的 `.so` 和市场版一起发布在 `scotland2-zh/prebuilt/`，**玩家不需要装 NDK**；
+运行时层的 `.so` 就在 `scotland2-zh/build/`（工具只读这一份，发布包也直接带它），**玩家不需要装 NDK**；
 文本与规则都从 `/sdcard/Android/data/com.rustltd.h3vr2/files/zh-CN.json` 读取，
 以后只改文案时换这个 JSON 就行，不用重打包 APK。
 
