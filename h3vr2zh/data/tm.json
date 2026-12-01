@@ -2787,7 +2787,20 @@
   "WeatherBonus": "天气奖励",
   "Campaign Score": "战役得分",
   "Traveling": "转运中",
-  "Destination: ": "目的地："
+  "Destination: ": "目的地：",
+  "Work Order": "工单",
+  "Work Orders": "工单",
+  "Work Orders:": "工单：",
+  "Playtime": "时长",
+  "Play Time": "时长",
+  "Playtime:": "时长：",
+  "Bridge": "桥",
+  "Bridge 1": "桥 1",
+  "Bridge 2": "桥 2",
+  "Bridge 3": "桥 3",
+  "Bridge 4": "桥 4",
+  "Bridge 5": "桥 5",
+  "Bridge 6": "桥 6"
  },
  "i2": {
   "Activities/CompletedWorkOrderDescription": {
