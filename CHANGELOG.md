@@ -10,9 +10,22 @@
   `build/` 就是唯一产物位置，仓库和发布包都直接带它。
 - **「游戏来源」下拉**：自动检测之外，可以手动选「已连接的一体机（adb）」「Venture 模拟器」「本地 APK / 文件夹」。
   一体机拉取按设备序列号分目录放进 `work/adb/<序列号>/`；模拟器有多个版本会弹窗让你挑。
+- **Venture 装在别的盘也能找到**：以前写死 `%LOCALAPPDATA%\Venture\games`。现在按顺序读
+  `settings.json` 的 `gamesDirectory`（Venture「设置 → 游戏目录」改过的位置就在这里）、注册表
+  `HKCU\Software\Venture` 的安装目录、环境变量 `VENTURE_GAMES_DIR`，再退到默认位置；多个版本按 APK 修改时间排序，
+  新的在前。上次用过的目录也会记进 `data/config.json`，下次开工具直接沿用。
 - **随包自带 adb**：`h3vr2zh/tools/adb/` 里带了 `adb.exe`（platform-tools 37.0.3，Apache-2.0，附 `NOTICE.txt`），
   玩家不用自己装 platform-tools、也不用改 PATH。找不到或想用别的版本时，点「adb 设置…」手动指定，
   路径记在 `data/config.json`；「自检」里会显示当前用的是哪一个。
+
+### 文本
+
+- **结算界面补漏**：
+  - 得分项原来带 `<b>` 标签（`<b>Weather Bonus</b>`）时整串查不到 → 现在 `Weather Bonus` → 天气奖励、`Explorer` → 探索者。
+  - 「转运中」下面的 `Destination: ` 只有去纯字母关卡名时才是中文（规则只认 `[A-Za-z ]+`）→ 改成任意关卡名，
+    `Destination: Bunker 2 - Offices` → 目的地：地堡 2 - 办公区。
+  - 「战役得分」下 `Bunker 4 - Habs` 这类「设施 + 编号 - 房间」：新增 `Bunker N` / `Habs N` / 整串三条规则，
+    顺带让破折号是 `–`/`—` 也能命中（以前只认 ASCII `-`）。
 
 ## 0.1.2 — 2026-11-29
 

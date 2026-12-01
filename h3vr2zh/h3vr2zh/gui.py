@@ -21,7 +21,8 @@ class App:
         from tkinter import ttk, filedialog, scrolledtext
         self.tk = tk
         self.root = root
-        self.game_dir = None
+        # 上次用过的目录（玩家把游戏放到别的盘时不用每次重选）
+        self.game_dir = gamemod.load_config().get("game_dir")
         self.busy = False
         root.title("H3VR2 简体中文补丁工具")
         root.geometry("880x600")
@@ -139,6 +140,10 @@ class App:
             self.game_dir = os.path.dirname(g["apk"])
             n_hdog = len(g["hdogs"])
             self.lbl.configure(text=f"{self.game_dir}   （{n_hdog} 个 .hdog 数据包）", foreground="#000")
+            try:
+                gamemod.save_config(game_dir=self.game_dir)
+            except Exception:
+                pass
         else:
             self.lbl.configure(text="没找到游戏，请点『浏览…』选择包含 com.rustltd.h3vr2.apk 的文件夹",
                                foreground="#c00")
@@ -486,6 +491,9 @@ class App:
             self.say("  adb: 未找到（只从一体机拉取时才需要，可点『adb 设置…』手动指定）")
         self.say(f"  随包 adb: {'✓ ' + gamemod.BUNDLED_ADB if gamemod.bundled_adb() else '✗ 没带（包里缺 tools/adb/）'}")
         self.say(f"  Venture 游戏目录: {', '.join(gamemod.venture_dirs()) or '未找到'}")
+        self.say(f"  Venture 目录来源: {gamemod.venture_source_note()}")
+        inst = gamemod.venture_install_dir()
+        self.say(f"  Venture 安装目录（注册表）: {inst or '未找到'}")
         self.say(f"  当前游戏位置: {self.game_dir or '未找到'}")
         self.say(f"  签名密钥: {'✓' if os.path.exists(os.path.join(PKG_ROOT, 'data', 'h3vr2_zh_signing_key.pem')) else '✗'}")
         self.say(f"  中文字体: {'✓' if os.path.exists(os.path.join(PKG_ROOT, 'data', 'zh-CN.ttf')) else '✗'}")

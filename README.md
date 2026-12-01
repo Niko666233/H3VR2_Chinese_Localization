@@ -86,13 +86,16 @@ H3VR2_Chinese_Localization/
 
 游戏位置一般会自动认出（「游戏来源」下拉里也可以手动指定）：
 
-- **Venture 模拟器**：`%LOCALAPPDATA%\Venture\games\com.rustltd.h3vr2\<版本号>\`
+- **Venture 模拟器**：默认 `%LOCALAPPDATA%\Venture\games\com.rustltd.h3vr2\<版本号>\`。
+  目录改过也能找到——按顺序读 `Venture\settings.json` 的 `gamesDirectory`（Venture 里改游戏目录就写在这）、
+  注册表 `HKCU\Software\Venture` 的安装位置、环境变量 `VENTURE_GAMES_DIR`，最后才退到默认位置
 - **Quest 头显**：装好 adb、USB 连接并允许调试，工具会 `adb pull` → 改 → `adb push`
 - 「已连接的一体机（adb）」：工具自带 `h3vr2zh/tools/adb/adb.exe`，不用自己装 platform-tools；
   拉到的文件放在 `h3vr2zh/work/adb/<设备序列号>/`（约 2.6 GB，第一次要等）
 - 「Venture 模拟器」：列出 `%LOCALAPPDATA%\Venture\games\com.rustltd.h3vr2` 下的版本，选一个
 - 「本地 APK / 文件夹」：直接挑 `com.rustltd.h3vr2.apk`，或点「浏览…」选放着 APK + `*.hdog` 的目录
 - adb 找不到或有多个版本时，点「adb 设置…」手动指定 `adb.exe`，路径记在 `h3vr2zh/data/config.json`
+- 上次用过的游戏目录也会记在同一个 `config.json`，下次开工具直接沿用（目录没了才重新检测）
 
 **换字体**：GUI 的「中文字体」下拉框可选系统里任何中文字体（第一次会 `pip install fontTools` 做子集化）；
 默认「内置」是预编译的**霞鹜文楷 LXGW WenKai**（SIL OFL 1.1，许可见 `h3vr2zh/data/FONT-LICENSE-OFL.txt`）。

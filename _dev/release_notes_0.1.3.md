@@ -33,6 +33,23 @@ scotland2-zh/build/libh3vr2zh.so       mod 本体
 探测顺序：`data/config.json` 里记的 → `ADB` 环境变量 → **随包自带** → `%LOCALAPPDATA%\Android\Sdk\platform-tools` → `C:\platform-tools` → PATH。
 想换别的版本就点 **「adb 设置…」** 手选 `adb.exe`（会先跑一次 `adb version` 验证），路径记进 `data/config.json`；「自检」里会显示当前用的是哪个。
 
+### 4. Venture 装在别的盘也能找到
+
+以前把游戏目录写死成 `%LOCALAPPDATA%\Venture\games`，把游戏放到 `D:\VentureGames` 的人工具就报「没找到游戏」。现在按顺序找：
+
+1. `Venture\settings.json` 里的 `gamesDirectory`（Venture 设置里改游戏目录，写的就是这里）
+2. 注册表 `HKCU\Software\Venture` 记的安装位置（便携版把 settings 放 exe 旁边也认）
+3. 环境变量 `VENTURE_GAMES_DIR`
+4. 默认位置 `%LOCALAPPDATA%\Venture\games`
+
+多个版本按 APK 修改时间排，新的在前。上次用过的目录记进 `data/config.json`，下次开工具直接沿用；目录被删了才重新检测。「自检」里会写明这次是从哪儿读出来的。
+
+### 5. 结算界面剩下的英文
+
+- 「战役得分」下面 `Bunker 4 - Habs` 这种：新增 `Bunker N` / `Habs N` / 「设施 + 编号 - 房间」三条规则，整串翻成「地堡 4 - 居住区」；破折号是 `–` / `—` 也认（以前只认 ASCII `-`）。
+- 「得分」下面 `Weather Bonus`、`Explorer`：这些是带 `<b>` 标签送进来的，整串查表查不到。现在 `<b>…</b>` 标签会被剥掉再查 → 天气奖励 / 探索者。
+- 「转运中」下面的 `Destination: ` 只有去纯英文字母关卡名时才变中文（规则写的是 `[A-Za-z ]+`，遇到 `Bunker 2` 这种带数字的就失效）→ 改成任意关卡名，`Destination: Bunker 2 - Offices` → 目的地：地堡 2 - 办公区。
+
 ## 顺手修的
 
 - 运行时层缺文件时给的是人话提示（列出缺哪个文件），不再是一串堆栈。
