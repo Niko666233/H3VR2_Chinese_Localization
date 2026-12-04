@@ -1,0 +1,14 @@
+目标（Venture）: C:\Users\niko6\AppData\Local\Venture\games\com.rustltd.h3vr2\200578
+  footlong.base.hdog 已是汉化版，跳过备份（原版仍在 out/backup 里）
+备份 1 个文件（与本地备份校验不同）...
+  复制 com.rustltd.h3vr2.apk（0.11 GB）-> C:\Users\niko6\Desktop\Work\H3VR2_Chinese_Localization\h3vr2zh\out\backup\20261204-181954\com.rustltd.h3vr2.apk
+  复制 Hot Dogs, Horseshoes Hand Grenades 2_zh-CN.apk（0.11 GB）-> C:\Users\niko6\AppData\Local\Venture\games\com.rustltd.h3vr2\200578\com.rustltd.h3vr2.apk
+  复制 footlong.base.hdog（2.82 GB）-> C:\Users\niko6\AppData\Local\Venture\games\com.rustltd.h3vr2\200578\footlong.base.hdog
+  复制 footlong.preorder_meta.hdog（0.01 GB）-> C:\Users\niko6\AppData\Local\Venture\games\com.rustltd.h3vr2\200578\footlong.preorder_meta.hdog
+  已同步 plan.json 中的文件大小
+  运行时词表：2834 条 + 规则 59 条 → scotland2-zh\translations\zh-CN.json
+  词表 -> C:\Users\niko6\AppData\Local\Venture\data\users\e01c0b722b3b\com.rustltd.h3vr2\external-data\files\zh-CN.json
+  词表 -> C:\Users\niko6\AppData\Local\Venture\data\users\local\com.rustltd.h3vr2\external-data\files\zh-CN.json
+✓ 安装完成。
+  原始文件备份在 C:\Users\niko6\Desktop\Work\H3VR2_Chinese_Localization\h3vr2zh\out\backup\20261204-181954
+  还原：python -m h3vr2zh.cli restore

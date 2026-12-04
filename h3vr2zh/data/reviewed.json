@@ -1,4 +1,10 @@
 [
+"i2.desc|Shooting/01",
+"i2.desc|Shooting/02",
+"i2.desc|Shooting/03",
+"i2.desc|Shooting/04",
+"i2.desc|Shooting/06",
+"i2.title|Shooting/03",
 "strings|.22 Hornet 45gr JSP",
 "strings|.22 Short 29gr LRN",
 "strings|.22 Winchester Rimfire",
@@ -195,6 +201,7 @@
 "strings|I'll see you back in the Hub!",
 "strings|InVent<color=#FF9D40>O</color>",
 "strings|InVentO",
+"strings|Infected Reach",
 "strings|Items will be delivered to Hub storage",
 "strings|K 600m Rear Sight",
 "strings|K Rail Cover (11-Rib)",

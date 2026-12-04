@@ -119,11 +119,12 @@ def install_venture(out_dir, log=print, backup_root=None, backup=True):
                 from .build import looks_patched_apk
                 ours = looks_patched_apk(t)
             else:
-                same_name = [d for d in gamemod.backup_dirs(broot)
-                             if os.path.exists(os.path.join(d, name))]
-                if same_name:
-                    base = os.path.getsize(os.path.join(same_name[-1], name))
-                    ours = base != os.path.getsize(t)
+                # 只认「与 out/obb 里我们的产物逐字节相同」才算汉化版。
+                # 不能用「跟旧备份大小不同」判断：游戏版本更新后原版 hdog 尺寸也会变，
+                # 那样会把新版原版当成汉化版跳过备份，restore 时就会把上一版的数据包塞进来。
+                prod = os.path.join(out_dir, "obb", name)
+                ours = (os.path.exists(prod) and os.path.getsize(prod) == os.path.getsize(t)
+                        and gamemod.md5_file(prod) == digest)
             if ours:
                 log(f"  {name} 已是汉化版，跳过备份（原版仍在 out/backup 里）")
                 continue

@@ -7,7 +7,7 @@ import tempfile
 import zipfile
 
 ROOT = r"C:/Users/niko6/Desktop/Work/H3VR2_Chinese_Localization"
-ZIP = os.path.join(ROOT, "dist", "H3VR2-简体中文补丁工具-0.1.4.zip")
+ZIP = os.path.join(ROOT, "dist", "H3VR2-简体中文补丁工具-0.1.5.zip")
 
 tmp = tempfile.mkdtemp(prefix="zhplay-")
 with zipfile.ZipFile(ZIP) as z:

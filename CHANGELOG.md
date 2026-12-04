@@ -1,5 +1,33 @@
 # 更新日志
 
+## 0.1.5 — 2026-12-04
+
+适配 12 月 4 日的游戏更新（Venture 版本 `200578`，APK 与 `.hdog` 都是新版）。工具逻辑与运行时 `.so`（仍是 0.1.4）没有改动，只换文本与一处备份判断。
+
+### 文本（新增 38 条词条 + 1 条规则）
+
+- **弹药显示名换了写法**：新版把弹种提到前面（`.22 Hornet M196 Tracer FMJ`、`5.56x45mm Subsonic 77gr OTM`、
+  `7.62x51mm M118LR Match OTM`），旧词条全是 `… FMJ Tracer` 的顺序，一条也命中不了 → 13 条全部按新写法补齐。
+- **新系统「肉体强化」**：`Augmeatations` → 肉体强化、`Augmeatations: Offense` → 肉体强化：进攻。
+- **新敌人 / 新挑战**：`Greydog Exploding` → 爆炸灰狗香肠人、`Greydog Mini` → 迷你灰狗香肠人、
+  `SoSec Sweeper` → 香肠安保清扫者、`Festive Meat` → 节日肉，以及 6 条设施回收/强化道具类挑战。
+- **VendO 资源整取**：`All Meat` / `All Metal` / `All Mustard` → 全部肉料 / 全部金属 / 全部芥末，
+  `Withdraw Everything` → 全部取出、`Minimum withdrawable amount is 200 Units!` → 最少只能取出 200 单位！，
+  以及取出失败那条长提示。
+- **杂项**：`(Hold)` → （按住）、`CalibrateSeatedHeight` → 校准坐姿高度、`Noisemaker` → 噪音制造器、
+  `M1917 Bayonet` → M1917 刺刀、`Trapdoor 1884 Bayonet` → 活门式 1884 刺刀。
+- **射速靶读数**：`[Shot N]` 那段多行读数（m/s、g、J、RPM）加规则 → `[第 N 发]` + 米/秒、克、焦耳、转/分。
+- 仍未译、且是有意保留的：6 个纯口径名（`.450 Bushmaster`、`.458 SOCOM`、`.50 Beowulf`、`6.5mm Grendel`、
+  `6.8mm SPC`、`6mm ARC`）与约 40 条资产名/内部 ID/占位符。
+- 词表现在 **2839 条 + 59 条规则**（部署到游戏的运行时词表 2834 条：5 条走 `global-metadata` 字面量）。
+
+### 工具
+
+- **修掉「游戏更新后原版数据包不进备份」的坑**：以前用「同名备份尺寸不同 = 汉化版」判断，
+  游戏一更新（原版 `.hdog` 尺寸也变了）就会把**新版原版**当成我们的产物跳过备份，
+  `restore` 于是把上一版 2.6GB 数据包装进新版本目录。现在只认「与 `out/obb/<同名>` 逐字节相同」才算我们的。
+- 字体没有重建：临时跑 `cli font` 会把字体从霞鹜文楷换成思源黑体，已还原并核对字形覆盖（只缺私用区图标码位）。
+
 ## 0.1.4 — 2026-12-01
 
 ### 文本

@@ -1,0 +1,27 @@
+[APK] Hot Dogs, Horseshoes Hand Grenades 2_zh-CN.apk
+  ✓ APK v1 + v2 + v3 签名验签通过，4 字节对齐正常
+  I2Languages: 442/463 条英文槽位已变为中文（21 条保留原文，多为型号名）
+     · Activities/LessonCompletedDescription = '{NAME}'
+     · Activities/UnlockableUnlockedDescription = '{NAME}'
+     · Activities/CompletedWorkOrderDescription = '{NAME}'
+     · Activities/FailedWorkOrderDescription = '{NAME}'
+     · Activities/NewWorkOrderDescription = '{NAME}'
+     · Definitions/hdilf = 'HDILF'
+     · Definitions/hgdapamt = 'HGDApAmt'
+     · WienRpedia/Definitions/hdilf = 'HDILF'
+  回退字体 'LiberationSans SDF - Fallback': 模式=1 多图集=1 512x512 预烘焙字形=0
+  内嵌 TrueType: 3,883,204 字节，家族名 ['LXGW WenKai']
+  IL2CPP 字面量：metadata 内 319 处 UTF-8 中文序列
+  TMP Settings 全局回退 -> PathID 1675
+[HDOG] footlong.base.hdog
+  容器条目 2816 个：INFO=1, UABP=1, UABR=2769, FMBK=45
+  UI 文本抽样: 10/10 处已是中文
+  数据资产包 footlong.base: 原始字节里出现 11951 处 UTF-8 中文序列
+  [deep] 对照原版快照 20261204-181954
+  结构对照：对象 146634 个，尺寸变化 3297 个
+[HDOG] footlong.preorder_meta.hdog
+  容器条目 8 个：INFO=1, UABP=1, UABR=6
+  （没有扫描记录可比对，跳过 UI 文本抽样）
+  数据资产包 footlong.preorder_meta: 原始字节里出现 32 处 UTF-8 中文序列
+  [deep] 没找到原版快照，跳过结构对照
+全部校验通过 ✓
